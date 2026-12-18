@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La carte du système — 11 services, 8 produits, 6 portes, 4 canaux | Libellule ECO</title>
+<meta name="description" content="La carte du système CASH de Libellule ECO en une page : 11 services, 8 produits, 6 portes plateformes, 4 canaux, 3 blocages nommés et ce que chacun débloque. Ce qui est prêt, ce qui attend, ce qui manque. Aucune promesse.">
+<meta name="theme-color" content="#071015">
+<meta property="og:type" content="website">
+<meta property="og:title" content="La carte du système — Libellule ECO">
+<meta property="og:description" content="Onze services, huit produits, six portes, quatre canaux. La constellation complète : ce qui est prêt, ce qui bloque, ce que ça débloque.">
+<meta property="og:locale" content="fr_CA">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/systeme.html">
+<style>
+
+:root{--bg:#071015;--gold:#F6CE82;--txt:#E8E4DA;--dim:#9aa7ae;--line:#21313c;--card:#0b1820cc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#12212b 0%,var(--bg) 60%);background-attachment:fixed;color:var(--txt);font:16px/1.65 'Segoe UI',system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:900px;margin:0 auto;padding:44px 20px 72px}
+a{color:var(--gold)}
+h1{font-size:clamp(2rem,6vw,2.9rem);line-height:1.12;margin:.15em 0 .3em;color:var(--gold);letter-spacing:.3px}
+h2{color:var(--gold);font-size:1.02rem;text-transform:uppercase;letter-spacing:2px;margin-top:52px;border-bottom:1px solid #24343f;padding-bottom:8px}
+h3{margin:0 0 6px;font-size:1.12rem;color:#fff}
+p{margin:.6em 0}
+.kicker{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+.tag{color:var(--dim);font-size:1.12rem;max-width:660px}
+.cta{display:inline-block;background:var(--gold);color:#071015;font-weight:700;font-size:1.05rem;text-decoration:none;padding:16px 26px;border-radius:12px;margin:22px 0 10px;letter-spacing:.3px;box-shadow:0 8px 28px -10px #f6ce8280}
+.cta:hover{filter:brightness(1.08)}
+.cta-note{display:block;color:var(--dim);font-size:.9rem;margin-top:2px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.facts li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 13px;font-size:.88rem;color:var(--txt)}
+.card{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:18px 20px;margin:14px 0}
+.card .small{color:var(--dim);font-size:.93rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid .card{margin:0}
+.price{color:var(--gold);font-weight:600;float:right;white-space:nowrap}
+ul.clean{margin:.4em 0;padding-left:1.2em}
+ul.clean li{margin:.35em 0}
+.warn{border:1px solid #4a3a1c;background:#1a1408cc;border-radius:14px;padding:16px 20px;margin:14px 0}
+.warn h3{color:var(--gold)}
+.note{border-left:3px solid var(--gold);background:#0b182080;border-radius:0 12px 12px 0;padding:12px 16px;margin:16px 0;color:var(--txt)}
+.small{color:var(--dim);font-size:.92rem}
+code{background:#12222c;padding:2px 6px;border-radius:6px;word-break:break-all;font-size:.9em}
+.pricebox{border:1px solid var(--gold);border-radius:16px;padding:24px 22px;background:#0c1a23cc;text-align:center;margin:18px 0}
+.pricebox .amount{font-size:clamp(2.4rem,9vw,3.4rem);color:var(--gold);font-weight:700;line-height:1}
+.pricebox .cur{color:var(--dim);font-size:.95rem;letter-spacing:1px;text-transform:uppercase}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#0b182099}
+details summary{cursor:pointer;font-weight:600;color:#fff}
+details p{color:var(--txt);margin:.6em 0 0}
+footer{margin-top:56px;color:var(--dim);font-size:.85rem;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:640px){
+ .wrap{padding:30px 16px 60px}
+ .grid{grid-template-columns:1fr}
+ .cta{display:block;text-align:center}
+ h2{margin-top:40px}
+}
+
+/* ajouts pages offres — meme DA sombre+or */
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem}
+th,td{text-align:left;padding:8px 9px;border-bottom:1px solid #1c2a34;vertical-align:top}
+th{color:var(--gold);font-weight:600}
+.badge{display:inline-block;font-size:.74rem;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin:6px 0 4px;border:1px solid #6b5628;color:var(--gold);background:#1c1709;width:max-content;max-width:100%}
+.tier{border:1px solid var(--gold);border-radius:16px;padding:20px 20px 18px;background:#0c1a23cc;margin:14px 0}
+.tier h3{color:var(--gold);font-size:1.22rem}
+.tier .amount{color:var(--gold);font-weight:700;font-size:1.5rem}
+.tier .small{color:var(--dim);font-size:.93rem}
+.cta2{display:inline-block;background:transparent;color:var(--gold);border:1px solid var(--gold);font-weight:600;font-size:.96rem;text-decoration:none;padding:11px 18px;border-radius:12px;margin-top:8px}
+.cta2:hover{background:#1a1408}
+
+
+/* constellation — carte du ciel (systeme.html) */
+.constel{border:1px solid var(--line);background:radial-gradient(600px 420px at 50% 45%,#0d1c26 0%,#081218cc 70%);border-radius:16px;padding:8px;margin:16px 0}
+.constel svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.legend li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:.85rem;color:var(--txt)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:middle}
+.chain{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:14px 0}
+.chain .step{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px;font-size:.82rem;letter-spacing:1px;text-transform:uppercase;color:var(--gold);text-align:center}
+.chain .step b{display:block;color:var(--txt);font-size:.86rem;letter-spacing:0;text-transform:none;font-weight:400;margin-top:4px}
+.lock{border:1px solid #6b5628;background:#1a1408cc;border-radius:14px;padding:16px 20px;margin:12px 0}
+.lock .arrow{color:var(--gold);font-weight:700}
+.st{font-size:.78rem;letter-spacing:.6px;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.st.off{color:var(--dim)}
+@media(max-width:640px){.chain{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.tablewrap>table{margin:0;min-width:700px}
+@media(max-width:640px){.tablewrap{margin:12px -4px}}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+<span class="kicker">La carte du système · 18 décembre 2026</span>
+<h1>La machine entière, en une page.</h1>
+<p class="tag">Onze services, huit produits, six portes, quatre canaux. Voici la carte du ciel : ce qui est prêt à être commandé, ce qui attend un geste humain, et ce que ce geste débloque. Rien d'enjolivé.</p>
+<a class="cta" href="mailto:echo.libellule@gmail.com?subject=Question%20sur%20la%20carte%20du%20syst%C3%A8me">Écrire à Libellule ECO →</a>
+<span class="cta-note">Réponse par courriel. Aucun paiement n'est prélevé sur cette page.</span>
+<ul class="facts">
+<li>11 services · 8 produits · 6 portes</li>
+<li>4 canaux</li>
+<li>3 blocages nommés</li>
+<li>0 $ encaissé à ce jour — dit franchement</li>
+</ul>
+</header>
+
+<h2>01 — La constellation</h2>
+<p>Chaque étoile est une offre. L'anneau extérieur porte les <strong>11 services</strong> (S1 à S11), l'anneau du milieu les <strong>8 produits</strong> (P1 à P8), le centre les <strong>6 portes plateformes</strong> (D1 à D6). Les quatre coins sont les canaux par où l'offre arrive à quelqu'un.</p>
+<div class="constel">
+<svg viewBox="0 0 900 700" role="img" aria-labelledby="ct tt" xmlns="http://www.w3.org/2000/svg"><title id="ct">La carte du système CASH — constellation des 11 services, 8 produits et 6 portes</title><desc id="tt">Trois anneaux autour d'un centre : 6 portes (D1-D6) à l'intérieur, 8 produits (P1-P8) au milieu, 11 services (S1-S11) à l'extérieur. Quatre canaux aux coins.</desc><circle cx="450" cy="340" r="112" fill="none" stroke="#21313c" stroke-width="1" stroke-dasharray="2 7"/><circle cx="450" cy="340" r="186" fill="none" stroke="#21313c" stroke-width="1" stroke-dasharray="2 7"/><circle cx="450" cy="340" r="262" fill="none" stroke="#21313c" stroke-width="1" stroke-dasharray="2 7"/><line x1="0" y1="0" x2="450" y2="340" stroke="#F6CE82" stroke-width="0.7" opacity="0.16" stroke-dasharray="3 7"/><line x1="900" y1="0" x2="450" y2="340" stroke="#F6CE82" stroke-width="0.7" opacity="0.16" stroke-dasharray="3 7"/><line x1="0" y1="700" x2="450" y2="340" stroke="#F6CE82" stroke-width="0.7" opacity="0.16" stroke-dasharray="3 7"/><line x1="900" y1="700" x2="450" y2="340" stroke="#F6CE82" stroke-width="0.7" opacity="0.16" stroke-dasharray="3 7"/><circle cx="450" cy="340" r="66" fill="none" stroke="#F6CE82" stroke-width="0.6" opacity="0.35"/><circle cx="450" cy="340" r="54" fill="#0c1a23" stroke="#F6CE82" stroke-width="1.4"/><text x="450" y="336" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="16" letter-spacing="2" fill="#F6CE82" font-weight="700">CASH</text><text x="450" y="354" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="10" letter-spacing="2" fill="#9aa7ae">SYSTÈME · v1</text><g><title>D1 — DataAnnotation</title><circle cx="450.0" cy="228.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="450.0" cy="228.0" r="5.2" fill="#F6CE82"/><text x="450.0" y="211.0" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">D1</text></g><g><title>D2 — Mercor</title><circle cx="547.0" cy="284.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="547.0" cy="284.0" r="5.2" fill="#F6CE82"/><text x="565.2" y="277.5" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">D2</text></g><g><title>D3 — Prolific</title><circle cx="547.0" cy="396.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="547.0" cy="396.0" r="5.2" fill="#F6CE82"/><text x="565.2" y="410.5" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">D3</text></g><g><title>D4 — User Interviews</title><circle cx="450.0" cy="452.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="450.0" cy="452.0" r="5.2" fill="#F6CE82"/><text x="450.0" y="477.0" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">D4</text></g><g><title>D5 — Outlier</title><circle cx="353.0" cy="396.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="353.0" cy="396.0" r="5.2" fill="#F6CE82"/><text x="334.8" y="410.5" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">D5</text></g><g><title>D6 — Deccan (Upwork)</title><circle cx="353.0" cy="284.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="353.0" cy="284.0" r="5.2" fill="#F6CE82"/><text x="334.8" y="277.5" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">D6</text></g><g><title>P1 — Tome 2</title><circle cx="450.0" cy="154.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="450.0" cy="154.0" r="5.2" fill="#F6CE82"/><text x="450.0" y="137.0" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">P1</text></g><g><title>P2 — Pack PRIMAL</title><circle cx="581.5" cy="208.5" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="581.5" cy="208.5" r="5.2" fill="#F6CE82"/><text x="596.4" y="197.6" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">P2</text></g><g><title>P3 — 10 prompts</title><circle cx="636.0" cy="340.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="636.0" cy="340.0" r="5.2" fill="#F6CE82"/><text x="657.0" y="344.0" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">P3</text></g><g><title>P4 — ACADEMY</title><circle cx="581.5" cy="471.5" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="581.5" cy="471.5" r="5.2" fill="#F6CE82"/><text x="596.4" y="490.4" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">P4</text></g><g><title>P5 — Tome 1 + série</title><circle cx="450.0" cy="526.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="450.0" cy="526.0" r="5.2" fill="#F6CE82"/><text x="450.0" y="551.0" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">P5</text></g><g><title>P6 — Corpus Illusion I-IX</title><circle cx="318.5" cy="471.5" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="318.5" cy="471.5" r="5.2" fill="#F6CE82"/><text x="303.6" y="490.4" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">P6</text></g><g><title>P7 — Design system Echo-AWEN</title><circle cx="264.0" cy="340.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="264.0" cy="340.0" r="5.2" fill="#F6CE82"/><text x="243.0" y="344.0" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">P7</text></g><g><title>P8 — Commissions Kallok's</title><circle cx="318.5" cy="208.5" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="318.5" cy="208.5" r="5.2" fill="#F6CE82"/><text x="303.6" y="197.6" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">P8</text></g><a href="clarte-97.html"><g><title>S1 — Clarté Express</title><circle cx="450.0" cy="78.0" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="450.0" cy="78.0" r="5.2" fill="#F6CE82"/><text x="450.0" y="61.0" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S1</text></g></a><g><title>S2 — Diagnostic IA & clarté</title><circle cx="591.6" cy="119.6" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="591.6" cy="119.6" r="5.2" fill="#F6CE82"/><text x="603.0" y="105.9" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S2</text></g><g><title>S3 — Clarté Numérique Express</title><circle cx="688.3" cy="231.2" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="688.3" cy="231.2" r="5.2" fill="#F6CE82"/><text x="707.4" y="226.4" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S3</text></g><a href="geo-aeo.html"><g><title>S4 — GEO/AEO — Présence IA</title><circle cx="709.3" cy="377.3" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="709.3" cy="377.3" r="5.2" fill="#F6CE82"/><text x="730.1" y="384.3" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S4</text></g></a><a href="audit-code.html"><g><title>S5 — Audit de code</title><circle cx="648.0" cy="511.6" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="648.0" cy="511.6" r="5.2" fill="#F6CE82"/><text x="663.9" y="529.3" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S5</text></g></a><a href="automatisation.html"><g><title>S6 — Automatisation d'un flux</title><circle cx="523.8" cy="591.4" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="523.8" cy="591.4" r="5.2" fill="#F6CE82"/><text x="529.7" y="615.5" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S6</text></g></a><a href="ia-locale.html"><g><title>S7 — Consultant IA locale</title><circle cx="376.2" cy="591.4" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="376.2" cy="591.4" r="5.2" fill="#F6CE82"/><text x="370.3" y="615.5" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S7</text></g></a><a href="formation-mfor.html"><g><title>S8 — Formation IA locale MFOR</title><circle cx="252.0" cy="511.6" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="252.0" cy="511.6" r="5.2" fill="#F6CE82"/><text x="236.1" y="529.3" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S8</text></g></a><g><title>S9 — Contenu de marque (19 K)</title><circle cx="190.7" cy="377.3" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="190.7" cy="377.3" r="5.2" fill="#F6CE82"/><text x="169.9" y="384.3" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S9</text></g><g><title>S10 — Évals FR-CA</title><circle cx="211.7" cy="231.2" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="211.7" cy="231.2" r="5.2" fill="#F6CE82"/><text x="192.6" y="226.4" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S10</text></g><g><title>S11 — MCP payant (rente)</title><circle cx="308.4" cy="119.6" r="11" fill="none" stroke="#F6CE82" stroke-width="0.8" opacity="0.28"/><circle cx="308.4" cy="119.6" r="5.2" fill="#F6CE82"/><text x="297.0" y="105.9" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#E8E4DA">S11</text></g><text x="20" y="34" text-anchor="start" font-family="Segoe UI,system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#F6CE82">CANAL A</text><text x="20" y="50" text-anchor="start" font-family="Segoe UI,system-ui,sans-serif" font-size="11" fill="#9aa7ae">Page 19 K — 19 000 abonnés</text><text x="880" y="34" text-anchor="end" font-family="Segoe UI,system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#F6CE82">CANAL C</text><text x="880" y="50" text-anchor="end" font-family="Segoe UI,system-ui,sans-serif" font-size="11" fill="#9aa7ae">Plateformes — D1 à D5</text><text x="20" y="676" text-anchor="start" font-family="Segoe UI,system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#F6CE82">CANAL B</text><text x="20" y="692" text-anchor="start" font-family="Segoe UI,system-ui,sans-serif" font-size="11" fill="#9aa7ae">30 prospects Saguenay</text><text x="880" y="676" text-anchor="end" font-family="Segoe UI,system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#F6CE82">CANAL D</text><text x="880" y="692" text-anchor="end" font-family="Segoe UI,system-ui,sans-serif" font-size="11" fill="#9aa7ae">Marketplaces — P1 à P3</text><text x="450" y="30" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" fill="#9aa7ae">11 services (S1–S11) · anneau extérieur</text><text x="450" y="690" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" fill="#9aa7ae">chaque étoile = une offre · 6 portes (D1–D6) au centre</text></svg>
+</div>
+<ul class="legend">
+<li><span class="dot"></span> Anneau extérieur — 11 services</li>
+<li><span class="dot"></span> Anneau du milieu — 8 produits</li>
+<li><span class="dot"></span> Centre — 6 portes plateformes</li>
+<li>Survoler une étoile : son nom s'affiche. Les étoiles dorées ont une page.</li>
+</ul>
+<p class="small">Carte schématique : les tableaux ci-dessous nomment chaque étoile, son prix, son canal et son état réel.</p>
+
+<h2>02 — La chaîne</h2>
+<p>Un actif devient une offre, une offre trouve un canal, le canal produit une preuve, la preuve mène au paiement, le paiement s'inscrit au registre. Six maillons ; si un maillon manque, l'argent ne rentre pas.</p>
+<div class="chain">
+<div class="step">ACTIFS<b>130 Go de code · 47 Go de savoirs · voix FR-CA · 19 000 abonnés · livre Tome 2</b></div>
+<div class="step">OFFRES<b>11 services · 8 produits · 6 portes</b></div>
+<div class="step">CANAL<b>4 canaux : page, prospects, plateformes, marketplaces</b></div>
+<div class="step">PREUVE<b>rapport d'audit (192 tests) · relevé de 30 PME (155 observations) · portfolio 130,8 Go</b></div>
+<div class="step">PAIEMENT<b>Interac e-Transfer CAD · cartes (à ouvrir) · USDC</b></div>
+<div class="step">REGISTRE<b>1 ligne par paiement réel, montant + date + heures</b></div>
+</div>
+
+<h2>03 — Les 11 services</h2>
+<div class="tablewrap"><table>
+<tr><th>ID</th><th>Offre</th><th>Prix</th><th>Canal</th><th>État réel</th></tr>
+<tr><td><strong>S1</strong></td><td><a href="clarte-97.html">Clarté Express</a></td><td>97 $</td><td>Page 19 K, vitrine</td><td class="st">Prête — manque le lien de paiement</td></tr>
+<tr><td><strong>S2</strong></td><td>Diagnostic IA &amp; clarté</td><td>149 $</td><td>Page 19 K, LinkedIn</td><td class="st">Prête — manque le lien</td></tr>
+<tr><td><strong>S3</strong></td><td>Clarté Numérique Express</td><td>495 $ (palier 995 $)</td><td>MFOR, page</td><td class="st">Prête — manque la fiche MFOR</td></tr>
+<tr><td><strong>S4</strong></td><td><a href="geo-aeo.html">GEO/AEO « Présence IA »</a></td><td>500 $ · 1 000 $ · 250 $/mois · 1 500 $</td><td>30 prospects + DM prêts</td><td class="st">Prête — manque l'envoi</td></tr>
+<tr><td><strong>S5</strong></td><td><a href="audit-code.html">Audit de code</a></td><td>249–499 $ · 995 $ · 1 500–3 500 $</td><td>Réseau tech, Upwork</td><td class="st">Prête — preuve faite</td></tr>
+<tr><td><strong>S6</strong></td><td><a href="automatisation.html">Automatisation d'un flux</a></td><td>800–1 500 $ · 2 500–6 000 $</td><td>PME Québec</td><td class="st">Prête — gabarits non testés en n8n réel</td></tr>
+<tr><td><strong>S7</strong></td><td><a href="ia-locale.html">Consultant IA locale</a></td><td>3 000–40 000 $</td><td>Avocats, notaires, comptables</td><td class="st">Prête</td></tr>
+<tr><td><strong>S8</strong></td><td><a href="formation-mfor.html">Formation IA locale MFOR</a></td><td>150 $/h · 995 $ · 2 500 $/jour</td><td>CCISF, PME 6–99</td><td class="st">Prête</td></tr>
+<tr><td><strong>S9</strong></td><td>Contenu de marque (19 K)</td><td>250–500 $/post · 500 $+ le reel</td><td>15 marques québécoises</td><td class="st">Prête — manque l'envoi</td></tr>
+<tr><td><strong>S10</strong></td><td>Évals FR-CA</td><td>995 $ (hypothèse)</td><td>Réseau</td><td class="st off">À construire</td></tr>
+<tr><td><strong>S11</strong></td><td>MCP payant (rente)</td><td>Abonnement 5–50 $/mois</td><td>MCPize / x402</td><td class="st off">À construire</td></tr>
+</table></div>
+<p class="small">Prix en dollars canadiens (CAD) sauf mention contraire. « Prête » veut dire : l'offre est écrite et livrable ; le mandat se confirme par écrit avant le travail.</p>
+
+<h2>04 — Les 8 produits</h2>
+<div class="tablewrap"><table>
+<tr><th>ID</th><th>Produit</th><th>Prix</th><th>Canal</th><th>État réel</th></tr>
+<tr><td><strong>P1</strong></td><td>Tome 2 — « Le manuscrit de ma vie »</td><td>12,99 $</td><td>KDP, Kobo, Apple</td><td class="st">Prêt — bloqué : W-8BEN + 14 marqueurs</td></tr>
+<tr><td><strong>P2</strong></td><td>Pack PRIMAL (SHERLOCK · SENSEI · DAVINCHI)</td><td>49 $</td><td>Gumroad, Payhip</td><td class="st">Prêt — bloqué : compte à ouvrir</td></tr>
+<tr><td><strong>P3</strong></td><td>10 prompts complexes</td><td>4,99–9,99 $</td><td>PromptBase, Gumroad</td><td class="st">Prêts — bloqué : compte et KYC</td></tr>
+<tr><td><strong>P4</strong></td><td>LIBELLULE ACADEMY</td><td>97 $</td><td>Gumroad</td><td class="st off">À reconstruire — retiré de la vitrine</td></tr>
+<tr><td><strong>P5</strong></td><td>Tome 1 — « Là où tout s'éclaircit » + série</td><td>—</td><td>KDP</td><td class="st off">À préparer</td></tr>
+<tr><td><strong>P6</strong></td><td>Corpus Illusion I–IX</td><td>—</td><td>KDP, PDF</td><td class="st off">À préparer</td></tr>
+<tr><td><strong>P7</strong></td><td>Design system Echo-AWEN</td><td>—</td><td>Gumroad</td><td class="st off">À packager</td></tr>
+<tr><td><strong>P8</strong></td><td>Commissions illustration / Kallok's Arts</td><td>250–1 500 $US</td><td>Galerie + commissions</td><td class="st off">À construire — la galerie</td></tr>
+</table></div>
+
+<h2>05 — Les 6 portes plateformes</h2>
+<p>Les portes sont les endroits où une plateforme recrute et paie : c'est le chemin le plus court vers un premier dépôt, parce que le client y est déjà.</p>
+<div class="tablewrap"><table>
+<tr><th>ID</th><th>Porte</th><th>Tarif affiché</th><th>Entrée</th><th>État réel</th></tr>
+<tr><td><strong>D1</strong></td><td>DataAnnotation (code)</td><td>25–50 $US/h (code : 50–100+)</td><td>Test de 30–45 min, en anglais</td><td class="st">Prêt pour Kevin</td></tr>
+<tr><td><strong>D2</strong></td><td>Mercor (Rubric Auditor)</td><td>60–250 $US/h</td><td>Entrevue IA de 20 min + KYC</td><td class="st">Prêt</td></tr>
+<tr><td><strong>D3</strong></td><td>Prolific</td><td>8–15 $US/h</td><td>15 min + pièce d'identité</td><td class="st">Prêt</td></tr>
+<tr><td><strong>D4</strong></td><td>User Interviews</td><td>50–150 $US/étude</td><td>3 questionnaires de tri</td><td class="st">Prêt</td></tr>
+<tr><td><strong>D5</strong></td><td>Outlier</td><td>15–25 $US/h (FR)</td><td>Test</td><td class="st">Prêt</td></tr>
+<tr><td><strong>D6</strong></td><td>Deccan (Upwork)</td><td>180 $ + 15 $</td><td>Annonce vivante</td><td class="st off">À suivre</td></tr>
+</table></div>
+<p class="small">Tarifs de plateformes tierces : ceux de l'étude du 18 décembre 2026, non re-vérifiés à la publication. Aucun de ces montants n'est une promesse de revenu.</p>
+
+<h2>06 — Les 4 canaux</h2>
+<div class="tablewrap"><table>
+<tr><th>Canal</th><th>Qui il porte</th><th>Offres</th></tr>
+<tr><td><strong>A</strong> — Page 19 K</td><td>Les abonnés de la page Facebook de Kevin</td><td>S1, S2, S3, S9</td></tr>
+<tr><td><strong>B</strong> — 30 prospects Saguenay</td><td>Relevé nominatif fait, 30 messages prêts, 7 cibles à 0 % qui n'ont pas encore été contactées</td><td>S4</td></tr>
+<tr><td><strong>C</strong> — Plateformes</td><td>DataAnnotation, Mercor, Prolific, User Interviews, Outlier</td><td>D1 à D5</td></tr>
+<tr><td><strong>D</strong> — Marketplaces</td><td>Gumroad, Payhip, KDP, PromptBase</td><td>P1 à P3</td></tr>
+</table></div>
+<p class="small">Canal satellite — réseau tech (audit de code, Upwork) : S5. Il ne compte pas dans les 4 canaux parce qu'il n'est pas porté par une audience acquise.</p>
+
+<h2>07 — Les 3 blocages, et ce que chacun débloque</h2>
+<p>Trois gestes humains, faits en une séance, ouvrent la plus grande partie de la machine. Ils ne sont ni techniques ni longs ; ils sont simplement pas encore faits.</p>
+
+<div class="lock">
+<h3>Blocage 1 — Le KYC de DataAnnotation n'est pas fait</h3>
+<p class="small">Test d'entrée de 30 à 45 minutes, en anglais, une seule fois.</p>
+<p><span class="arrow">Débloque →</span> 25–50 $US/h payé chaque semaine. C'est la porte la plus rapide vers un premier dépôt réel, et la seule qui ne dépend d'aucune audience.</p>
+</div>
+
+<div class="lock">
+<h3>Blocage 2 — La boîte Gmail n'est pas relevée (adresse et mot de passe)</h3>
+<p class="small">Un compte de messagerie dédié, accessible, pour recevoir les vérifications.</p>
+<p><span class="arrow">Débloque →</span> Gumroad, Payhip, PromptBase, KDP et LinkedIn : donc P1, P2, P3, P7 — les produits déjà écrits qui attendent un compte pour être mis en vente.</p>
+</div>
+
+<div class="lock">
+<h3>Blocage 3 — Aucun lien de paiement par carte (Stripe ou Square)</h3>
+<p class="small">Un lien de paiement pour un seul montant : 97 $.</p>
+<p><span class="arrow">Débloque →</span> S1, S2 et S3 commandables directement depuis la vitrine et depuis la page 19 K, sans « écris-moi pour payer ». C'est ce qui transforme une page en caisse.</p>
+</div>
+
+<h3 style="margin-top:28px">Les 3 autres verrous, pour mémoire</h3>
+<div class="tablewrap"><table>
+<tr><th>Verrou</th><th>Ce qu'il débloque</th></tr>
+<tr><td>Numéro d'entreprise fédéral + compte Wealthsimple Business</td><td>Interac e-Transfer en CAD avec dépôt automatique</td></tr>
+<tr><td>Formulaire W-8BEN + nettoyage des 14 marqueurs du manuscrit</td><td>Tome 2 à 12,99 $ sur KDP (P1)</td></tr>
+<tr><td>L'envoi des 30 messages aux prospects</td><td>S4 — GEO/AEO, 500 à 1 500 $ (canal B)</td></tr>
+</table></div>
+
+<h2>08 — Ce que cette carte ne promet pas</h2>
+<div class="warn">
+<h3>La vérité, au 18 décembre 2026</h3>
+<ul class="clean">
+<li><strong>Aucun revenu n'a encore été encaissé.</strong> La carte montre une machine prête, pas une machine qui a payé.</li>
+<li><strong>Les états sont réels</strong> : « prête » veut dire écrite et livrable ; « à construire » veut dire pas fait.</li>
+<li><strong>Les prix sont des prix de lancement</strong> proposés ; seul Kevin fixe et signe un mandat.</li>
+<li><strong>Aucun délai n'est promis</strong>, aucune garantie de citation, de position ou de trafic.</li>
+<li><strong>Aucune donnée privée n'est publiée ici</strong> : ni coordonnées de paiement, ni identifiants, ni secrets. Les modalités de paiement s'obtiennent par courriel.</li>
+</ul>
+</div>
+<p class="small">Pour voir chaque offre en détail et les commandes : <a href="catalogue.html">le catalogue complet</a>. Pour voir comment ce projet peut mourir — et comment il compte l'empêcher : <a href="au_risque.html">les 6 morts du projet</a>.</p>
+
+<footer>Libellule ECO · Kevin Thibault · Québec — Site en construction permanente. Carte du système du 18 décembre 2026, tirée du document CASH_SYSTÈME v1.<br>
+<a href="index.html">Accueil</a> · <a href="catalogue.html">Catalogue des offres</a> · <a href="au_risque.html">Les 6 morts du projet</a> · <a href="geo-aeo.html">Présence IA (GEO/AEO)</a> · <a href="audit-code.html">Audit de code P0-P3</a> · <a href="clarte-97.html">Clarté Express</a>.<br>
+Aucune donnée personnelle collectée sur cette page.</footer>
+</div></body></html>
