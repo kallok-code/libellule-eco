@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automatisation de flux (n8n) — Audit 250 $, deux flux 800 à 1 500 $, système complet 2 500 à 6 000 $ | Libellule ECO</title>
+<meta name="description" content="Automatisation de flux pour PME du Saguenay : courriel vers CRM, devis vers relance, données vers tableau de bord. Audit 250 $, deux flux 800 à 1 500 $, système complet 2 500 à 6 000 $ CAD. Workflows n8n exportables, testés devant toi. Aucun délai promis.">
+<meta name="theme-color" content="#071015">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Automatisation de flux (n8n) — Audit 250 $, deux flux 800-1 500 $ | Libellule ECO">
+<meta property="og:description" content="Courriel vers CRM, devis vers relance, données vers tableau de bord. Construit dans n8n, testé devant toi, export JSON et documentation remis. Audit 250 $ CA.">
+<meta property="og:locale" content="fr_CA">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/automatisation.html">
+<style>
+:root{--bg:#071015;--gold:#F6CE82;--txt:#E8E4DA;--dim:#9aa7ae;--line:#21313c;--card:#0b1820cc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#12212b 0%,var(--bg) 60%);background-attachment:fixed;color:var(--txt);font:16px/1.65 'Segoe UI',system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:900px;margin:0 auto;padding:44px 20px 72px}
+a{color:var(--gold)}
+h1{font-size:clamp(2rem,6vw,2.9rem);line-height:1.12;margin:.15em 0 .3em;color:var(--gold);letter-spacing:.3px}
+h2{color:var(--gold);font-size:1.02rem;text-transform:uppercase;letter-spacing:2px;margin-top:52px;border-bottom:1px solid #24343f;padding-bottom:8px}
+h3{margin:0 0 6px;font-size:1.12rem;color:#fff}
+p{margin:.6em 0}
+.kicker{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+.tag{color:var(--dim);font-size:1.12rem;max-width:660px}
+.cta{display:inline-block;background:var(--gold);color:#071015;font-weight:700;font-size:1.05rem;text-decoration:none;padding:16px 26px;border-radius:12px;margin:22px 0 10px;letter-spacing:.3px;box-shadow:0 8px 28px -10px #f6ce8280}
+.cta:hover{filter:brightness(1.08)}
+.cta-note{display:block;color:var(--dim);font-size:.9rem;margin-top:2px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.facts li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 13px;font-size:.88rem;color:var(--txt)}
+.card{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:18px 20px;margin:14px 0}
+.card .small{color:var(--dim);font-size:.93rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid .card{margin:0}
+.price{color:var(--gold);font-weight:600;float:right;white-space:nowrap}
+ul.clean{margin:.4em 0;padding-left:1.2em}
+ul.clean li{margin:.35em 0}
+.warn{border:1px solid #4a3a1c;background:#1a1408cc;border-radius:14px;padding:16px 20px;margin:14px 0}
+.warn h3{color:var(--gold)}
+.note{border-left:3px solid var(--gold);background:#0b182080;border-radius:0 12px 12px 0;padding:12px 16px;margin:16px 0;color:var(--txt)}
+.small{color:var(--dim);font-size:.92rem}
+code{background:#12222c;padding:2px 6px;border-radius:6px;word-break:break-all;font-size:.9em}
+.pricebox{border:1px solid var(--gold);border-radius:16px;padding:24px 22px;background:#0c1a23cc;text-align:center;margin:18px 0}
+.pricebox .amount{font-size:clamp(2.4rem,9vw,3.4rem);color:var(--gold);font-weight:700;line-height:1}
+.pricebox .cur{color:var(--dim);font-size:.95rem;letter-spacing:1px;text-transform:uppercase}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#0b182099}
+details summary{cursor:pointer;font-weight:600;color:#fff}
+details p{color:var(--txt);margin:.6em 0 0}
+footer{margin-top:56px;color:var(--dim);font-size:.85rem;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:640px){
+ .wrap{padding:30px 16px 60px}
+ .grid{grid-template-columns:1fr}
+ .cta{display:block;text-align:center}
+ h2{margin-top:40px}
+}
+
+/* ajouts pages offres — meme DA sombre+or */
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem}
+th,td{text-align:left;padding:8px 9px;border-bottom:1px solid #1c2a34;vertical-align:top}
+th{color:var(--gold);font-weight:600}
+.badge{display:inline-block;font-size:.74rem;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin:6px 0 4px;border:1px solid #6b5628;color:var(--gold);background:#1c1709;width:max-content;max-width:100%}
+.tier{border:1px solid var(--gold);border-radius:16px;padding:20px 20px 18px;background:#0c1a23cc;margin:14px 0}
+.tier h3{color:var(--gold);font-size:1.22rem}
+.tier .amount{color:var(--gold);font-weight:700;font-size:1.5rem}
+.tier .small{color:var(--dim);font-size:.93rem}
+.cta2{display:inline-block;background:transparent;color:var(--gold);border:1px solid var(--gold);font-weight:600;font-size:.96rem;text-decoration:none;padding:11px 18px;border-radius:12px;margin-top:8px}
+.cta2:hover{background:#1a1408}
+</style>
+</head>
+<body><div class="wrap">
+
+<header>
+<span class="kicker">Automatisation · Flux n8n</span>
+<h1>Tes employés recopient les mêmes affaires chaque semaine? On automatise ça pour vrai.</h1>
+<p class="tag">Courriel client vers CRM. Devis envoyé vers relance. Données vers tableau de bord. Je construis le flux dans n8n, je le teste devant toi, tu repars avec le JSON et la documentation.</p>
+<a class="cta" href="mailto:echo.libellule@gmail.com?subject=Automatisation%20de%20flux%20(n8n)%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20parler%20d%27automatisation%20de%20flux.%0A%0AMon%20entreprise%20%3A%20%0ALe%20flux%20qui%20me%20co%C3%BBte%20le%20plus%20cher%20%3A%20%0AMes%20outils%20(Sheets%2C%20Notion%2C%20CRM%2C%20courriel)%20%3A%20%0A%0AMerci%2C">Écrire pour demander un audit →</a>
+<span class="cta-note">Réponse par courriel. Aucun paiement n'est prélevé sur cette page.</span>
+<ul class="facts">
+<li>3 paliers : 250 $ · 800 à 1 500 $ · 2 500 à 6 000 $</li>
+<li>Audit crédité à 100 % sur le forfait suivant</li>
+<li>Workflows dans TON compte n8n, export JSON remis</li>
+<li>Devise CAD · Québec</li>
+</ul>
+</header>
+
+<h2>01 — Le problème</h2>
+<p>Une boîte de courriels pleine de demandes clients, et personne ne sait lesquelles sont répondues. Un devis envoyé dont on oublie la relance. Des chiffres recopiés à la main dans Excel chaque semaine.</p>
+<p>Ce n'est pas un manque de travail : c'est du travail recopié. Une demande client arrive par courriel, quelqu'un la retape dans un tableau, l'envoie à un collègue, puis l'oublie. Le même trajet, chaque semaine.</p>
+<div class="card">
+<h3>Ce que j'automatise</h3>
+<ul class="clean">
+<li><strong>Courriel → CRM / tableau</strong> — les demandes clients entrent dans une boîte; elles atterrissent dans Google Sheets ou Notion avec expéditeur, sujet et résumé, filtrées pour rejeter le système (<code>no-reply</code>, <code>noreply</code>, adresses invalides).</li>
+<li><strong>Devis → relance</strong> — tu envoies un devis, un formulaire le note; après le délai que tu choisis, le client reçoit une relance polie et le journal garde la trace.</li>
+<li><strong>Données → tableau de bord</strong> — un outil envoie ses chiffres; le webhook calcule les totaux et sert une page claire, plus la feuille Google pour l'historique.</li>
+<li><strong>Sur mesure</strong> — facture reçue → saisie, formulaire de contact → réponse + tâche, veille → résumé.</li>
+</ul>
+<p class="small">Trois modèles n8n existent déjà, écrits et documentés : ce sont les points de départ. Après, on adapte à tes outils.</p>
+</div>
+
+<h2>02 — Ce que le client reçoit</h2>
+<p>Chaque mandat comprend, noir sur blanc :</p>
+<div class="card">
+<h3>Les workflows construits dans ton compte n8n <span class="price">inclus</span></h3>
+<p class="small">Construits chez toi, pas chez moi. Les comptes sont à toi, les identifiants (credentials) sont créés chez toi, jamais copiés chez moi.</p>
+</div>
+<div class="card">
+<h3>L'export JSON de chaque flux <span class="price">inclus</span></h3>
+<p class="small">Le fichier <code>.json</code> du workflow t'appartient : tu peux le relire, le sauvegarder, le réimporter ou l'héberger toi-même.</p>
+</div>
+<div class="card">
+<h3>Un README par flux <span class="price">inclus</span></h3>
+<p class="small">Déclencheur, étapes, où regarder quand ça bloque, comment tester. Écrit pour la personne qui va l'utiliser, pas pour un développeur.</p>
+</div>
+<div class="card">
+<h3>La recette en direct, devant toi <span class="price">inclus</span></h3>
+<p class="small">Tu déclenches chaque flux devant moi : on regarde la ligne apparaître dans la feuille, le courriel partir, le tableau se remplir. Exécution n8n réussie + ligne dans la feuille ou courriel reçu = preuve. Si ce n'est pas conforme au mandat, je corrige.</p>
+</div>
+<div class="card">
+<h3>La séance de passation <span class="price">inclus</span></h3>
+<p class="small">60 minutes pour te montrer où tout se pilote, comment lire un journal d'exécution et comment désactiver un flux sans rien casser.</p>
+</div>
+<div class="card">
+<h3>Le mandat d'une page <span class="price">inclus</span></h3>
+<p class="small">Flux exacts, critères de recette, prix fixe, ce qui est exclu. Signé avant tout travail. Aucune date, aucun délai n'y figure : le calendrier t'appartient.</p>
+</div>
+
+<h2>03 — Les trois paliers</h2>
+
+<div class="tier">
+<div class="badge">Palier 01</div>
+<h3>Audit — tes flux</h3>
+<div class="amount">250 $ CAD</div>
+<p class="small"><strong>Le constat, avant de construire.</strong></p>
+<ul class="clean">
+<li>Entrevue de 60 à 90 minutes pour cartographier tes flux</li>
+<li>Inventaire : courriels, devis, facturation, relances, saisie</li>
+<li>Matrice effort / impact en clair</li>
+<li>3 à 5 automatisations candidates avec prérequis et complexité (en mots : simple / moyen / complexe)</li>
+<li>Rapport de 5 à 8 pages</li>
+<li>Appel de 45 minutes pour le présenter</li>
+<li><strong>Crédité à 100 %</strong> si tu prends le forfait 02 ou 03</li>
+</ul>
+<p class="small"><strong>Critère de clôture :</strong> rapport remis + appel tenu + client confirme la réception.<br>
+<strong>Non inclus :</strong> construction de flux, achat de licences, refonte de tes outils.</p>
+<p class="small"><strong>Après 01 :</strong> tu sais exactement quel flux automatiser, dans quel ordre, et pourquoi. Tu peux t'en servir même si tu ne me prends pas après.</p>
+<a class="cta2" href="mailto:echo.libellule@gmail.com?subject=Automatisation%20de%20flux%20(n8n)%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20parler%20d%27automatisation%20de%20flux.%0A%0AMon%20entreprise%20%3A%20%0ALe%20flux%20qui%20me%20co%C3%BBte%20le%20plus%20cher%20%3A%20%0AMes%20outils%20(Sheets%2C%20Notion%2C%20CRM%2C%20courriel)%20%3A%20%0A%0AMerci%2C">Demander l'audit — 250 $ →</a>
+</div>
+
+<div class="tier">
+<div class="badge">Palier 02</div>
+<h3>Deux flux</h3>
+<div class="amount">800 à 1 500 $ CAD</div>
+<p class="small"><strong>Deux flux qui tournent, testés sur tes données.</strong></p>
+<ul class="clean">
+<li>2 workflows n8n construits dans ton compte</li>
+<li>Accès configurés chez toi, secrets jamais copiés chez moi</li>
+<li>Un README par flux : déclencheur, étapes, dépannage</li>
+<li>Recette en direct : tu vois la ligne apparaître, le courriel partir</li>
+<li>Séance de passation de 60 minutes</li>
+<li>2 tours de correction</li>
+<li>Export JSON remis</li>
+</ul>
+<p class="small"><strong>Prix :</strong> 800 $ si les flux tiennent dans les modèles fournis; 1 500 $ s'il y a des API tierces, des conditions ou de l'IA.<br>
+<strong>Critère de clôture :</strong> les critères de recette écrits au mandat sont remplis devant toi + export JSON et README remis.<br>
+<strong>Non inclus :</strong> plus de 2 flux, hébergement d'un serveur, formation d'une équipe, rédaction de documentation interne.</p>
+<p class="small"><strong>Après 02 :</strong> deux tâches répétitives se font sans toi, et tu vois chaque exécution dans ton propre compte.</p>
+<a class="cta2" href="mailto:echo.libellule@gmail.com?subject=Automatisation%20de%20flux%20(n8n)%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20parler%20d%27automatisation%20de%20flux.%0A%0AMon%20entreprise%20%3A%20%0ALe%20flux%20qui%20me%20co%C3%BBte%20le%20plus%20cher%20%3A%20%0AMes%20outils%20(Sheets%2C%20Notion%2C%20CRM%2C%20courriel)%20%3A%20%0A%0AMerci%2C">Demander les deux flux — 800 à 1 500 $ →</a>
+</div>
+
+<div class="tier">
+<div class="badge">Palier 03</div>
+<h3>Système complet</h3>
+<div class="amount">2 500 à 6 000 $ CAD</div>
+<p class="small"><strong>4 à 10 flux interconnectés, supervisés, documentés.</strong></p>
+<ul class="clean">
+<li>Architecture écrite + n8n self-hosted en Docker chez toi</li>
+<li>4 à 10 workflows : devis, facture, encaissement, tableau de bord, alertes</li>
+<li>Alerte courriel ou Telegram quand un flux échoue</li>
+<li>Sauvegarde versionnée des workflows + runbook d'exploitation</li>
+<li>2 séances de formation à ton équipe</li>
+<li>Export complet</li>
+</ul>
+<p class="small"><strong>Critère de clôture :</strong> les flux du mandat passent la recette + runbook et sauvegarde remis + les 2 séances tenues.<br>
+<strong>Non inclus :</strong> tout ce qui n'est pas nommé au mandat, achat de matériel, abonnements tiers.</p>
+<p class="small"><strong>Après 03 :</strong> tes opérations roulent sans qu'une personne soit le goulot.</p>
+<a class="cta2" href="mailto:echo.libellule@gmail.com?subject=Automatisation%20de%20flux%20(n8n)%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20parler%20d%27automatisation%20de%20flux.%0A%0AMon%20entreprise%20%3A%20%0ALe%20flux%20qui%20me%20co%C3%BBte%20le%20plus%20cher%20%3A%20%0AMes%20outils%20(Sheets%2C%20Notion%2C%20CRM%2C%20courriel)%20%3A%20%0A%0AMerci%2C">Demander le système complet — 2 500 à 6 000 $ →</a>
+</div>
+
+<div class="note"><strong>Le forfait 01 (audit, 250 $) est crédité à 100 % sur le forfait 02 ou 03.</strong> Un seul palier à la fois : le 02 se paie 800 à 1 500 $, le 03 de 2 500 à 6 000 $, selon ce que le mandat fixe par écrit.</div>
+
+<h3 style="margin-top:26px;color:var(--gold)">Ce que chaque palier change concrètement</h3>
+<table>
+<tr><th>Palier</th><th>Prix</th><th>Ce que tu obtiens</th></tr>
+<tr><td>01 Audit</td><td>250 $</td><td>Le constat : quels flux coûtent, lesquels automatiser, dans quel ordre. Crédité sur le 02 ou 03.</td></tr>
+<tr><td>02 Deux flux</td><td>800 à 1 500 $</td><td>Deux flux qui tournent dans ton n8n, testés devant toi, JSON + README à toi.</td></tr>
+<tr><td>03 Système complet</td><td>2 500 à 6 000 $</td><td>4 à 10 flux supervisés, documentation, alertes, formation de l'équipe.</td></tr>
+</table>
+
+<h2>04 — La méthode</h2>
+<div class="grid">
+<div class="card"><h3>1. Premier contact</h3><p class="small">Courriel ou Messenger. 20 minutes au téléphone : quel flux te coûte le plus cher ou te fait perdre le plus de temps.</p></div>
+<div class="card"><h3>2. Audit ou mandat direct</h3><p class="small">Si ce n'est pas clair, on fait l'audit (250 $). Si c'est clair, mandat d'une page direct.</p></div>
+<div class="card"><h3>3. Mandat d'une page</h3><p class="small">Flux exacts, critères de recette, prix fixe, ce qui est exclu. Signé avant tout travail.</p></div>
+<div class="card"><h3>4. Construction dans ton n8n</h3><p class="small">Je construis chez toi, avec les accès que tu m'accordes par écrit.</p></div>
+<div class="card"><h3>5. Recette devant toi</h3><p class="small">Tu déclenches chaque flux. On regarde la preuve : exécution n8n réussie + ligne dans la feuille ou courriel reçu.</p></div>
+<div class="card"><h3>6. Paiement et remise</h3><p class="small">50 % à l'acceptation, 50 % à la recette. Interac, virement ou lien de paiement. Export JSON et README remis.</p></div>
+</div>
+<p class="note">Aucune date, aucune durée, aucune échéance n'est inscrite dans cette offre ni dans le plan d'action. Les étapes sont numérotées et leur critère de clôture est écrit; le calendrier t'appartient. Le travail démarre quand les accès et un échantillon de données sont fournis, et la recette arrive quand les critères sont remplis.</p>
+
+<h2>05 — Ce que je ne promets pas (limites honnêtes)</h2>
+<div class="warn">
+<h3>Les limites, mot pour mot</h3>
+<ol class="clean">
+<li><strong>Aucun délai promis.</strong> Pas de date arbitraire, pas de « en 48 heures » : la recette arrive quand les critères écrits au mandat sont remplis.</li>
+<li><strong>Aucun gain chiffré promis</strong> en heures ou en argent avant d'avoir mesuré chez toi. Tout chiffre non mesuré sera étiqueté <code>HYPOTHÈSE</code> ou <code>NON VÉRIFIÉ</code>.</li>
+<li><strong>La recette, pas la perfection.</strong> Si un flux est conforme aux critères écrits, il est livré; le reste va au mandat suivant.</li>
+<li><strong>L'IA est un outil faillible.</strong> Utilisée seulement où ça aide (résumé, extraction) : on la teste sur un échantillon et on la supervise au début. Le reste, c'est de la logique déterministe.</li>
+<li><strong>Les données et mots de passe restent chez toi.</strong> Comptes à toi, identifiants créés chez toi, workflows à toi. Je repars avec rien.</li>
+<li><strong>Les services tiers peuvent changer.</strong> Google Sheets, Notion, ton fournisseur de courriel ou n8n peuvent modifier une API ou un tarif : ce n'est pas sous mon contrôle.</li>
+<li><strong>Un CRM maison ou un outil non couvert</strong> se fait par API : c'est dans le prix haut du forfait 02 ou dans le forfait 03, jamais promis comme gratuit.</li>
+<li><strong>Aucune garantie de résultat d'affaires</strong> (ventes, conversions, trafic) : on automatise un trajet, on ne promet pas ce que le client en fait.</li>
+<li><strong>Pas de données clients inventées ni de démonstration truquée.</strong> Les trois modèles T1, T2 et T3 existent, sont documentés et vérifiables — un reçu de vérification est joint au dossier de l'offre.</li>
+</ol>
+</div>
+<div class="note"><strong>Honnêteté de référence :</strong> aucun mandat d'automatisation livré à un client payant à ce jour. Trois modèles n8n sont écrits, documentés et vérifiés localement (reçus de vérification joints). Aucun client ni résultat n'est inventé sur cette page.</div>
+
+<h2>06 — Pour qui</h2>
+<div class="grid">
+<div class="card"><h3>C'est pour toi si…</h3>
+<ul class="clean">
+<li>PME du Saguenay qui recopie les mêmes affaires chaque semaine</li>
+<li>Tu reçois des demandes clients par courriel et tu perds le fil</li>
+<li>Tu envoies des devis et les relances t'échappent</li>
+<li>Tu veux que les workflows t'appartiennent, exportables, hébergeables chez toi</li>
+</ul></div>
+<div class="card"><h3>Ce n'est pas pour toi si…</h3>
+<ul class="clean">
+<li>Tu veux une garantie de gain chiffré avant tout travail : je ne la donne pas.</li>
+<li>Tu veux un délai chiffré avant d'agir : je ne promets pas de date.</li>
+<li>Tu veux que je garde tes identifiants ou tes données : non.</li>
+<li>Tu veux une refonte complète de tes systèmes : ce n'est pas ce mandat.</li>
+</ul></div>
+</div>
+
+<h2>07 — Prix et paiement</h2>
+<div class="pricebox">
+<div class="cur">Automatisation de flux — n8n</div>
+<div class="amount">250 $</div>
+<div class="cur">CAD · Audit · 800 à 1 500 $ deux flux · 2 500 à 6 000 $ système complet</div>
+<p class="small" style="margin-top:14px">Vendeur : Humain à tout faire Inc. — Kevin Thibault, Saguenay (QC).</p>
+<a class="cta" href="mailto:echo.libellule@gmail.com?subject=Automatisation%20de%20flux%20(n8n)%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20parler%20d%27automatisation%20de%20flux.%0A%0AMon%20entreprise%20%3A%20%0ALe%20flux%20qui%20me%20co%C3%BBte%20le%20plus%20cher%20%3A%20%0AMes%20outils%20(Sheets%2C%20Notion%2C%20CRM%2C%20courriel)%20%3A%20%0A%0AMerci%2C">Écrire pour demander un audit →</a>
+</div>
+<div class="card">
+<h3>Modalités</h3>
+<ul class="clean">
+<li><strong>Devise :</strong> dollars canadiens (CAD).</li>
+<li><strong>Modalité proposée :</strong> audit payable à la commande; forfaits 02 et 03 : 50 % à l'acceptation, 50 % à la recette. À confirmer dans le mandat.</li>
+<li><strong>Paiement :</strong> Interac e-Transfer sur demande, virement ou lien de paiement. Écris à <a href="mailto:echo.libellule@gmail.com">echo.libellule@gmail.com</a>.</li>
+<li><strong>USDC (optionnel) :</strong> Solana <code>7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS</code>.</li>
+<li><strong>Taxes :</strong> aucun montant de taxe n'est affiché sur cette page; il est précisé au mandat.</li>
+</ul>
+<p class="small">Aucun paiement n'est traité sur cette page. Rien n'est facturé avant qu'un mandat écrit d'une page soit accepté.</p>
+</div>
+
+<h2>08 — Questions courtes</h2>
+<details><summary>Est-ce que tu garantis que ça va marcher?</summary><p>Le critère de recette est écrit noir sur blanc dans le mandat. Le jour de la recette, tu déclenches, on regarde la preuve : exécution n8n réussie + ligne dans la feuille ou courriel reçu. Si ce n'est pas conforme, je corrige.</p></details>
+<details><summary>Combien de temps ça prend?</summary><p>Je ne pose pas de dates arbitraires : ça démarre dès que j'ai les accès et un échantillon de données, et la recette arrive quand les critères sont remplis.</p></details>
+<details><summary>Est-ce que je dois être sur Google Sheets?</summary><p>Non. Google Sheets et Notion sont les destinations des modèles fournis. Pour un CRM maison ou un autre outil, ça se fait par API : c'est dans le prix haut du forfait 02 ou dans le forfait 03.</p></details>
+<details><summary>Pourquoi 250 $ pour un audit si je ne construis rien?</summary><p>Parce que tu repars avec un rapport utilisable : la liste de tes flux, les 3 à 5 automatisations qui valent la peine, ce que chacune demande. Tu peux t'en servir même si tu ne me prends pas après. Et si tu me prends, les 250 $ sont crédités.</p></details>
+<details><summary>Est-ce que mes données et mes mots de passe sont chez toi?</summary><p>Non. Les comptes sont à toi, les identifiants sont créés chez toi, les workflows t'appartiennent. Je repars avec rien.</p></details>
+<details><summary>Est-ce que tu utilises l'IA?</summary><p>Seulement où ça aide (résumé, extraction). L'IA est un outil faillible : on la teste sur un échantillon et on la supervise au début. Le reste, c'est de la logique déterministe.</p></details>
+<details><summary>Mes paquets de courriels ne sont pas des clients</summary><p>Justement : le filtre du modèle T1 rejette <code>no-reply</code>, <code>noreply</code> et les adresses invalides. Si ta boîte est chaotique, on resserre les règles pendant la construction.</p></details>
+<details><summary>Pourquoi pas Zapier ou Make?</summary><p>Ce sont de bons outils. Ce que je livre en n8n : les workflows sont exportables, tu les possèdes, et on peut même les héberger chez toi. Si tu es déjà sur Zapier, je peux m'y adapter.</p></details>
+
+<p class="note"><strong>Prêt à savoir quel flux te coûte le plus cher?</strong> Écris en deux lignes : ton entreprise, le flux qui te fatigue, tes outils. Je te dis si ça vaut la peine. Si c'est non, je te le dis. <a href="mailto:echo.libellule@gmail.com?subject=Automatisation%20de%20flux%20(n8n)%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20parler%20d%27automatisation%20de%20flux.%0A%0AMon%20entreprise%20%3A%20%0ALe%20flux%20qui%20me%20co%C3%BBte%20le%20plus%20cher%20%3A%20%0AMes%20outils%20(Sheets%2C%20Notion%2C%20CRM%2C%20courriel)%20%3A%20%0A%0AMerci%2C">echo.libellule@gmail.com</a></p>
+
+<footer>
+Automatisation de flux (n8n) · Kevin Thibault · Humain à tout faire Inc. · Saguenay, Québec — 250 $ · 800 à 1 500 $ · 2 500 à 6 000 $ CAD.<br>
+Aucun délai promis. Aucun gain chiffré promis avant mesure. Aucun mandat d'automatisation livré à un client payant à ce jour : les trois modèles n8n sont des points de départ documentés et vérifiés localement.<br>
+<ul class="clean" style="margin-top:8px">
+<li><a href="index.html">Vitrine Libellule ECO</a></li>
+<li><a href="catalogue.html">Catalogue des offres</a></li>
+<li><a href="ia-locale.html">IA locale privée (cabinet)</a></li>
+<li><a href="formation-mfor.html">Formation IA locale (MFOR)</a></li>
+<li><a href="geo-aeo.html">Présence IA (GEO/AEO)</a></li>
+<li><a href="audit-code.html">Audit de code P0-P3</a></li>
+<li><a href="https://www.humainatoutfaire.com">humainatoutfaire.com</a></li>
+<li><a href="mailto:echo.libellule@gmail.com">echo.libellule@gmail.com</a></li>
+</ul>
+</footer>
+</div>
+</body></html>
