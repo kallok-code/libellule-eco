@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit de code P0-P3 — 249–499 $, 995 $, 1 500–3 500 $ CAD | Libellule ECO</title>
+<meta name="description" content="Audit de code P0-P3 d'un dépôt réel, livré en rapport publiable : fichier:ligne, extrait exact, preuve rejouable. Trois forfaits : PR 249-499 $, Module 995 $, Complet 1 500-3 500 $ CAD. Échantillon public WHISPER-ECHO : 0 P0, 0 P1, 5 P2, 5 P3, 192 tests PASS (échantillon interne).">
+<meta name="theme-color" content="#071015">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Audit de code P0-P3 — PR, Module, Complet | Libellule ECO">
+<meta property="og:description" content="Rapport d'audit publiable : fichier:ligne, extrait exact, preuve rejouable. 249-499 $ / 995 $ / 1 500-3 500 $ CAD.">
+<meta property="og:locale" content="fr_CA">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/audit-code.html">
+<style>
+:root{--bg:#071015;--gold:#F6CE82;--txt:#E8E4DA;--dim:#9aa7ae;--line:#21313c;--card:#0b1820cc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#12212b 0%,var(--bg) 60%);background-attachment:fixed;color:var(--txt);font:16px/1.65 'Segoe UI',system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:900px;margin:0 auto;padding:44px 20px 72px}
+a{color:var(--gold)}
+h1{font-size:clamp(2rem,6vw,2.9rem);line-height:1.12;margin:.15em 0 .3em;color:var(--gold);letter-spacing:.3px}
+h2{color:var(--gold);font-size:1.02rem;text-transform:uppercase;letter-spacing:2px;margin-top:52px;border-bottom:1px solid #24343f;padding-bottom:8px}
+h3{margin:0 0 6px;font-size:1.12rem;color:#fff}
+p{margin:.6em 0}
+.kicker{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+.tag{color:var(--dim);font-size:1.12rem;max-width:660px}
+.cta{display:inline-block;background:var(--gold);color:#071015;font-weight:700;font-size:1.05rem;text-decoration:none;padding:16px 26px;border-radius:12px;margin:22px 0 10px;letter-spacing:.3px;box-shadow:0 8px 28px -10px #f6ce8280}
+.cta:hover{filter:brightness(1.08)}
+.cta-note{display:block;color:var(--dim);font-size:.9rem;margin-top:2px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.facts li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 13px;font-size:.88rem;color:var(--txt)}
+.card{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:18px 20px;margin:14px 0}
+.card .small{color:var(--dim);font-size:.93rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid .card{margin:0}
+.price{color:var(--gold);font-weight:600;float:right;white-space:nowrap}
+ul.clean{margin:.4em 0;padding-left:1.2em}
+ul.clean li{margin:.35em 0}
+.warn{border:1px solid #4a3a1c;background:#1a1408cc;border-radius:14px;padding:16px 20px;margin:14px 0}
+.warn h3{color:var(--gold)}
+.note{border-left:3px solid var(--gold);background:#0b182080;border-radius:0 12px 12px 0;padding:12px 16px;margin:16px 0;color:var(--txt)}
+.small{color:var(--dim);font-size:.92rem}
+code{background:#12222c;padding:2px 6px;border-radius:6px;word-break:break-all;font-size:.9em}
+.pricebox{border:1px solid var(--gold);border-radius:16px;padding:24px 22px;background:#0c1a23cc;text-align:center;margin:18px 0}
+.pricebox .amount{font-size:clamp(2.4rem,9vw,3.4rem);color:var(--gold);font-weight:700;line-height:1}
+.pricebox .cur{color:var(--dim);font-size:.95rem;letter-spacing:1px;text-transform:uppercase}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#0b182099}
+details summary{cursor:pointer;font-weight:600;color:#fff}
+details p{color:var(--txt);margin:.6em 0 0}
+footer{margin-top:56px;color:var(--dim);font-size:.85rem;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:640px){
+ .wrap{padding:30px 16px 60px}
+ .grid{grid-template-columns:1fr}
+ .cta{display:block;text-align:center}
+ h2{margin-top:40px}
+}
+
+/* ajouts pages offres — meme DA sombre+or */
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem}
+th,td{text-align:left;padding:8px 9px;border-bottom:1px solid #1c2a34;vertical-align:top}
+th{color:var(--gold);font-weight:600}
+.badge{display:inline-block;font-size:.74rem;letter-spacing:.8px;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin:6px 0 4px;border:1px solid #6b5628;color:var(--gold);background:#1c1709;width:max-content;max-width:100%}
+.tier{border:1px solid var(--gold);border-radius:16px;padding:20px 20px 18px;background:#0c1a23cc;margin:14px 0}
+.tier h3{color:var(--gold);font-size:1.22rem}
+.tier .amount{color:var(--gold);font-weight:700;font-size:1.5rem}
+.tier .small{color:var(--dim);font-size:.93rem}
+.cta2{display:inline-block;background:transparent;color:var(--gold);border:1px solid var(--gold);font-weight:600;font-size:.96rem;text-decoration:none;padding:11px 18px;border-radius:12px;margin-top:8px}
+.cta2:hover{background:#1a1408}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+.kpi div{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 10px;text-align:center}
+.kpi b{display:block;color:var(--gold);font-size:1.45rem;line-height:1.1}
+.kpi span{color:var(--dim);font-size:.8rem;letter-spacing:.5px;text-transform:uppercase}
+@media(max-width:640px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body><div class="wrap">
+
+<header>
+<span class="kicker">Audit de code · P0-P3</span>
+<h1>Un rapport d'audit de code que tu peux montrer à ton équipe ou à ton assureur.</h1>
+<p class="tag">Audit d'un dépôt réel, livré en rapport publiable. Un constat = une ligne défendable : fichier et numéro de ligne, extrait exact, scénario, impact, correctif proposé, preuve rejouable. Zéro constat inventé.</p>
+<a class="cta" href="mailto:echo.libellule@gmail.com?subject=Audit%20de%20code%20P0-P3%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20un%20audit%20de%20code%20P0-P3.%0A%0AForfait%20(PR%20%2F%20Module%20%2F%20Complet)%20%3A%20%0AD%C3%A9p%C3%B4t%20et%20commit%20%3A%20%0ALangage%20%2F%20pile%20%3A%20%0A%0AMerci%2C">Écrire pour cadrer un audit →</a>
+<span class="cta-note">Réponse par courriel. Aucun paiement n'est prélevé sur cette page.</span>
+<ul class="facts">
+<li>3 forfaits : PR 249–499 $ · Module 995 $ · Complet 1 500–3 500 $ CAD</li>
+<li>Grille publique P0-P3</li>
+<li>Preuves rejouables + scripts de sonde remis</li>
+<li>50 % à l'acceptation · 50 % à la remise</li>
+</ul>
+</header>
+
+<h2>01 — Le problème</h2>
+<p>Un rapport d'audit qui dit « il y a des problèmes de sécurité » ne sert à rien. Ce qui sert, c'est une ligne que ton développeur peut reproduire, dans un fichier précis, avec la sortie de commande qui le prouve.</p>
+<p>C'est ce que je livre : une revue statique et des sondes locales reproductibles, classées sur une grille publique, avec les forces vérifiées et les limites écrites mot pour mot. Le vide est un résultat : si aucun défaut majeur n'existe, le rapport le dit aussi nettement qu'un P0.</p>
+
+<h2>02 — Ce que le client reçoit</h2>
+<div class="card"><h3>Le rapport publiable au format P0-P3 <span class="price">toujours</span></h3><p class="small">Résumé exécutif, méthode, constats, forces vérifiées, plan d'action, limites. Écrit pour être montré à ton équipe ou à ton assureur (la mention « échantillon » est retirée sur un mandat).</p></div>
+<div class="card"><h3>Un constat = une ligne défendable <span class="price">toujours</span></h3><p class="small">Identifiant (<code>F-01</code>), niveau, fichier et numéro de ligne, extrait exact, scénario, impact, correctif proposé, critère de clôture, complexité en mots (simple / moyen / complexe) et nombre de fichiers touchés.</p></div>
+<div class="card"><h3>La preuve d'exécution <span class="price">toujours</span></h3><p class="small">Sortie brute des tests, des sondes, des requêtes HTTP rejouables. Les scripts de sonde sont remis avec le rapport. Aucune écriture dans le dépôt du client.</p></div>
+<div class="card"><h3>Le registre des lacunes de tests <span class="price">toujours</span></h3><p class="small">Ce qui n'est pas testé, et le test précis à ajouter.</p></div>
+<div class="card"><h3>Les forces vérifiées <span class="price">toujours</span></h3><p class="small">Ce que le dépôt fait déjà bien, avec la preuve. Un audit qui ne dit que du mal n'est pas crédible.</p></div>
+<div class="card"><h3>Les limites <span class="price">toujours</span></h3><p class="small">Ce qui n'a pas été lu ou pas testé, mot pour mot : <code>NON VÉRIFIÉ</code>, <code>HYPOTHÈSE</code>, <code>UNTESTED</code>.</p></div>
+
+<h3 style="margin-top:24px;color:var(--gold)">Selon le forfait</h3>
+<table>
+<tr><th>Livrable</th><th>PR</th><th>Module</th><th>Complet</th></tr>
+<tr><td>Rapport P0-P3 écrit</td><td>oui</td><td>oui</td><td>oui</td></tr>
+<tr><td>Sondes exécutées et scripts remis</td><td>oui</td><td>oui</td><td>oui</td></tr>
+<tr><td>Registre des tests manquants</td><td>oui</td><td>oui</td><td>oui</td></tr>
+<tr><td>Forces vérifiées</td><td>oui</td><td>oui</td><td>oui</td></tr>
+<tr><td>Plan d'action ordonné</td><td>liste courte</td><td>oui</td><td>oui</td></tr>
+<tr><td>Revue ligne à ligne du périmètre</td><td>petites portions</td><td>oui, tout le module</td><td>oui, tout le dépôt</td></tr>
+<tr><td>Séance de lecture orale du rapport</td><td>non</td><td>non</td><td>oui</td></tr>
+<tr><td>Correction du code</td><td>non (avis seulement)</td><td>non (avis seulement)</td><td>non (avis seulement) — devis séparé</td></tr>
+<tr><td>Relecture du correctif après intervention du client</td><td>non</td><td>oui, sur le module</td><td>oui, sur les constats</td></tr>
+</table>
+
+<h2>03 — Les trois forfaits</h2>
+
+<div class="tier">
+<div class="badge">Forfait 1</div>
+<h3>PR</h3>
+<div class="amount">249 – 499 $ CAD</div>
+<p class="small">Pour une pull request ou un petit changement.</p>
+<ul class="clean">
+<li>Constat(s) P0-P3 sur le périmètre exact de la PR</li>
+<li>Avis de fusion utilisable</li>
+<li>Sondes ciblées exécutées, scripts remis</li>
+<li>Registre des tests manquants + forces vérifiées</li>
+<li>Liste courte du plan d'action</li>
+</ul>
+<p class="small"><strong>Le prix bas</strong> s'applique quand le périmètre est simple à fermer (une couche, peu de fichiers); <strong>le prix haut</strong> quand il est complexe (plusieurs couches, I/O, concurrence, format de fichier, migrations). Le périmètre chiffré est fixé avant d'écrire, par écrit, dans un mandat d'une page.</p>
+<a class="cta2" href="mailto:echo.libellule@gmail.com?subject=Audit%20de%20code%20P0-P3%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20un%20audit%20de%20code%20P0-P3.%0A%0AForfait%20(PR%20%2F%20Module%20%2F%20Complet)%20%3A%20%0AD%C3%A9p%C3%B4t%20et%20commit%20%3A%20%0ALangage%20%2F%20pile%20%3A%20%0A%0AMerci%2C">Demander le forfait PR →</a>
+</div>
+
+<div class="tier">
+<div class="badge">Forfait 2</div>
+<h3>Module</h3>
+<div class="amount">995 $ CAD</div>
+<p class="small">Pour un module, un dossier, une surface (ex. <code>src/webhooks</code>, un adaptateur, une page).</p>
+<ul class="clean">
+<li>Rapport P0-P3 du module</li>
+<li>Revue ligne à ligne de tout le module : entrées, sorties, droits, erreurs</li>
+<li>Tests manquants + forces vérifiées</li>
+<li>Plan d'action ordonné</li>
+<li>Relecture du correctif après l'intervention du client, sur le module</li>
+</ul>
+<p class="small"><strong>Critère de clôture :</strong> rapport P0-P3 du module remis + relecture du correctif faite sur le module. Correction du code : avis seulement, devis séparé.</p>
+<a class="cta2" href="mailto:echo.libellule@gmail.com?subject=Audit%20de%20code%20P0-P3%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20un%20audit%20de%20code%20P0-P3.%0A%0AForfait%20(PR%20%2F%20Module%20%2F%20Complet)%20%3A%20%0AD%C3%A9p%C3%B4t%20et%20commit%20%3A%20%0ALangage%20%2F%20pile%20%3A%20%0A%0AMerci%2C">Demander le forfait Module →</a>
+</div>
+
+<div class="tier">
+<div class="badge">Forfait 3</div>
+<h3>Complet</h3>
+<div class="amount">1 500 – 3 500 $ CAD</div>
+<p class="small">Pour tout le dépôt : authentification, données, réseau, fichiers, tests.</p>
+<ul class="clean">
+<li>Rapport P0-P3 complet : authentification, données, réseau sortant, fichiers, concurrence, migrations, chaîne de tests</li>
+<li>Plan d'action ordonné</li>
+<li>Séance de lecture orale du rapport</li>
+<li>Relecture des constats après l'intervention du client</li>
+<li>Registre des tests manquants + forces vérifiées</li>
+</ul>
+<p class="small"><strong>Critère de clôture :</strong> rapport complet remis + séance tenue + relecture des constats faite. Le prix haut s'applique quand plusieurs couches peuvent se contredire.</p>
+<a class="cta2" href="mailto:echo.libellule@gmail.com?subject=Audit%20de%20code%20P0-P3%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20un%20audit%20de%20code%20P0-P3.%0A%0AForfait%20(PR%20%2F%20Module%20%2F%20Complet)%20%3A%20%0AD%C3%A9p%C3%B4t%20et%20commit%20%3A%20%0ALangage%20%2F%20pile%20%3A%20%0A%0AMerci%2C">Demander le forfait Complet →</a>
+</div>
+
+<h2>04 — La grille P0-P3</h2>
+<table>
+<tr><th>Niveau</th><th>Définition</th><th>Exemples</th><th>Traitement dans le rapport</th></tr>
+<tr><td><strong>P0 — critique</strong></td><td>exploit ou perte de données sans authentification préalable, ou avec une simple clé de locataire</td><td>contournement d'autorisation, injection SQL, secret dans l'historique git, reprise sur un chemin arbitraire</td><td>en tête, avec scénario d'exploitation et preuve rejouée</td></tr>
+<tr><td><strong>P1 — majeur</strong></td><td>défaut exploitable ou bloquant, conditions modestes</td><td>clé de rotation acceptée indéfiniment, webhook vers une destination interne, absence de relecture des droits dans la transaction</td><td>section dédiée, impact et correctif</td></tr>
+<tr><td><strong>P2 — mineur</strong></td><td>robustesse, sémantique HTTP fausse, défaut latent, écart de contrat</td><td>500 au lieu de 400, plafond absent, drapeau vendu non implémenté, diffusion par défaut</td><td>section dédiée, impact borné</td></tr>
+<tr><td><strong>P3 — amélioration</strong></td><td>hygiène, documentation, chaîne d'outils</td><td>dérive de versions, épinglage par tag, permissions de fichier</td><td>tableau, correctif court</td></tr>
+</table>
+<p class="small">Un seul niveau par constat : le rapport ne gonfle pas un P3 en P1 pour justifier la facture. La grille est publique et se discute contre le rapport, ligne par ligne.</p>
+
+<h2>05 — La méthode</h2>
+<div class="grid">
+<div class="card"><h3>1. Cadrage</h3><p class="small">Périmètre écrit, commit audité, ce qui est hors périmètre.</p></div>
+<div class="card"><h3>2. Inventaire</h3><p class="small">Fichiers, lignes, dépendances, historique, secrets suivis.</p></div>
+<div class="card"><h3>3. Lecture ciblée</h3><p class="small">Authentification, autorisations, entrées, SQL, fichiers, réseau sortant, concurrence, migrations.</p></div>
+<div class="card"><h3>4. Recherche de motifs</h3><p class="small"><code>eval</code>, <code>innerHTML</code>, <code>shell=True</code>, <code>pickle</code>, concaténation SQL, comparaisons de secrets, écritures disque.</p></div>
+<div class="card"><h3>5. Sondes locales</h3><p class="small">Requêtes et cas limites contre un serveur ou une base temporaire, jamais contre la production du client.</p></div>
+<div class="card"><h3>6. Classement</h3><p class="small">P0 à P3, un constat par ligne, rien d'inventé.</p></div>
+<div class="card"><h3>7. Rapport</h3><p class="small">Rédaction, relecture, remise des scripts de preuve.</p></div>
+<div class="card"><h3>8. Séance (Complet)</h3><p class="small">Lecture du rapport, questions, arbitrage de l'ordre de correction.</p></div>
+</div>
+<p class="note">Aucune date, aucune durée, aucun « sous X jours » n'est inscrit dans cette offre ni dans le plan d'action. À la place : la complexité en mots, le nombre de fichiers touchés, un critère de clôture mesurable et un ordre de passage numéroté.</p>
+
+<h2>06 — L'échantillon public : WHISPER-ECHO</h2>
+<p>La preuve est fournie avec l'offre : un audit réel de notre propre dépôt public, en lecture seule. <strong>Mention portée sur l'échantillon : échantillon interne WHISPER-ECHO — pas un mandat client.</strong> Il prouve la méthode, pas un mandat.</p>
+<div class="kpi">
+<div><b>0</b><span>P0 critique</span></div>
+<div><b>0</b><span>P1 majeur</span></div>
+<div><b>5</b><span>P2 mineur</span></div>
+<div><b>5</b><span>P3 amélioration</span></div>
+</div>
+<table>
+<tr><th>Champ</th><th>Valeur</th></tr>
+<tr><td>Dépôt</td><td><code>github.com/kallok-code/WHISPER-ECHO</code></td></tr>
+<tr><td>Commit audité</td><td><code>f9077aa</code> — branche <code>main</code>, arbre de travail propre</td></tr>
+<tr><td>Nature</td><td>Revue statique + sondes locales reproductibles, hors ligne, sans test d'intrusion</td></tr>
+<tr><td>Fichiers texte comptés</td><td>140 fichiers, 19 418 lignes</td></tr>
+<tr><td>Constats</td><td>10 : 0 P0, 0 P1, 5 P2, 5 P3</td></tr>
+<tr><td>Tests exécutés</td><td>192 tests, <strong>192 PASS</strong>, 0 échec, en 6,8 s (<code>node --test test/</code>)</td></tr>
+<tr><td>Vérification statique</td><td>PASS, 75 fichiers (<code>node scripts/check.mjs</code>)</td></tr>
+<tr><td>Dépendances npm</td><td>0 (runtime : <code>node:http</code>, <code>node:sqlite</code>, <code>node:crypto</code>)</td></tr>
+</table>
+<p class="small"><strong>Lecture honnête :</strong> aucun contournement d'authentification, aucune injection SQL, aucun chemin traversable, aucun secret dans l'historique git n'a été trouvé. Le défaut le plus concret (F-01) est un 500 au lieu d'un 400 sur une URL mal encodée, reproduit sur 5 routes; il n'affecte ni l'intégrité ni la confidentialité des données. Les constats mesurés sont publiés tels quels : 5 P2, 5 P3.</p>
+<div class="card">
+<h3>Les 10 constats de l'échantillon</h3>
+<table>
+<tr><th>ID</th><th>Niveau</th><th>Titre</th><th>Fichier pivot</th></tr>
+<tr><td>F-01</td><td>P2</td><td>URL mal encodée → 500 <code>internal_error</code> au lieu de 400</td><td><code>src/server.mjs:304</code></td></tr>
+<tr><td>F-02</td><td>P2</td><td>Aucun plafond de flux SSE simultanés par instance</td><td><code>src/server.mjs:443</code></td></tr>
+<tr><td>F-03</td><td>P2</td><td>Aucun étranglement avant authentification (clés invalides)</td><td><code>src/server.mjs:229</code></td></tr>
+<tr><td>F-04</td><td>P2</td><td><code>emitNotification()</code> diffuse à tous si le propriétaire est omis</td><td><code>src/core.mjs:267</code></td></tr>
+<tr><td>F-05</td><td>P2</td><td>Drapeau <code>features.priority</code> vendu dans <code>/v1/plans</code>, lu par aucun code</td><td><code>config/plans.json:48</code></td></tr>
+<tr><td>F-06</td><td>P3</td><td>Dérive de versions entre <code>package.json</code>, docs, plugin et module</td><td><code>docs/ARCHITECTURE.md:1</code></td></tr>
+<tr><td>F-07</td><td>P3</td><td><code>module.json</code> du popup déclare <code>kind: "popup"</code>, refusé par le chargeur</td><td><code>modules/popup-awen-echo/module.json:4</code></td></tr>
+<tr><td>F-08</td><td>P3</td><td>Actions GitHub épinglées par tag, pas par empreinte de commit</td><td><code>.github/workflows/ci.yml:18</code></td></tr>
+<tr><td>F-09</td><td>P3</td><td><code>admin.key</code> écrit sans <code>flag: 'wx'</code>; <code>mode 0o600</code> sans effet sur Windows</td><td><code>src/cli.mjs:31</code></td></tr>
+<tr><td>F-10</td><td>P3</td><td>WAV de voix à nom prévisible dans le dossier courant + commande PowerShell concaténée</td><td><code>modules/popup-awen-echo/awen_echo_voice.py:34</code></td></tr>
+</table>
+<p class="small">Comptage : <strong>P0 = 0 · P1 = 0 · P2 = 5 · P3 = 5 · total = 10.</strong> Chaque constat du rapport complet porte fichier:ligne, extrait exact, scénario, impact, correctif, critère de clôture et sortie de sonde.</p>
+</div>
+<div class="warn">
+<h3>Ce que l'échantillon dit de la méthode</h3>
+<ul class="clean">
+<li>Les preuves sont mesurées : 40 flux SSE acceptés sans plafond; 300 clés invalides → 300 réponses 401 et 0 réponse 429.</li>
+<li>Le rapport publie aussi les forces : 192 tests PASS, base de tests réelle, 0 dépendance npm, arbre de travail propre.</li>
+<li>Un « 0 P0, 0 P1 » n'est pas caché : le rapport est publié pareil.</li>
+<li>Il s'agit d'un <strong>échantillon interne</strong>, sans client, sans contrat, sans donnée tierce : il ne constitue ni un audit contractuel ni une attestation de conformité.</li>
+</ul>
+</div>
+
+<h2>07 — Garanties honnêtes</h2>
+<ol class="clean">
+<li><strong>Zéro constat inventé.</strong> Chaque constat porte <code>fichier:ligne</code>, extrait exact, et une preuve rejouable. Un constat non prouvable est retiré ou marqué <code>HYPOTHÈSE</code>.</li>
+<li><strong>Zéro preuve fabriquée.</strong> Si une sonde ne peut pas tourner, le rapport l'écrit au lieu de la simuler.</li>
+<li><strong>Le vide est un résultat.</strong> Si aucun défaut majeur n'existe, le rapport le dit aussi nettement qu'un P0.</li>
+<li><strong>Rien sur la production du client.</strong> Les sondes tournent sur un serveur local éphémère ou une copie; jamais contre son service en ligne, sauf mandat écrit séparé.</li>
+<li><strong>Confidentialité.</strong> Rapport remis au client, publication seulement avec son accord écrit. Le dépôt et les extraits ne sortent pas de la relation.</li>
+<li><strong>Rémunération :</strong> 50 % à l'acceptation du mandat, 50 % à la remise du rapport. Si le rapport remis ne contient aucun constat vérifiable alors que le périmètre annoncé avait été écrit, le solde est annulé; le client peut aussi être remboursé si le rapport ne respecte pas le format promis (P0-P3, preuves, limites).</li>
+<li><strong>Un seul niveau par constat :</strong> la grille est publique, elle se discute contre le rapport, ligne par ligne.</li>
+</ol>
+
+<h2>08 — Limites de l'offre</h2>
+<div class="warn">
+<h3>Ce que ce n'est pas</h3>
+<ul class="clean">
+<li>Ce n'est pas un test d'intrusion, ni un audit d'infrastructure, ni une certification (ISO, SOC 2, RGPD).</li>
+<li>Ce n'est pas une revue de chaque ligne si le forfait est PR ou Module : le périmètre écrit fait foi.</li>
+<li>Les niveaux P0-P3 sont une appréciation de risque argumentée, pas une note CVSS calculée.</li>
+<li>Aucune garantie de performance; aucune correction de code comprise (devis séparé).</li>
+<li>Aucun délai inscrit : le client reste maître du calendrier.</li>
+<li>L'échantillon fourni porte la mention « échantillon interne WHISPER-ECHO — pas un mandat client » : il prouve la méthode, il ne prouve pas un mandat.</li>
+<li>Aucun mandat client livré à ce jour : les références viendront des mandats réels, jamais inventées.</li>
+</ul>
+</div>
+
+<h2>09 — Pourquoi ces prix</h2>
+<table>
+<tr><th>Forfait</th><th>Ce que le prix paie</th></tr>
+<tr><td>249 – 499 $</td><td>une lecture concentrée sur un changement, une preuve ciblée, un avis de fusion utilisable</td></tr>
+<tr><td>995 $</td><td>la lecture complète d'un module : entrées, sorties, droits, erreurs, tests manquants, avec sondes</td></tr>
+<tr><td>1 500 – 3 500 $</td><td>la traversée de tout le dépôt : authentification, données, réseau sortant, fichiers, concurrence, migrations, chaîne de tests, plus la séance de lecture</td></tr>
+</table>
+<p class="small">Le prix commence à 249 $ parce qu'une PR se juge sur un diff lisible; il monte avec la surface à lire et le nombre de couches qui peuvent se contredire.</p>
+
+<h2>10 — Pour commander</h2>
+<div class="pricebox">
+<div class="cur">Audit de code P0-P3</div>
+<div class="amount">249 – 3 500 $</div>
+<div class="cur">CAD · PR · Module · Complet</div>
+<p class="small" style="margin-top:14px">Vendeur : Humain à tout faire Inc. — Kevin Thibault, Saguenay (QC).</p>
+<a class="cta" href="mailto:echo.libellule@gmail.com?subject=Audit%20de%20code%20P0-P3%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20un%20audit%20de%20code%20P0-P3.%0A%0AForfait%20(PR%20%2F%20Module%20%2F%20Complet)%20%3A%20%0AD%C3%A9p%C3%B4t%20et%20commit%20%3A%20%0ALangage%20%2F%20pile%20%3A%20%0A%0AMerci%2C">Écrire pour cadrer un audit →</a>
+</div>
+<div class="card">
+<h3>Le déroulement</h3>
+<ol class="clean">
+<li><strong>Cadrage écrit :</strong> tu donnes le dépôt, le commit et le forfait (PR, Module ou Complet). Un mandat d'une page fixe périmètre, hors-périmètre, prix et un nom de personne responsable de l'accès.</li>
+<li><strong>Accès :</strong> lecture du dépôt (clone ou archivage). Aucun accès à la production, aucune clé de production.</li>
+<li><strong>Audit, rapport, séance.</strong> L'échantillon WHISPER-ECHO sert de spécimen de livrable : ce que tu reçois ressemble exactement à ça, avec ou sans la mention « échantillon ».</li>
+</ol>
+<p class="small"><strong>Paiement :</strong> 50 % à l'acceptation, 50 % à la remise. Interac e-Transfer sur demande; lien Stripe Canada à venir. USDC (Solana, optionnel) : <code>7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS</code>. Aucun paiement n'est traité sur cette page.</p>
+</div>
+
+<h2>11 — Questions courtes</h2>
+<details><summary>Et si ton audit ne trouve rien de grave?</summary><p>C'est un résultat valable et il est écrit noir sur blanc : 0 P0, 0 P1, avec les forces vérifiées. L'échantillon WHISPER-ECHO le montre. Le rapport reste utilisable comme preuve de sérieux pour ton équipe ou ton assureur.</p></details>
+<details><summary>Est-ce que tu corriges le code?</summary><p>Non : les forfaits sont des audits, avis seulement. Une correction est un devis séparé. Pour Module et Complet, la relecture du correctif après ton intervention est incluse.</p></details>
+<details><summary>Quel langage / quelle pile?</summary><p>L'échantillon porte sur un dépôt Node.js / Python. La méthode (lecture ciblée, recherche de motifs, sondes locales, grille P0-P3) s'applique à tout dépôt dont le périmètre est lisible; le mandat écrit confirme ce qui est couvert.</p></details>
+<details><summary>Comment sais-tu que le prix bas ou haut s'applique?</summary><p>Il est fixé avant d'écrire, par écrit, dans le mandat d'une page : simple à fermer (une couche, peu de fichiers) → prix bas; complexe (plusieurs couches, I/O, concurrence, migrations) → prix haut. Tu le connais avant de payer.</p></details>
+<details><summary>Est-ce un test d'intrusion ou une certification?</summary><p>Non. C'est une revue statique + des sondes locales reproductibles, hors ligne. Pas de test d'intrusion, pas d'audit d'infrastructure, pas de certification ISO, SOC 2 ou RGPD.</p></details>
+
+<p class="note"><strong>Prêt à faire auditer ton dépôt?</strong> Écris le dépôt, le commit et le forfait (PR, Module ou Complet). Je te réponds avec le périmètre et le prix écrits. <a href="mailto:echo.libellule@gmail.com?subject=Audit%20de%20code%20P0-P3%20%E2%80%94%20demande&body=Bonjour%20Kevin%2C%0A%0Aje%20veux%20un%20audit%20de%20code%20P0-P3.%0A%0AForfait%20(PR%20%2F%20Module%20%2F%20Complet)%20%3A%20%0AD%C3%A9p%C3%B4t%20et%20commit%20%3A%20%0ALangage%20%2F%20pile%20%3A%20%0A%0AMerci%2C">echo.libellule@gmail.com</a></p>
+
+<footer>
+Audit de code P0-P3 · Kevin Thibault · Humain à tout faire Inc. · Saguenay, Québec — 249–499 $ · 995 $ · 1 500–3 500 $ CAD.<br>
+Échantillon interne WHISPER-ECHO — pas un mandat client. Aucun mandat client livré à ce jour. Aucune donnée personnelle collectée sur cette page. Aucun délai promis.<br>
+<ul class="clean" style="margin-top:8px">
+<li><a href="index.html">Vitrine Libellule ECO</a></li>
+<li><a href="catalogue.html">Catalogue des offres</a></li>
+<li><a href="geo-aeo.html">Présence IA (GEO/AEO)</a></li>
+<li><a href="https://www.humainatoutfaire.com">humainatoutfaire.com</a></li>
+<li><a href="mailto:echo.libellule@gmail.com">echo.libellule@gmail.com</a></li>
+</ul>
+</footer>
+</div>
+</body></html>
