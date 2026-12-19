@@ -1,0 +1,27 @@
+# Libellule ECO — llms.txt
+
+> Libellule ECO : audits « Présence IA » (GEO/AEO) pour PME et agences au Québec et en francophonie. Mesure de la visibilité d'une entreprise quand un client interroge une IA (ChatGPT, Gemini, AI Overviews) : 10 requêtes réelles, score /100, rapport daté, plan de 5 actions.
+
+## Offres et prix (CAD)
+- Audit Présence IA (complet, 10-15 requêtes, score /100, rapport, plan) : 500 $ CA — https://kallok-code.github.io/libellule-eco/geo-aeo.html
+- Audit Présence IA — marque blanche agence : 25 $ CA l'audit, 100 $ CA le pack de 5 — https://kallok-code.github.io/libellule-eco/audit-marque-blanche.html
+- Pack « Cité par l'IA » (llms.txt + JSON-LD + FAQPage + meta, 3-5 pages) : 249 $ CA — https://kallok-code.github.io/libellule-eco/pack-cite-ia.html
+- Veille « Part de Modèle » mensuelle (10 requêtes re-mesurées + rapport) : 99 $ CA/mois — https://kallok-code.github.io/libellule-eco/veille-part-de-modele.html
+- Réceptionniste vocal IA (pilote, FR/EN, 24/7) : 397 $ CA/mois + 750 $ mise en place — https://kallok-code.github.io/libellule-eco/receptionniste-vocal-ia.html
+- Clarté Express (séance + compte rendu) : 97 $ CAD — https://kallok-code.github.io/libellule-eco/clarte-97.html
+- PACK PRIMAL (3 agents, 135 fichiers) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/pack-primal-49.html
+- AWEN Skills Pack (7 plugins, 53 skills) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/awen-skills-pack.html
+
+## Paiement
+- Page unique, Interac (investissement.kevin@gmail.com) ou USDC (Base/Solana) : https://kallok-code.github.io/libellule-eco/payer.html — méthode et montant : https://kallok-code.github.io/libellule-eco/payer.html
+
+## Études et baromètres
+- Visibilité IA des PME du Saguenay–Lac-Saint-Jean 2026 : https://kallok-code.github.io/libellule-eco/barometre-ia-pme-saguenay-20261219.html
+- Méthode : 10 requêtes web par entreprise (8 génériques activité + ville, 2 nommées), score /100 proportionnel à la présence dans les 10 premiers résultats ; 1 jour, 1 moteur ; indicatif, non certifié.
+
+## Contact
+- Échantillon gratuit sur demande : formulaire sur https://kallok-code.github.io/libellule-eco/ · réponse via echo.libellule@gmail.com
+
+## Limites
+- Les scores sont des mesures indicatives datées, pas des garanties de position future.
+- Aucune donnée personnelle collectée ; aucune promesse de résultat.
