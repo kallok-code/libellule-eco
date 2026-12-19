@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit de code P0-P3 — PR 499 $ · Module 995 $ · Complet 1 500–3 500 $ CAD | Libellule ECO</title>
+<meta name="description" content="Audit de code P0-P3 d'un dépôt réel, livré en rapport publiable : fichier:ligne, extrait exact, preuve rejouable. Trois paliers : PR 499 $, Module 995 $, Complet 1 500–3 500 $ CAD. Échantillon public WHISPER-ECHO : 0 P0, 0 P1, 5 P2, 5 P3, 192 tests PASS.">
+<meta name="theme-color" content="#06050a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Audit de code P0-P3 — PR, Module, Complet | Libellule ECO">
+<meta property="og:description" content="Chaque constat porte fichier:ligne, extrait exact et preuve rejouable. 499 $ / 995 $ / 1 500–3 500 $ CAD.">
+<meta property="og:locale" content="fr_CA">
+<style>
+:root{
+  --bg:#06050a; --bg2:#0b0912; --panel:#110e1a; --panel2:#161222;
+  --ink:#efeaf8; --muted:#a79fb8; --dim:#736b86;
+  --lav:#d9b8ff; --gold:#ffd58a;
+  --line:rgba(217,184,255,.16); --line-strong:rgba(217,184,255,.32);
+  --p0:#ff8f9c; --p1:#ffb86b; --p2:#d9b8ff; --p3:#8f97b8;
+  --ok:#8fe3b6;
+  --mono:"Cascadia Mono",ui-monospace,Consolas,"SFMono-Regular",monospace;
+  --sans:"Segoe UI Variable Text","Segoe UI",Inter,system-ui,-apple-system,sans-serif;
+  --display:"Segoe UI Variable Display","Segoe UI",Inter,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.62;
+  background:
+    radial-gradient(1100px 560px at 78% -8%, rgba(217,184,255,.16) 0%, rgba(6,5,10,0) 62%),
+    radial-gradient(900px 520px at 8% 12%, rgba(255,213,138,.08) 0%, rgba(6,5,10,0) 58%),
+    radial-gradient(900px 600px at 50% 110%, rgba(120,90,200,.10) 0%, rgba(6,5,10,0) 60%),
+    var(--bg);
+  background-attachment:fixed;
+  font-feature-settings:"kern" 1,"liga" 1,"tnum" 1;
+}
+::selection{background:rgba(217,184,255,.30);color:#fff}
+a{color:var(--lav);text-decoration:none;border-bottom:1px solid rgba(217,184,255,.30)}
+a:hover{color:var(--gold);border-bottom-color:rgba(255,213,138,.5)}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px 72px}
+
+/* barre */
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 0 14px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:var(--lav);box-shadow:0 0 14px rgba(217,184,255,.85)}
+.brand b{color:var(--gold);font-weight:700}
+.bar .where{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+
+/* hero */
+.hero{padding:58px 0 20px}
+.kicker{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-strong);border-radius:999px;padding:5px 14px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--lav);background:rgba(217,184,255,.06)}
+h1{font-family:var(--display);font-weight:800;letter-spacing:-.028em;line-height:1.03;font-size:clamp(2.05rem,5.6vw,3.35rem);margin:.42em 0 .28em}
+h1 em{font-style:normal;color:var(--lav)}
+h1 i{font-style:normal;color:var(--gold)}
+.sub{color:var(--muted);font-size:1.09rem;max-width:720px;margin:0 0 26px}
+.sub b{color:var(--ink);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 8px}
+.btn{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:700;letter-spacing:.2px;font-size:1rem;border:1px solid transparent;transition:transform .1s,filter .12s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(135deg,var(--lav),#b78cf2);color:#150d24;box-shadow:0 12px 34px -14px rgba(217,184,255,.65)}
+.btn-ghost{border-color:var(--line-strong);color:var(--ink);background:rgba(217,184,255,.05)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.cta-note{color:var(--dim);font-size:.88rem}
+
+/* chips */
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:22px 0 0}
+.chips li{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--ink);border:1px solid var(--line);background:rgba(17,14,26,.78);border-radius:999px;padding:5px 13px}
+.chips li b{color:var(--lav);font-weight:700}
+.chips li.gold b{color:var(--gold)}
+
+/* sections */
+section{padding-top:46px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+h2{font-family:var(--display);font-weight:800;letter-spacing:-.018em;font-size:clamp(1.45rem,2.8vw,1.95rem);line-height:1.15;margin:0 0 8px}
+h2 span{color:var(--gold)}
+.lead{color:var(--muted);max-width:760px;margin:0 0 22px}
+h3{font-family:var(--display);font-size:1.12rem;margin:0 0 6px;letter-spacing:-.01em}
+
+/* paliers */
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tier{position:relative;border:1px solid var(--line);border-radius:18px;padding:22px 20px 20px;background:linear-gradient(180deg,rgba(22,18,34,.94),rgba(11,9,18,.94));overflow:hidden}
+.tier:before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,var(--lav),transparent)}
+.tier.featured{border-color:var(--line-strong);box-shadow:0 24px 60px -30px rgba(217,184,255,.55)}
+.tier.featured:before{background:linear-gradient(90deg,var(--gold),var(--lav),transparent)}
+.tier .num{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--dim);text-transform:uppercase}
+.tier .name{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:6px 0 4px}
+.tier .price{font-family:var(--display);font-weight:800;font-size:1.65rem;color:var(--gold);letter-spacing:-.02em;white-space:nowrap}
+.tier .price small{display:block;font-family:var(--mono);font-size:10.5px;font-weight:400;letter-spacing:.12em;color:var(--dim);text-align:right;margin-top:-2px}
+.tier p{color:var(--muted);font-size:.95rem;margin:6px 0 12px}
+.tier ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);padding-top:12px}
+.tier li{font-size:.9rem;color:var(--ink);padding:4px 0 4px 20px;position:relative}
+.tier li:before{content:"›";position:absolute;left:2px;color:var(--lav);font-weight:700}
+.tier .word{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:.86rem;color:var(--dim)}
+.tier .word b{color:var(--lav);font-family:var(--mono);font-weight:700}
+
+/* grille P0-P3 */
+.levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.level{border:1px solid var(--line);border-left:3px solid var(--p3);border-radius:12px;padding:14px 14px 12px;background:rgba(17,14,26,.72)}
+.level .tag{font-family:var(--mono);font-weight:700;font-size:13px;letter-spacing:.08em}
+.level.p0{border-left-color:var(--p0)} .level.p0 .tag{color:var(--p0)}
+.level.p1{border-left-color:var(--p1)} .level.p1 .tag{color:var(--p1)}
+.level.p2{border-left-color:var(--p2)} .level.p2 .tag{color:var(--p2)}
+.level.p3{border-left-color:var(--p3)} .level.p3 .tag{color:var(--p3)}
+.level h4{margin:4px 0 6px;font-size:.95rem;color:var(--ink);font-weight:600}
+.level p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.5}
+
+/* tableau */
+.panel{border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(17,14,26,.9),rgba(9,7,15,.9));padding:6px 18px 8px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px}
+th{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:700;text-align:left;padding:12px 10px;border-bottom:1px solid var(--line-strong)}
+td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;white-space:nowrap;font-family:var(--mono)}
+
+/* listes */
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.item{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:rgba(17,14,26,.66)}
+.item .k{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.item p{margin:4px 0 0;color:var(--muted);font-size:.92rem}
+.item p b{color:var(--ink);font-weight:600}
+
+/* échantillon */
+.sample{border:1px solid var(--line-strong);border-radius:18px;padding:24px 22px;background:
+  radial-gradient(600px 260px at 100% 0%, rgba(217,184,255,.12), rgba(0,0,0,0) 70%),rgba(11,9,18,.92)}
+.sample-head{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.sample-head .badge{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line-strong);border-radius:999px;padding:4px 11px;color:var(--lav)}
+.sample-head .dis{font-size:.82rem;color:var(--dim)}
+.counters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:18px 0 6px}
+.counter{border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center;background:rgba(6,5,10,.55)}
+.counter b{display:block;font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1;letter-spacing:-.02em;color:var(--lav)}
+.counter.zero b{color:var(--ok)}
+.counter span{display:block;margin-top:4px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+pre{font-family:var(--mono);font-size:12.5px;line-height:1.6;color:#d9d2ec;background:rgba(6,5,10,.72);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;margin:14px 0 0;white-space:pre}
+pre .c{color:var(--lav)} pre .g{color:var(--ok)} pre .y{color:var(--gold)}
+code{font-family:var(--mono);font-size:.85em;background:rgba(217,184,255,.08);border:1px solid var(--line);border-radius:6px;padding:1.5px 6px;color:#e4d6fb;word-break:break-word}
+.finding{margin-top:16px;border-left:3px solid var(--p2);padding:2px 0 2px 16px;color:var(--muted);font-size:.93rem}
+.finding b{color:var(--ink)}
+
+/* callout */
+.callout{border:1px solid rgba(255,213,138,.32);border-radius:16px;padding:18px 20px;background:rgba(255,213,138,.055)}
+.callout b{color:var(--gold)}
+.callout p{margin:6px 0 0;color:var(--muted);font-size:.94rem}
+.words{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.words span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;border:1px solid var(--line);border-radius:999px;padding:6px 13px;color:var(--ink);background:rgba(6,5,10,.5)}
+.words span b{color:var(--lav)}
+
+/* garanties */
+.guard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;list-style:none;padding:0;margin:0}
+.guard li{padding:10px 0 10px 26px;position:relative;color:var(--muted);font-size:.94rem;border-bottom:1px solid var(--line)}
+.guard li:before{content:"✓";position:absolute;left:0;top:9px;color:var(--gold);font-weight:700}
+.guard li b{color:var(--ink);font-weight:600}
+
+/* CTA final */
+.final{margin-top:52px;border:1px solid var(--line-strong);border-radius:20px;padding:30px 26px;text-align:center;background:
+  radial-gradient(700px 300px at 50% 0%, rgba(217,184,255,.16), rgba(0,0,0,0) 70%),rgba(11,9,18,.94)}
+.final h2{margin-bottom:8px}
+.final p{color:var(--muted);max-width:640px;margin:0 auto 20px}
+.final .mail{display:inline-block;font-family:var(--mono);font-size:1.02rem;color:#150d24;background:linear-gradient(135deg,var(--gold),#f0bf6a);font-weight:700;padding:14px 24px;border-radius:12px;text-decoration:none;border:none;box-shadow:0 14px 38px -16px rgba(255,213,138,.6)}
+.final .mail:hover{filter:brightness(1.06);color:#150d24}
+.final .fine{font-size:.85rem;color:var(--dim);margin-top:14px}
+
+footer{margin-top:46px;border-top:1px solid var(--line);padding-top:18px;color:var(--dim);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+footer b{color:var(--muted);font-weight:600}
+
+@media(max-width:820px){
+  .tiers{grid-template-columns:1fr}
+  .levels{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .counters{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cols,.guard{grid-template-columns:1fr}
+  .bar .where{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="bar">
+    <div class="brand"><span class="dot"></span><b>HERMES AGENT</b>&nbsp;· Libellule ECO</div>
+    <div class="where">Québec · Lecture seule · Rapport publiable</div>
+  </div>
+
+  <header class="hero">
+    <span class="kicker">Audit de code · grille P0-P3</span>
+    <h1>Votre dépôt, lu comme <em>un adversaire</em> le lirait — <i>puis écrit comme un rapport</i>.</h1>
+    <p class="sub">Un dépôt réel, en lecture seule. Chaque constat porte <b>fichier:ligne</b>, un <b>extrait exact</b> et une <b>preuve rejouable</b> : sortie de commande, de test ou de sonde. Trois paliers : <b>PR 499 $</b>, <b>Module 995 $</b>, <b>Complet 1 500–3 500 $ CAD</b>.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="mailto:echo.libellule@gmail.com?subject=Audit%20de%20code%20P0-P3%20%E2%80%94%20demande">Demander un cadrage</a>
+      <a class="btn btn-ghost" href="#echantillon">Voir l'échantillon public ↓</a>
+      <span class="cta-note">Cadrage écrit d'une page, sans engagement</span>
+    </div>
+    <ul class="chips">
+      <li class="gold"><b>10</b> constats</li>
+      <li><b>0</b> P0 · <b>0</b> P1 · <b>5</b> P2 · <b>5</b> P3</li>
+      <li><b>192/192</b> tests PASS</li>
+      <li><b>140</b> fichiers · <b>19 418</b> lignes</li>
+      <li>Échantillon <b>WHISPER-ECHO</b> · commit <code>f9077aa</code></li>
+    </ul>
+  </header>
+
+  <!-- 01 PALIERS -->
+  <section id="paliers">
+    <div class="eyebrow">01 — Trois paliers</div>
+    <h2>Choisissez la <span>surface à lire</span>, pas une heure.</h2>
+    <p class="lead">Le prix suit ce qui doit être lu et le nombre de couches qui peuvent se contredire. Le périmètre chiffré est fixé <b>avant d'écrire</b>, par écrit, dans un mandat d'une page.</p>
+    <div class="tiers">
+
+      <div class="tier">
+        <div class="num">Palier 01</div>
+        <div class="name"><h3>PR</h3><div class="price">499 $<small>CAD · micro-PR 249 $</small></div></div>
+        <p>Une pull request ou un petit changement — un diff lisible.</p>
+        <ul>
+          <li>Constats sur le périmètre exact de la PR</li>
+          <li><b>Avis de fusion</b> : FUSIONNER / CORRIGER D'ABORD / BLOQUER</li>
+          <li>Sondes exécutées + scripts remis</li>
+          <li>Registre des tests manquants</li>
+        </ul>
+        <div class="word">Délai promis, en mots : <b>« bref »</b> — une lecture concentrée, un seul passage.</div>
+      </div>
+
+      <div class="tier featured">
+        <div class="num">Palier 02</div>
+        <div class="name"><h3>Module</h3><div class="price">995 $<small>CAD · prix fixe</small></div></div>
+        <p>Un module, un dossier, une surface — ex. <code>src/webhooks</code>, un adaptateur, une page.</p>
+        <ul>
+          <li>Rapport P0-P3 du module, revue ligne à ligne</li>
+          <li>Plan d'action ordonné</li>
+          <li>Registre des tests manquants</li>
+          <li><b>Relecture des correctifs</b> sur le module</li>
+        </ul>
+        <div class="word">Délai promis, en mots : <b>« modéré »</b> — la traversée complète d'une surface.</div>
+      </div>
+
+      <div class="tier">
+        <div class="num">Palier 03</div>
+        <div class="name"><h3>Complet</h3><div class="price">1 500–3 500 $<small>CAD · selon la surface</small></div></div>
+        <p>Tout le dépôt : authentification, données, réseau, fichiers, concurrence, migrations, tests.</p>
+        <ul>
+          <li>Rapport P0-P3 complet + plan d'action</li>
+          <li><b>Séance de lecture orale</b> du rapport</li>
+          <li>Relecture des constats</li>
+          <li>Limites écrites mot pour mot</li>
+        </ul>
+        <div class="word">Délai promis, en mots : <b>« ample »</b> — tout le dépôt, puis la séance.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 02 GRILLE -->
+  <section id="grille">
+    <div class="eyebrow">02 — La grille</div>
+    <h2>Un seul niveau par constat. <span>La grille est publique.</span></h2>
+    <p class="lead">Pas de P3 gonflé en P1 pour justifier la facture : elle se discute contre le rapport, ligne par ligne.</p>
+    <div class="levels">
+      <div class="level p0">
+        <div class="tag">P0 — CRITIQUE</div>
+        <h4>Exploit ou perte de données</h4>
+        <p>Sans authentification préalable, ou avec une simple clé de locataire. En tête, scénario d'exploitation et preuve rejouée.</p>
+      </div>
+      <div class="level p1">
+        <div class="tag">P1 — MAJEUR</div>
+        <h4>Exploitable ou bloquant</h4>
+        <p>Conditions modestes : clé de rotation acceptée indéfiniment, webhook vers une destination interne, droits non relus.</p>
+      </div>
+      <div class="level p2">
+        <div class="tag">P2 — MINEUR</div>
+        <h4>Robustesse · contrat</h4>
+        <p>500 au lieu de 400, plafond absent, drapeau vendu non implémenté, diffusion par défaut. Impact borné.</p>
+      </div>
+      <div class="level p3">
+        <div class="tag">P3 — AMÉLIORATION</div>
+        <h4>Hygiène · outillage</h4>
+        <p>Dérive de versions, épinglage par tag, permissions de fichier. Tableau, correctif court.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 ÉCHANTILLON -->
+  <section id="echantillon">
+    <div class="eyebrow">03 — Échantillon public</div>
+    <h2>La preuve vient avec l'offre : <span>audit réel de WHISPER-ECHO</span>.</h2>
+    <p class="lead">Un dépôt public, en lecture seule, sans client ni donnée tierce. Le rapport est publié tel quel — <b>0 P0, 0 P1</b> compris.</p>
+    <div class="sample">
+      <div class="sample-head">
+        <span class="badge">Échantillon interne</span>
+        <span class="dis">WHISPER-ECHO — pas un mandat client · commit <code>f9077aa</code> · Node v26.12.1 · Python 3.14.9</span>
+      </div>
+      <div class="counters">
+        <div class="counter zero"><b>0</b><span>P0 critique</span></div>
+        <div class="counter zero"><b>0</b><span>P1 majeur</span></div>
+        <div class="counter"><b>5</b><span>P2 mineur</span></div>
+        <div class="counter"><b>5</b><span>P3 amélioration</span></div>
+        <div class="counter zero"><b>192</b><span>tests PASS</span></div>
+      </div>
+      <p class="lead" style="margin:14px 0 0;font-size:.94rem">Aucun contournement d'authentification, aucune injection SQL, aucun chemin traversable, aucun secret dans l'historique git. La base de tests est réelle : <b>192/192 en 6,8 s</b> ; vérification statique PASS sur 75 fichiers ; zéro dépendance npm. Les 3 constats de robustesse P2 sont mesurés : <b>40 flux SSE</b> acceptés sans plafond ; <b>300 clés invalides → 300 × 401 et 0 × 429</b>.</p>
+      <pre><span class="c"># Reçu d'exécution — reproductible, remis avec le rapport</span>
+node --test --test-reporter=tap test/   -> tests 192 | pass 192 | fail 0 | duration_ms 6819
+node scripts/check.mjs                  -> {"status":"PASS","notes":["syntaxe: 75 fichiers", ...]}
+Sonde 1  <span class="y">GET /v1/notifications/%ZZ</span>     -> 500 internal_error   (attendu : 400 invalid_uri)
+Sonde 2  clé valide 40 req               -> {"200":30,"429":10}
+Sonde 2  clé invalide 300 req            -> {"401":300}   <span class="y">(0 × 429)</span>
+Sonde 2  SSE 40 flux                     -> subscribers=40 ; après fermeture, 0
+Sonde 2  corps 70 Ko / text/plain        -> 413 payload_too_large / 415 unsupported_media_type</pre>
+      <div class="finding">
+        <b>F-01 — P2 · URL mal encodée : 500 au lieu de 400</b> · <code>src/server.mjs:304</code> ·
+        <code>decodeURIComponent</code> lève <code>URIError</code>, le <code>catch</code> général renvoie 500 <code>internal_error</code> sur 5 routes.
+        <b>Critère de clôture :</b> 3 requêtes de la sonde renvoient 400 <code>invalid_uri</code> ; test de régression ajouté. <b>Complexité :</b> simple — 1 à 2 fichiers.
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 RECEVEZ / FOURNISSEZ -->
+  <section id="cadre">
+    <div class="eyebrow">04 — Le cadre</div>
+    <h2>Ce que vous recevez, <span>ce que vous fournissez</span>.</h2>
+    <div class="cols">
+      <div class="item"><div class="k">Vous recevez · toujours</div>
+        <p><b>Rapport publiable</b> (résumé exécutif, méthode, constats, forces vérifiées, plan d'action, limites) · <b>un constat = une ligne défendable</b> · <b>la preuve d'exécution</b> et les scripts de sonde remis · <b>registre des tests manquants</b> · <b>forces vérifiées</b> avec preuve · <b>limites</b> mot pour mot : <code>NON VÉRIFIÉ</code>, <code>HYPOTHÈSE</code>, <code>UNTESTED</code>.</p></div>
+      <div class="item"><div class="k">Vous fournissez</div>
+        <p><b>Le dépôt en lecture</b> (clone ou archive) ou le commit exact · <b>le périmètre écrit</b> et le hors-périmètre · <b>un nom</b> responsable de l'accès · <b>commandes de test</b> et version d'interpréteur · <b>règles de confidentialité</b> (NDA) si requis · <b>facultatif</b> : autorisation écrite de publier.</p></div>
+      <div class="item"><div class="k">Ce que nous ne demandons pas</div>
+        <p><b>Aucun accès à la production, aucune clé de production, aucune donnée de client tiers.</b> Les sondes tournent sur un serveur local éphémère ou une copie — jamais contre votre service en ligne, sauf mandat écrit séparé.</p></div>
+      <div class="item"><div class="k">Correction du code</div>
+        <p><b>Avis seulement — jamais inclus.</b> Le rapport propose le correctif et son critère de clôture ; appliquer la correction fait l'objet d'un devis séparé. Palier Module ou Complet : relecture du correctif après votre intervention.</p></div>
+    </div>
+  </section>
+
+  <!-- 05 CRITÈRES DE CLÔTURE -->
+  <section id="cloture">
+    <div class="eyebrow">05 — Critères de clôture</div>
+    <h2>Une phrase <span>vérifiable à la ligne de commande</span>.</h2>
+    <p class="lead">Chaque constat est écrit avec son critère de clôture, sa complexité en mots et le nombre de fichiers touchés. Extrait de l'échantillon :</p>
+    <div class="panel">
+      <table>
+        <thead><tr><th>Constat</th><th>Critère de clôture</th><th>Complexité</th><th class="num">Fichiers</th></tr></thead>
+        <tbody>
+          <tr><td>F-01 · URL mal encodée → 500</td><td>3 requêtes de la sonde renvoient <code>400 invalid_uri</code> ; test de régression ajouté</td><td>simple</td><td class="num">1–2</td></tr>
+          <tr><td>F-02 · aucun plafond SSE</td><td>un test ouvre <code>N+1</code> flux et attend un refus explicite ; compteur exposé dans <code>/ready</code></td><td>simple</td><td class="num">2</td></tr>
+          <tr><td>F-03 · aucun étranglement pré-auth</td><td>300 clés invalides produisent au moins un <code>429</code> ; test ajouté</td><td>moyen</td><td class="num">2–3</td></tr>
+          <tr><td>F-05 · drapeau <code>priority</code> non lu</td><td>un test prouve l'effet sur la liste ou la livraison, ou <code>GET /v1/plans</code> ne l'expose plus</td><td>moyen</td><td class="num">2–4</td></tr>
+          <tr><td>F-09 · <code>admin.key</code> sans <code>wx</code></td><td>test de double démarrage concurrent : une seule clé, deux processus la lisent</td><td>simple</td><td class="num">1–2</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:16px"><b>Clôture du mandat :</b> PR — tous les constats rejoués, avis de fusion rendu, preuve de test jointe. Module — décompte de couverture des fichiers du mandat à 100 %, chaque constat prouvé, registre des tests manquants et relecture des correctifs remis. Complet — inventaire complet, classement P0-P3, plan d'action ordonné, limites écrites, séance tenue, relecture des constats remise.</p>
+  </section>
+
+  <!-- 06 DÉLAI EN MOTS -->
+  <section id="delai">
+    <div class="eyebrow">06 — Délai promis</div>
+    <h2>En <span>mots</span>, jamais en dates.</h2>
+    <div class="callout">
+      <b>Aucune date, aucune durée chiffrée, aucune fenêtre horaire, aucun « sous X jours » n'est inscrit dans cette offre ni dans un rapport.</b>
+      <p>La planification appartient au client ; c'est un choix délibéré, pas un oubli. Ce que l'offre engage à la place : la <b>complexité en mots</b> (simple / moyen / complexe) avec le <b>nombre de fichiers touchés</b>, un <b>critère de clôture</b> mesurable par ligne de commande, et l'<b>ordre de passage</b> — étapes numérotées, dépendances explicites.</p>
+      <div class="words">
+        <span>PR → <b>« bref »</b></span>
+        <span>Module → <b>« modéré »</b></span>
+        <span>Complet → <b>« ample »</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 GARANTIES -->
+  <section id="garanties">
+    <div class="eyebrow">07 — Garanties honnêtes</div>
+    <h2>Zéro constat inventé. <span>Zéro preuve fabriquée.</span></h2>
+    <ul class="guard">
+      <li><b>Zéro constat inventé.</b> Chaque constat porte <code>fichier:ligne</code>, extrait exact et preuve rejouable. Non prouvable → retiré ou marqué <code>HYPOTHÈSE</code>.</li>
+      <li><b>Zéro preuve fabriquée.</b> Si une sonde ne peut pas tourner, le rapport l'écrit au lieu de la simuler.</li>
+      <li><b>Le vide est un résultat.</b> S'il n'y a aucun défaut majeur, le rapport le dit aussi nettement qu'un P0.</li>
+      <li><b>Rien sur la production.</b> Sondes sur serveur local éphémère ou copie ; jamais votre service en ligne, sauf mandat écrit séparé.</li>
+      <li><b>Confidentialité.</b> Rapport remis au client ; publication seulement avec accord écrit. Les extraits ne sortent pas de la relation.</li>
+      <li><b>Rémunération.</b> 50 % à l'acceptation du mandat, 50 % à la remise du rapport. Aucun constat vérifiable sur un périmètre écrit → solde annulé.</li>
+      <li><b>Un seul niveau par constat.</b> La grille est publique et se discute contre le rapport, ligne par ligne.</li>
+      <li><b>Ce qui n'est pas garanti :</b> trouver un P0 · un test d'intrusion · une certification ISO/SOC 2/RGPD · une garantie de performance · une correction de code.</li>
+    </ul>
+  </section>
+
+  <!-- 08 COMMANDER -->
+  <section class="final" id="commander">
+    <div class="eyebrow" style="text-align:center">08 — Commander</div>
+    <h2>Un dépôt, un commit, un palier.</h2>
+    <p>Écrivez l'objet <code>Audit de code — &lt;dépôt&gt; — &lt;palier&gt;</code>. Vous recevez un <b>mandat d'une page</b> : périmètre, hors-périmètre, prix et nom de la personne responsable de l'accès. Le travail commence à l'acceptation écrite.</p>
+    <a class="mail" href="mailto:echo.libellule@gmail.com?subject=Audit%20de%20code%20P0-P3%20%E2%80%94%20demande">echo.libellule@gmail.com</a>
+    <p class="fine">Paiement : 50 % à l'acceptation, 50 % à la remise · Interac e-Transfer (Canada) sur demande · USDC (Solana / Base) sur demande écrite.<br>Aucun paiement n'est prélevé par cette page ; aucun formulaire ne collecte de donnée.</p>
+  </section>
+
+  <footer>
+    <span><b>Libellule ECO</b> · Québec · Audit de code P0-P3</span>
+    <span>Échantillon : <b>WHISPER-ECHO</b> — échantillon interne, pas un mandat client.</span>
+  </footer>
+
+</div>
+</body>
+</html>
