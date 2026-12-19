@@ -17,4 +17,4 @@ echo.libellule@gmail.com
 
 ## Mise à jour
 Pages statiques HTML, poussées sur `main` — GitHub Pages reconstruit automatiquement.
-Dernière passe : 2026-12-19 (ajout de la page PACK PRIMAL et liens depuis index + catalogue).
+Dernière passe : 2026-12-19 (page PACK PRIMAL, liens depuis index/catalogue/payer, aperçu social + JSON-LD, `sitemap.xml`, `robots.txt`).
