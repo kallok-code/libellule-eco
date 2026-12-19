@@ -1,0 +1,114 @@
+{
+  "name": "LIBELLULE ECO — Audit Présence IA (GEO/AEO)",
+  "description": "Audit de présence IA pour PME et agences au Québec et en francophonie : on mesure la visibilité d'une entreprise quand un client interroge une IA (ChatGPT, Gemini, AI Overviews) — 10 requêtes réelles, score /100, rapport daté, plan de 5 actions. Offres : audit 500 $ CA, pack « Cité par l'IA » 249 $ CA, veille mensuelle 99 $ CA/mois, réceptionniste vocal IA, marque blanche agence (25 $/audit). Paiement Interac ou USDC (Base/Solana).",
+  "url": "https://kallok-code.github.io/libellule-eco/",
+  "version": "1.0.0",
+  "protocolVersion": "0.2.5",
+  "provider": {
+    "organization": "Libellule ECO",
+    "url": "https://kallok-code.github.io/libellule-eco/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "text/html"
+  ],
+  "skills": [
+    {
+      "id": "audit-presence-ia",
+      "name": "Audit Présence IA & AEO",
+      "description": "Audit complet de la visibilité IA (GEO/AEO) : 10 requêtes réelles, score /100, rapport daté, plan de 5 actions. 500 $ CA.",
+      "tags": [
+        "geo",
+        "aeo",
+        "seo",
+        "audit",
+        "presence-ia",
+        "quebec",
+        "francais"
+      ],
+      "examples": [
+        "Auditer la présence IA de mon entreprise",
+        "Comment suis-je cité par ChatGPT et Gemini ?"
+      ],
+      "url": "https://kallok-code.github.io/libellule-eco/geo-aeo.html"
+    },
+    {
+      "id": "pack-cite-ia",
+      "name": "Pack « Cité par l'IA »",
+      "description": "llms.txt + JSON-LD + FAQPage + meta pour 3-5 pages. 249 $ CA.",
+      "tags": [
+        "llms-txt",
+        "json-ld",
+        "schema",
+        "geo"
+      ],
+      "examples": [
+        "Rendre mon site citable par les IA"
+      ],
+      "url": "https://kallok-code.github.io/libellule-eco/pack-cite-ia.html"
+    },
+    {
+      "id": "veille-part-de-modele",
+      "name": "Veille « Part de Modèle » mensuelle",
+      "description": "10 requêtes re-mesurées chaque mois + rapport de suivi. 99 $ CA/mois.",
+      "tags": [
+        "veille",
+        "suivi",
+        "geo",
+        "rapport"
+      ],
+      "examples": [
+        "Suivre ma visibilité IA chaque mois"
+      ],
+      "url": "https://kallok-code.github.io/libellule-eco/veille-part-de-modele.html"
+    },
+    {
+      "id": "receptionniste-vocal-ia",
+      "name": "Réceptionniste vocal IA",
+      "description": "Réceptionniste vocal FR/EN 24/7 (pilote). 397 $ CA/mois + 750 $ mise en place.",
+      "tags": [
+        "voix",
+        "receptionniste",
+        "ia-vocale"
+      ],
+      "examples": [
+        "Un réceptionniste vocal IA pour ma PME"
+      ],
+      "url": "https://kallok-code.github.io/libellule-eco/receptionniste-vocal-ia.html"
+    },
+    {
+      "id": "marque-blanche-agence",
+      "name": "Marque blanche agence",
+      "description": "Audits présence IA en marque blanche pour agences : 25 $ CA l'audit, 100 $ CA le pack de 5.",
+      "tags": [
+        "marque-blanche",
+        "agence",
+        "white-label"
+      ],
+      "examples": [
+        "Audits en marque blanche pour mes clients"
+      ],
+      "url": "https://kallok-code.github.io/libellule-eco/audit-marque-blanche.html"
+    }
+  ],
+  "x-payment": {
+    "methods": [
+      "Interac",
+      "USDC-Base",
+      "USDC-Solana"
+    ],
+    "page": "https://kallok-code.github.io/libellule-eco/payer.html"
+  },
+  "x-contact": {
+    "page": "https://kallok-code.github.io/libellule-eco/",
+    "email": "echo.libellule@gmail.com"
+  }
+}
