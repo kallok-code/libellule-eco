@@ -51,6 +51,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://kallok-code.github.io/libellule-eco/audit-allema.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://kallok-code.github.io/libellule-eco/audit-alwaysbooked.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
@@ -77,6 +82,11 @@
   </url>
   <url>
     <loc>https://kallok-code.github.io/libellule-eco/audit-beaulieuvision.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kallok-code.github.io/libellule-eco/audit-blitz.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
@@ -311,6 +321,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://kallok-code.github.io/libellule-eco/audit-lgdm.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://kallok-code.github.io/libellule-eco/audit-lotusmarketing.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
@@ -426,7 +441,17 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://kallok-code.github.io/libellule-eco/audit-tactikmedia.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://kallok-code.github.io/libellule-eco/audit-tdrinformatique.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kallok-code.github.io/libellule-eco/audit-tiguidoucreationweb.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
   </url>
