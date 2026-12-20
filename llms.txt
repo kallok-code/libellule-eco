@@ -3,9 +3,9 @@
 > Libellule ECO : audits « Présence IA » (GEO/AEO) pour PME et agences au Québec et en francophonie. Mesure de la visibilité d'une entreprise quand un client interroge une IA (ChatGPT, Gemini, AI Overviews) : 10 requêtes réelles, score /100, rapport daté, plan de 5 actions.
 
 ## Offres et prix (CAD)
-- Audit Présence IA (complet, 10-15 requêtes, score /100, rapport, plan) : 500 $ CA — https://kallok-code.github.io/libellule-eco/geo-aeo.html
-- Audit Présence IA — marque blanche agence : 25 $ CA l'audit, 100 $ CA le pack de 5 — https://kallok-code.github.io/libellule-eco/audit-marque-blanche.html
+- Audit Présence IA — marque blanche agence (offre publique servie en ligne, sans devis) : 25 $ CA l'audit, 5 pour 100 $ CA, 249 $ CA/mois illimité, échantillon gratuit — https://kallok-code.github.io/libellule-eco/audit-marque-blanche.html
 - Marque blanche agences (offre courte) : 25 $ CA l'audit, 5 pour 100 $ CA, 249 $ CA/mois en illimité, échantillon gratuit — https://kallok-code.github.io/libellule-eco/marque-blanche.html
+- Audit Présence IA direct — mandat accompagné sur devis écrit : 500 $ CA l'audit, 2 500 $ CA le pack 5 (devis écrit requis ; sans devis, la grille marque blanche s'applique) — https://kallok-code.github.io/libellule-eco/geo-aeo.html
 - Pack « Cité par l'IA » (llms.txt + JSON-LD + FAQPage + meta, 3-5 pages) : 249 $ CA — https://kallok-code.github.io/libellule-eco/pack-cite-ia.html
 - Veille « Part de Modèle » mensuelle (10 requêtes re-mesurées + rapport) : 99 $ CA/mois — https://kallok-code.github.io/libellule-eco/veille-part-de-modele.html
 - Réceptionniste vocal IA (pilote, FR/EN, 24/7) : 397 $ CA/mois + 750 $ mise en place — https://kallok-code.github.io/libellule-eco/receptionniste-vocal-ia.html
