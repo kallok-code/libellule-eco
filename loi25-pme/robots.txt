@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kallok-code.github.io/libellule-eco/loi25-pme/sitemap.xml

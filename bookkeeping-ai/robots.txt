@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kallok-code.github.io/libellule-eco/bookkeeping-ai/sitemap.xml
