@@ -28,7 +28,7 @@
 
 ## Limites
 - Les scores sont des mesures indicatives datées, pas des garanties de position future.
-- Aucune donnée personnelle collectée ; aucune promesse de résultat.
+- Le formulaire d'audit gratuit recueille nom, courriel et site (facultatif : entreprise, ville, secteur, requêtes, message) uniquement pour produire et envoyer l'audit ; rien n'est stocké sur le site ; aucune promesse de résultat.
 
 ## Audit gratuit (formulaire)
-- https://kallok-code.github.io/libellule-eco/audit-gratuit.html — 10 requetes mesurees, rapport date, reponse sous 24 h.
+- https://kallok-code.github.io/libellule-eco/audit-gratuit.html — 10 requêtes mesurées, rapport daté, réponse sous 24 h.
