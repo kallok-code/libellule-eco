@@ -13,7 +13,7 @@ Site statique : https://kallok-code.github.io/libellule-eco/
 - Aucun paiement n'est traité sur les pages ; aucun résultat n'est promis.
 
 ## Contact
-echo.libellule@gmail.com
+info.areliaduir@gmail.com
 
 ## Mise à jour
 Pages statiques HTML, poussées sur `main` — GitHub Pages reconstruit automatiquement.
