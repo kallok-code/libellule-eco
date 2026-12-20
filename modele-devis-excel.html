@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suivre ses devis dans Excel : modèle simple et colonnes utiles — Libellule ECO</title>
+<meta name="description" content="Comment suivre ses devis dans Excel : un modèle simple, 4 feuilles, les colonnes utiles et les formules de base pour savoir quel devis relancer, sans abonnement ni macro.">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/modele-devis-excel.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Suivre ses devis dans Excel : modèle simple et colonnes utiles">
+<meta property="og:description" content="Un modèle Excel simple pour suivre ses devis : feuilles, colonnes, statuts, formules de base et erreurs à éviter.">
+<style>
+  :root{--bg:#0b0f14;--card:#121821;--line:#233042;--txt:#eef4fb;--muted:#93a4b8;--a:#d9b8ff;--b:#ffd58a;--teal:#2ee6c5}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1a2333 0,var(--bg) 60%);color:var(--txt);font:17px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  main{max-width:960px;margin:0 auto;padding:48px 22px 72px}
+  .tag{display:inline-block;color:var(--teal);border:1px solid var(--teal);border-radius:999px;padding:4px 14px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+  h1{font-size:clamp(30px,5vw,52px);line-height:1.08;margin:18px 0 10px}
+  h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+  p.lead{font-size:20px;color:var(--muted);max-width:720px}
+  article h2{font-size:26px;margin:42px 0 12px}
+  article h3{font-size:19px;margin:24px 0 6px;color:var(--b)}
+  article p, article li{color:#d7e2ee}
+  article ul, article ol{padding-left:20px}
+  article li{margin:5px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin:26px 0}
+  .card h2{margin-top:0}
+  .price{font-size:38px;font-weight:700;margin:10px 0 4px}
+  .price small{font-size:15px;color:var(--muted);font-weight:400}
+  .btn{display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:12px;padding:13px 18px;background:linear-gradient(90deg,var(--a),var(--b));color:#10151c}
+  .btn.ghost{background:transparent;color:var(--a);border:1px solid var(--a)}
+  .note{color:var(--muted);font-size:14px;margin-top:10px}
+  a{color:var(--teal)}
+  table{width:100%;border-collapse:collapse;margin:10px 0 6px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-size:15.5px;vertical-align:top}
+  th{color:var(--b)}
+  details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0;background:#101620}
+  summary{cursor:pointer;font-weight:600}
+  footer{margin-top:56px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:18px}
+  code{background:#1a2331;padding:1px 6px;border-radius:6px}
+  pre{background:#101620;border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;font-size:14.5px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Suivre ses devis dans Excel : modèle simple et colonnes utiles","description":"Un modèle Excel simple pour suivre ses devis : feuilles, colonnes utiles, statuts, formules de base et erreurs à éviter.","inLanguage":"fr-CA","datePublished":"2026-12-20","dateModified":"2026-12-20","author":{"@type":"Person","name":"Kevin Thibault"},"publisher":{"@type":"Organization","name":"Libellule ECO"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://kallok-code.github.io/libellule-eco/modele-devis-excel.html"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Faut-il une macro pour suivre ses devis dans Excel ?","acceptedAnswer":{"@type":"Answer","text":"Non. Des listes déroulantes, des formules comme AUJOURDHUI et SOMME.SI et la mise en forme conditionnelle suffisent pour suivre un volume normal de devis."}},{"@type":"Question","name":"Combien de feuilles faut-il au minimum ?","acceptedAnswer":{"@type":"Answer","text":"Trois feuilles suffisent : Clients, Devis et un petit Tableau de bord. Une quatrième feuille Relances devient utile au-delà de dix devis actifs."}},{"@type":"Question","name":"Excel, LibreOffice ou Google Sheets ?","acceptedAnswer":{"@type":"Answer","text":"Le modèle décrit ici fonctionne dans Excel. LibreOffice Calc et Google Sheets reconnaissent aussi AUJOURDHUI et SOMME.SI, mais les noms de fonctions en français et les formats de liste déroulante peuvent différer."}}]}</script>
+</head>
+<body>
+<main>
+  <span class="tag">Libellule ECO · guide pratique</span>
+  <h1>Suivre ses devis dans <span>Excel</span> : modèle simple et colonnes utiles</h1>
+  <p class="lead">Un devis envoyé n'est pas un devis gagné. Ce qui fait la différence, c'est de savoir la semaine suivante lequel est encore ouvert, lequel dort depuis 12 jours et lequel doit être relancé aujourd'hui. Un classeur Excel bien construit fait ce travail en cinq minutes par semaine, sans abonnement ni logiciel à installer.</p>
+
+  <article>
+    <h2>01 — Quatre feuilles, pas plus</h2>
+    <p>Un bon outil tient sur quatre feuilles ; au-delà, vous remplissez plus que vous ne vendez.</p>
+    <ul>
+      <li><strong>Clients</strong> : nom, entreprise, courriel, téléphone, adresse de facturation, type de client (particulier ou entreprise), date de la dernière relation d'affaires. C'est aussi cette feuille qui vous rappelle qui a le droit d'être relancé.</li>
+      <li><strong>Devis</strong> : une ligne par devis, un numéro unique, un statut. C'est le cœur du classeur.</li>
+      <li><strong>Relances</strong> : un journal daté des suivis (devis, canal, message utilisé, résultat). Facultatif sous dix devis actifs, précieux au-delà.</li>
+      <li><strong>Tableau de bord</strong> : quelques formules qui répondent à trois questions — combien est en attente, combien est gagné ce mois-ci, combien de devis dépassent 14 jours sans réponse.</li>
+    </ul>
+
+    <h2>02 — Les colonnes utiles de la feuille Devis</h2>
+    <p>Chaque colonne doit servir une décision. Voici le minimum utile pour un travailleur autonome ou un petit prestataire de services :</p>
+    <table>
+      <tr><th>Colonne</th><th>À quoi elle sert</th></tr>
+      <tr><td>N° devis</td><td>Référence unique (ex. <code>D-2026-014</code>). Elle revient dans chaque courriel et dans la facture.</td></tr>
+      <tr><td>Date d'envoi</td><td>Vraie date où le devis est parti, pas la date de création du fichier.</td></tr>
+      <tr><td>Client</td><td>Nom court, lisible dans un filtre.</td></tr>
+      <tr><td>Description</td><td>Cinq à dix mots : « Installation électrique, local 120 pi² ».</td></tr>
+      <tr><td>Montant avant taxes</td><td>Le sous-total, en dollars canadiens, sans symbole dans la cellule.</td></tr>
+      <tr><td>TPS (5 %) et TVQ (9,975 %)</td><td>Deux colonnes séparées si vous êtes inscrit aux fichiers de taxes.</td></tr>
+      <tr><td>Total TTC</td><td>Formule, jamais tapé à la main.</td></tr>
+      <tr><td>Statut</td><td>Liste déroulante : Brouillon, Envoyé, Relancé, Gagné, Perdu, Expiré.</td></tr>
+      <tr><td>Jours depuis l'envoi</td><td>Formule qui calcule l'ancienneté.</td></tr>
+      <tr><td>Relance</td><td>« À relancer », « Fait », « Non » — la case que vous relisez le lundi.</td></tr>
+    </table>
+
+    <h2>03 — Trois formules suffisent</h2>
+    <p>Avec la ligne 2 comme première ligne de données :</p>
+    <pre><code>Jours depuis l'envoi :  =AUJOURDHUI()-B2
+Relance               :  =SI(ET(H2="Envoyé";I2&gt;=7);"À relancer";"")
+Montant en attente    :  =SOMME.SI($H$2:$H$500;"Envoyé";$G$2:$G$500)</code></pre>
+    <p>La première donne l'âge du devis. La deuxième allume un drapeau dès qu'un devis est « Envoyé » depuis sept jours ou plus, ce qui vous évite de relire chaque date. La troisième, placée sur le tableau de bord, additionne les totaux TTC des devis encore ouverts. Selon votre version d'Excel, le point-virgule peut être une virgule dans les formules : vérifiez la première ligne, puis recopiez vers le bas.</p>
+
+    <h2>04 — Statuts et pièges fréquents</h2>
+    <p>Les statuts doivent être choisis dans une liste, pas tapés librement : sans cela, « Envoyé » et « envoyée » deviennent deux catégories et vos sommes deviennent fausses. Trois pièges reviennent toujours :</p>
+    <ul>
+      <li><strong>Écraser un devis révisé.</strong> Créez <code>D-2026-014-v2</code> et conservez la première version, sinon vous ne saurez plus ce qui a été refusé.</li>
+      <li><strong>Laisser un devis sans statut.</strong> Sans statut, personne ne sait s'il faut relancer : le tableau de bord n'a rien à signaler et le dossier se perd.</li>
+      <li><strong>Oublier l'après-acceptation.</strong> Ajoutez « Date d'acceptation », « Date de facturation » et « Date de paiement » : le suivi ne s'arrête pas au oui du client.</li>
+    </ul>
+
+    <div class="card">
+      <h2>Le classeur prêt à l'emploi</h2>
+      <p>Le <a href="kit-suivi-devis.html">Kit Suivi devis → Client → Encaissement</a> reprend exactement ces feuilles, déjà remplies de formules, de listes déroulantes et de données fictives : Essentiel à 19 $ CA, Pro à 49 $ CA avec la feuille Relances et six modèles de messages. Vous pouvez aussi <a href="echantillon-kit-suivi-devis.xlsx">télécharger l'échantillon gratuit</a> et voir le reste du <a href="catalogue.html">catalogue</a>.</p>
+      <a class="btn" href="kit-suivi-devis.html">Voir le kit de suivi des devis</a>
+      <div class="note">Fichier Excel français, sans macro, sans abonnement.</div>
+    </div>
+
+    <h2>Questions fréquentes</h2>
+    <details><summary>Faut-il une macro pour suivre ses devis dans Excel ?</summary>Non. Des listes déroulantes, des formules comme <code>AUJOURDHUI</code> et <code>SOMME.SI</code> et la mise en forme conditionnelle suffisent pour suivre un volume normal de devis.</details>
+    <details><summary>Combien de feuilles faut-il au minimum ?</summary>Trois feuilles suffisent : Clients, Devis et un petit Tableau de bord. Une quatrième feuille Relances devient utile au-delà de dix devis actifs.</details>
+    <details><summary>Excel, LibreOffice ou Google Sheets ?</summary>Le modèle décrit ici fonctionne dans Excel. LibreOffice Calc et Google Sheets reconnaissent aussi ces fonctions, mais les noms en français et les formats de liste déroulante peuvent différer.</details>
+  </article>
+
+  <footer>Libellule ECO · guide pratique · Questions : <code>echo.libellule@gmail.com</code> · Aucune garantie de revenu. Ce guide donne une méthode, pas un conseil juridique.</footer>
+</main>
+</body>
+</html>
