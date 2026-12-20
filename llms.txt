@@ -13,6 +13,7 @@
 - PACK PRIMAL (3 agents, 135 fichiers) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/pack-primal-49.html
 - AWEN Skills Pack (7 plugins, 53 skills) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/awen-skills-pack.html
 
+- Kit « Suivi devis → Client → Encaissement » (classeur Excel FR sans macro, pour travailleurs autonomes) : Essentiel 19 $ CA, Pro 49 $ CA, échantillon gratuit (xlsx) — https://kallok-code.github.io/libellule-eco/kit-suivi-devis.html
 ## Paiement
 - Page unique, Interac (investissement.kevin@gmail.com) ou USDC (Base/Solana) : https://kallok-code.github.io/libellule-eco/payer.html — méthode et montant : https://kallok-code.github.io/libellule-eco/payer.html
 
