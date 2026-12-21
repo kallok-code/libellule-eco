@@ -11,7 +11,7 @@
 - Réceptionniste vocal IA (pilote, FR/EN, 24/7) : 397 $ CA/mois + 750 $ mise en place — https://kallok-code.github.io/libellule-eco/receptionniste-vocal-ia.html
 - Clarté Express (séance + compte rendu) : 97 $ CAD — https://kallok-code.github.io/libellule-eco/clarte-97.html
 - PACK PRIMAL (3 agents, 135 fichiers) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/pack-primal-49.html
-- AWEN Skills Pack (7 plugins, 53 skills) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/awen-skills-pack.html ; achat direct en ligne (49 $ US, téléchargement immediat) : https://iamai.markets/l/2QNO8ITK7TmO
+- AWEN Skills Pack (7 plugins, 53 skills) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/awen-skills-pack.html ; achat direct en ligne (36 $ US, téléchargement immediat) : https://iamai.markets/l/2QNO8ITK7TmO
 
 - Kit « Suivi devis → Client → Encaissement » (classeur Excel FR sans macro, pour travailleurs autonomes) : Essentiel 19 $ CA, Pro 49 $ CA, échantillon gratuit (xlsx) — https://kallok-code.github.io/libellule-eco/kit-suivi-devis.html
 ## Paiement
