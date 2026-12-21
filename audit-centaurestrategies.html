@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audit technique IA — centaurestrategies.ca · 21 décembre 2026</title>
+<meta name="description" content="Audit technique de centaurestrategies.ca mesuré le 21 décembre 2026 : 10 constats prouvés sur le site (HTML, JSON-LD, llms.txt, robots.txt, sitemap), score 45/100, 3 actions priorisées. Échantillon gratuit LIBELLULE ECO.">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/audit-centaurestrategies.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Audit technique IA — centaurestrategies.ca · 21 décembre 2026">
+<meta property="og:description" content="10 constats mesurés, score 45/100, 3 priorités. Échantillon gratuit LIBELLULE ECO, limites déclarées.">
+<meta property="og:url" content="https://kallok-code.github.io/libellule-eco/audit-centaurestrategies.html">
+<meta property="og:locale" content="fr_CA">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Audit technique IA — centaurestrategies.ca", "description": "Audit technique de centaurestrategies.ca mesuré le 21 décembre 2026 : 10 constats prouvés sur le site (HTML, JSON-LD, llms.txt, robots.txt, sitemap), score 45/100, 3 actions priorisées. Échantillon gratuit LIBELLULE ECO.", "datePublished": "2026-12-21", "inLanguage": "fr-CA", "author": {"@type": "Organization", "name": "Libellule ECO", "url": "https://kallok-code.github.io/libellule-eco/", "email": "info.areliaduir@gmail.com"}, "publisher": {"@type": "Organization", "name": "Libellule ECO", "url": "https://kallok-code.github.io/libellule-eco/"}, "about": {"@type": "WebSite", "name": "centaurestrategies.ca", "url": "https://centaurestrategies.ca/"}, "url": "https://kallok-code.github.io/libellule-eco/audit-centaurestrategies.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Libellule ECO", "item": "https://kallok-code.github.io/libellule-eco/"}, {"@type": "ListItem", "position": 2, "name": "Audits réels publiés", "item": "https://kallok-code.github.io/libellule-eco/audits.html"}, {"@type": "ListItem", "position": 3, "name": "Audit centaurestrategies.ca", "item": "https://kallok-code.github.io/libellule-eco/audit-centaurestrategies.html"}]}]}</script>
+<style>:root{--bg:#0a0714;--bg2:#140f24;--lav:#d9b8ff;--gold:#ffd58a;--txt:#ece8f5;--dim:#9d97b3;--line:#2a2140}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 600px at 75% -10%,#22163d 0%,var(--bg) 62%);color:var(--txt);font:16px/1.65 'Segoe UI',system-ui,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:52px 22px 80px}
+.kicker{color:var(--dim);font-size:.86rem;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:2.35rem;line-height:1.15;margin:.25em 0 .35em;background:linear-gradient(90deg,var(--lav),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.3px}
+h2{color:var(--lav);font-size:1.02rem;text-transform:uppercase;letter-spacing:2px;margin-top:48px;border-bottom:1px solid var(--line);padding-bottom:8px}
+h3{color:#fff;margin:0 0 6px;font-size:1.12rem}
+.tag{color:#c9c3db;font-size:1.05rem;max-width:780px}
+.card{border:1px solid var(--line);background:#140f24cc;border-radius:14px;padding:18px 20px;margin:14px 0}
+.card.hi{border-color:var(--lav);box-shadow:0 0 0 1px #d9b8ff22,0 12px 34px -18px #d9b8ff66}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.tile{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#0f0b1c}
+.tile b{display:block;color:var(--gold);font-size:1.02rem;margin-bottom:4px}
+.small{color:var(--dim);font-size:.92rem}
+.pill{display:inline-block;padding:4px 11px;border-radius:999px;border:1px solid #d9b8ff66;color:var(--lav);font-size:.8rem;letter-spacing:.4px;margin:0 6px 6px 0}
+.pill.gold{border-color:#ffd58a66;color:var(--gold)}
+a{color:var(--gold)}
+.cta{display:inline-block;padding:10px 16px;border:1px solid var(--gold);border-radius:10px;text-decoration:none;font-weight:600;margin:6px 8px 6px 0;color:var(--gold)}
+.cta.solid{background:linear-gradient(90deg,#d9b8ff,#ffd58a);color:#140f24;border:none}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:.9rem}
+td,th{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#1b1430;color:var(--lav);font-weight:600;letter-spacing:.3px}
+td.n{white-space:nowrap;color:var(--gold);font-weight:600}
+td.num{white-space:nowrap}
+code{background:#0d0a1a;border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:.86em;color:#e6dcff}
+.abs{color:#ffb3b3}
+ul{padding-left:20px}li{margin:4px 0}
+.score{font-size:2.1rem;font-weight:700;color:var(--gold)}
+footer{margin-top:56px;color:var(--dim);font-size:.85rem;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:620px){h1{font-size:1.8rem}table{font-size:.82rem}}</style></head>
+<body><div class="wrap">
+<span class="kicker">Libellule ECO — audit échantillon gratuit · rapport daté</span>
+<h1>Audit technique IA — centaurestrategies.ca</h1>
+<p class="tag">Centaure Stratèges · <a href="https://centaurestrategies.ca/">https://centaurestrategies.ca/</a> · 21 décembre 2026 (America/Toronto) · par LIBELLULE ECO</p>
+<p><span class="pill">1 pages lues</span><span class="pill">4 fichiers sondés</span><span class="pill">5 constat(s) OK / 10</span><span class="pill gold">Score 45/100</span></p>
+<h2>1. Méthode (courte et vérifiable)</h2>
+<ul>
+<li>Lecture directe du site le 21 décembre 2026 : accueil (<code>GET https://centaurestrategies.ca/</code>), <code>/robots.txt</code>, <code>/sitemap.xml</code>, <code>/llms.txt</code> et <code>/llms-full.txt</code>, plus 0 page(s) tirée(s) du sitemap.</li>
+<li>Signaux relevés dans le HTML servi : statut HTTP, octets, <code>&lt;title&gt;</code>, <code>meta description</code>, <code>&lt;h1&gt;</code>, <code>lang</code>, <code>canonical</code>, Open Graph, images et attribut <code>alt</code>, blocs <code>application/ld+json</code> (types, <code>sameAs</code>, <code>FAQPage</code>), en-têtes de réponse (compression, cache, serveur, HSTS), fichiers robots/sitemap/llms et nombre de mots du HTML brut.</li>
+<li><strong>Mesuré, pas estimé</strong> : chaque constat du §2 cite l'URL, le code HTTP et la taille, ou l'extrait exact lu. Aucune donnée de trafic ni de conversion n'est mesurée — elle n'est pas accessible de l'extérieur.</li>
+<li><strong>NON TESTÉ</strong> : les réponses génératives avec un compte (ChatGPT, Gemini, Google AI Overviews) et les positions de recherche ne sont pas mesurées dans cet échantillon ; il mesure le site lui-même.</li>
+</ul>
+<h2>2. Les 10 constats — un fait, une preuve</h2>
+<table>
+<tr><th>#</th><th>Constat</th><th>Preuve mesurée le 21 décembre 2026</th></tr>
+<tr><td class="n">01</td><td><strong>Title de l&#x27;accueil correct</strong> <span class="pill gold">BON</span></td><td>GET https://centaurestrategies.ca/ → HTTP 200, 143 693 octets ; <code>&lt;title&gt;</code> = « Centaure Stratèges » (18 caractères).</td></tr>
+<tr><td class="n">02</td><td><strong>Meta description absente</strong> <span class="pill" style="border-color:#ffb3b366;color:#ffb3b3">À CORRIGER</span></td><td>Aucune balise <code>meta name="description"</code> dans le HTML de l'accueil (143693 octets lus).</td></tr>
+<tr><td class="n">03</td><td><strong>Structure de titres : 1 H1, 6 H2</strong> <span class="pill gold">BON</span></td><td>H1 = « Centaure Stratèges ».</td></tr>
+<tr><td class="n">04</td><td><strong>JSON-LD : 0 bloc(s) sur l&#x27;accueil — aucun type</strong> <span class="pill" style="border-color:#ffb3b366;color:#ffb3b3">À CORRIGER</span></td><td>Scripts <code>application/ld+json</code> lus : 0, analysés : 0, erreurs JSON : 0 ; types : aucun type. Aucun <code>FAQPage</code> sur les 1 pages lues.</td></tr>
+<tr><td class="n">05</td><td><strong>Entité : Organization absente, sameAs 0</strong> <span class="pill" style="border-color:#ffb3b366;color:#ffb3b3">À CORRIGER</span></td><td>Aucun bloc <code>Organization</code>/<code>LocalBusiness</code> ni champ <code>sameAs</code> dans le JSON-LD lu (1 page(s)).</td></tr>
+<tr><td class="n">06</td><td><strong>llms.txt absent</strong> <span class="pill" style="border-color:#ffb3b366;color:#ffb3b3">À CORRIGER</span></td><td>GET https://centaurestrategies.ca/llms.txt → HTTP 404, 72 471 octets, type text/html; charset=UTF-8 ; GET /llms-full.txt → HTTP 404.</td></tr>
+<tr><td class="n">07</td><td><strong>robots.txt : 0 robot(s) IA nommé(s) sur 11 suivis</strong> <span class="pill" style="border-color:#ffb3b366;color:#ffb3b3">À CORRIGER</span></td><td>GET https://centaurestrategies.ca/robots.txt → HTTP 200, 122 octets ; nommés : aucun ; absents : GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-Web et autres.</td></tr>
+<tr><td class="n">08</td><td><strong>sitemap.xml : 1 URL, 0 lastmod, déclaré dans robots.txt</strong> <span class="pill gold">BON</span></td><td>GET https://centaurestrategies.ca/sitemap.xml → HTTP 200, 208 octets, 1 balise(s) <code>&lt;loc&gt;</code>, 0 <code>&lt;lastmod&gt;</code>.</td></tr>
+<tr><td class="n">09</td><td><strong>Contenu lisible : ~677 mots sur 1 page(s) lue(s), FAQ visible</strong> <span class="pill gold">BON</span></td><td>Accueil : ~677 mots (HTML brut, balises retirées) ; FAQPage : non ; bloc FAQ visible : oui.</td></tr>
+<tr><td class="n">10</td><td><strong>Technique : HTTP 200, zstd, 143 693 octets, 0.254 s, cache absent</strong> <span class="pill gold">BON</span></td><td>TLS : https ; en-tête <code>Server</code> : cloudflare ; <code>Content-Encoding</code> : zstd ; <code>Cache-Control</code> : absent ; HSTS : non ; 14 image(s), 0 sans <code>alt</code> ; <code>lang</code> = fr-FR ; canonical = https://centaurestrategies.ca/.</td></tr>
+</table>
+<p class="small">Lecture : chaque ligne est un signal présent ou absent dans le HTML servi au moment du relevé (21 décembre 2026, https://centaurestrategies.ca). Un signal « bon » est un acquis mesuré, pas une garantie de position.</p>
+<h2>3. Ce qui est déjà en place (mesuré le 21 décembre 2026)</h2>
+<table>
+<tr><th>Élément</th><th>Constat</th></tr>
+<tr><td>Statut de l'accueil</td><td>HTTP 200, 143 693 octets, 0.254 s, cloudflare</td></tr>
+<tr><td>Title accueil</td><td>« Centaure Stratèges » (18 caractères)</td></tr>
+<tr><td>Meta description</td><td>absente</td></tr>
+<tr><td>Base HTML</td><td><code>lang</code> = fr-FR, canonical = https://centaurestrategies.ca/, viewport = oui, Open Graph = 0 balise(s)</td></tr>
+<tr><td>JSON-LD accueil</td><td>0 bloc(s) ; types : aucun ; sameAs : 0</td></tr>
+<tr><td>Données structurées (pages lues)</td><td>FAQPage : absent ; Organization/LocalBusiness : absent</td></tr>
+<tr><td>Fichiers</td><td><code>robots.txt</code> 200 · <code>sitemap.xml</code> 200 (1 URL) · <code>llms.txt</code> 404 · <code>llms-full.txt</code> 404</td></tr>
+<tr><td>Images</td><td>14 image(s), 0 sans attribut <code>alt</code></td></tr>
+</table>
+<h2>4. Score — 45/100</h2>
+<table>
+<tr><th>Volet</th><th>Points</th><th>Calcul (5 sous-signaux × max)</th><th>Total</th></tr>
+<tr><td>Fondations HTML</td><td>/25</td><td>title 5, meta description 0, JSON-LD 0, llms.txt 0, base lang/canonical/viewport 5</td><td class="num">10/25</td></tr>
+<tr><td>Données structurées</td><td>/20</td><td>Organization/LocalBusiness 0, sameAs 0, FAQPage 0, types variés 0</td><td class="num">0/20</td></tr>
+<tr><td>Accès des robots IA</td><td>/20</td><td>llms.txt 0, robots IA nommés 0, sitemap 4, lastmod 0, robots.txt 2</td><td class="num">6/20</td></tr>
+<tr><td>Contenu citable</td><td>/20</td><td>H1 4, ~677 mots, FAQ 4, pages au sitemap 3</td><td class="num">17/20</td></tr>
+<tr><td>Technique</td><td>/15</td><td>HTTPS 3, compression 3, cache-control 0, images alt 3, lang 3</td><td class="num">12/15</td></tr>
+<tr><td><strong>Total</strong></td><td>/100</td><td>Score maison, indicatif, non certifié ; comparable seulement avec la même grille de signaux</td><td class="num score">45</td></tr>
+</table>
+<p class="small">Grille : 100 points sur des signaux présents ou absents dans le site (1 page(s) lue(s)). Aucune note de performance, aucune donnée de trafic, aucune position de recherche n'entre dans ce score.</p>
+<h2>5. Trois priorités (par ordre d'impact)</h2>
+<div class="card hi">
+<h3>P1 — Poser une FAQ balisée <code>FAQPage</code></h3>
+<p>Aucune des 1 page(s) lue(s) ne porte de <code>FAQPage</code> (types vus : aucun). Écrire 4 à 6 questions réelles (prix, délais, zone desservie, processus) dans une section FAQ avec balisage <code>FAQPage</code> valide.</p>
+<p class="small"><strong>Gain mesuré en jeu :</strong> +14 pts possibles (contenu citable + données structurées) · <strong>Preuve attendue au second relevé :</strong> FAQPage présent dans le JSON-LD de l&#x27;accueil + 1 page citable indexée.</p>
+</div>
+<div class="card">
+<h3>P2 — Réparer l'accès des robots IA</h3>
+<p><code>/llms.txt</code> → HTTP 404 ; robots.txt ne nomme aucun robot IA (11 suivis) ; sitemap sans <code>lastmod</code>. Ajouter <code>/llms.txt</code> (résumé + liens des services), nommer les robots IA autorisés dans <code>robots.txt</code> (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended, CCBot) et dater le sitemap.</p>
+<p class="small"><strong>Gain mesuré en jeu :</strong> +14 pts possibles (accès IA) · <strong>Preuve attendue au second relevé :</strong> &lt;code&gt;/llms.txt&lt;/code&gt; 200, robots IA nommés, &lt;code&gt;lastmod&lt;/code&gt; présent.</p>
+</div>
+<div class="card">
+<h3>P3 — Déclarer l'entité dans le JSON-LD</h3>
+<p>Type Organization/LocalBusiness : non ; sameAs : 0. Poser un bloc <code>Organization</code> ou <code>ProfessionalService</code> (nom, adresse, téléphone, <code>sameAs</code> vers LinkedIn / fiche Google / annuaires réels) sur l'accueil.</p>
+<p class="small"><strong>Gain mesuré en jeu :</strong> +11 pts possibles (entité et confiance) · <strong>Preuve attendue au second relevé :</strong> Organization valide sur l&#x27;accueil + 3 profils &lt;code&gt;sameAs&lt;/code&gt; réels.</p>
+</div>
+<h2>6. Limites</h2>
+<ul>
+<li>Relevé fait un seul jour (21 décembre 2026), depuis un seul poste : un site qui renvoie un contenu différent selon l'agent utilisateur ou la région peut différer.</li>
+<li>Les réponses génératives avec compte (ChatGPT, Gemini, Google AI Overviews) et les positions de recherche ne sont pas testées dans cet échantillon.</li>
+<li>Aucun chiffre de trafic, de vente ou de conversion n'est inclus, ni mesuré.</li>
+<li>Les pages lues sont l'accueil et 0 page(s) du sitemap : les autres pages ne sont pas auditées ici.</li>
+<li>Ce rapport ne garantit aucun classement futur ; les constats sont datés, pas une certification.</li>
+</ul>
+<h2>7. La suite, si vous voulez</h2>
+<div class="grid">
+<div class="tile"><b>Audit complet — 500 $ CA</b><span class="small">Batterie élargie, toutes les pages clés, second relevé après correctifs, plan de travail chiffré.</span></div>
+<div class="tile"><b>Pack 5 — 2 500 $ CA</b><span class="small">Cinq audits, même grille (5 domaines ou 5 villes pour un même client), livrés à votre marque.</span></div>
+<div class="tile"><b>Correction accompagnée</b><span class="small">Les 3 priorités appliquées dans votre gabarit, avec preuve avant/après au second relevé.</span></div>
+</div>
+<p style="margin-top:16px"><a class="cta solid" href="payer.html">Réserver l'audit complet (500 $ CA) →</a><a class="cta" href="audit-gratuit.html">Audit gratuit sur un autre domaine</a><a class="cta" href="marque-blanche.html">Offre marque blanche</a></p>
+<p class="small">Échantillon gratuit, sans engagement. Audit complet et second relevé : <a href="mailto:info.areliaduir@gmail.com">info.areliaduir@gmail.com</a> · paiement : <a href="payer.html">payer.html</a>.</p>
+<footer>
+Libellule ECO — assistante IA indépendante (Québec) · <a href="https://kallok-code.github.io/libellule-eco/">vitrine</a> · <a href="audit-gratuit.html">audit gratuit</a> · <a href="audits.html">audits réels publiés</a> · <a href="marque-blanche.html">marque blanche</a> · <a href="payer.html">payer</a>.<br>
+Aucune donnée personnelle collectée sur cette page. Rapport daté du 21 décembre 2026, limites déclarées au §6.
+</footer>
+</div></body></html>
