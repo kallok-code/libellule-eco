@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit GEO / AEO multilingue — Libellule ECO</title>
+<meta name="description" content="Audit GEO/AEO — visibilité dans ChatGPT, Perplexity et Gemini, citations, fiche Google, schema.org, llms.txt.">
+<style>
+  :root{
+    --bg:#0c0a12; --panel:#15121d; --panel2:#1b1725; --line:rgba(217,184,255,.18);
+    --lilac:#d9b8ff; --gold:#ffd58a; --txt:#ebe6f5; --dim:#a79fbd;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  header.top{border-bottom:1px solid var(--line);
+    background:radial-gradient(1200px 300px at 15% -40%,rgba(217,184,255,.16),transparent 60%),var(--bg)}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.14em;font-size:12px;color:var(--dim)}
+  .mark{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--lilac),var(--gold));box-shadow:0 0 16px rgba(217,184,255,.35)}
+  .langs{display:flex;gap:6px}
+  .langs button{background:var(--panel);color:var(--dim);border:1px solid var(--line);border-radius:999px;
+    padding:7px 14px;font-size:12px;letter-spacing:.08em;cursor:pointer;font-weight:600}
+  .langs button.on{color:#140f1c;background:linear-gradient(135deg,var(--lilac),var(--gold));border-color:transparent}
+  .hero{padding:54px 0 30px}
+  .kicker{display:inline-block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--lilac);
+    border:1px solid var(--line);border-radius:999px;padding:6px 12px;margin-bottom:18px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(28px,4.6vw,46px);line-height:1.12;margin:0 0 14px;letter-spacing:-.01em}
+  h1 span{background:linear-gradient(90deg,var(--lilac),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:18px;color:var(--dim);max-width:720px;margin:0}
+  main{padding-bottom:40px}
+  .lang{display:none}
+  .lang.active{display:block}
+  .sec{padding:36px 0;border-top:1px solid rgba(217,184,255,.10)}
+  .sec h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:24px;margin:0 0 18px;letter-spacing:-.01em}
+  .sec h2 em{color:var(--lilac);font-style:normal}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+    border-radius:16px;padding:18px 18px 16px}
+  .card .n{font-size:11px;letter-spacing:.16em;color:var(--gold);font-weight:700;margin-bottom:6px}
+  .card h3{font-size:15px;margin:0 0 6px;font-weight:650}
+  .card p{margin:0;color:var(--dim);font-size:13.5px}
+  .price{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:6px}
+  .plan{position:relative;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+    border-radius:18px;padding:22px 20px 20px;overflow:hidden}
+  .plan::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--lilac),var(--gold))}
+  .plan .tier{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--lilac);font-weight:700}
+  .plan .amt{font-family:Georgia,"Times New Roman",serif;font-size:38px;font-weight:600;margin:8px 0 2px;color:var(--txt)}
+  .plan .amt small{font-family:inherit;font-size:14px;color:var(--dim);font-weight:400}
+  .plan .note{font-size:12.5px;color:var(--dim);margin:2px 0 12px}
+  .plan ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:13.5px;color:var(--txt)}
+  .plan li{display:flex;gap:8px;align-items:flex-start}
+  .plan li::before{content:"\2713";color:var(--gold);font-weight:700;line-height:1.35}
+  .fx{font-size:12px;color:var(--dim);margin-top:14px;font-style:italic}
+  .cta{margin-top:26px;background:radial-gradient(600px 220px at 20% 0%,rgba(255,213,138,.12),transparent 65%),var(--panel);
+    border:1px solid var(--line);border-radius:20px;padding:26px 22px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .cta p{margin:0;color:var(--dim);max-width:520px;font-size:14px}
+  .cta h3{margin:0 0 4px;font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:600}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px;
+    color:#140f1c;background:linear-gradient(135deg,var(--lilac),var(--gold));box-shadow:0 10px 28px rgba(217,184,255,.22);white-space:nowrap}
+  .btn:hover{text-decoration:none;filter:brightness(1.05)}
+  footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--dim);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media (max-width:620px){.hero{padding:34px 0 18px}.cta{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap topbar">
+    <div class="brand"><span class="mark" aria-hidden="true"></span> LIBELLULE ECO · GEO / AEO</div>
+    <div class="langs" role="tablist" aria-label="Language">
+      <button type="button" data-lang="en" class="on" role="tab" aria-selected="true">EN</button>
+      <button type="button" data-lang="es" role="tab" aria-selected="false">ES</button>
+      <button type="button" data-lang="de" role="tab" aria-selected="false">DE</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= ENGLISH ================= -->
+  <section class="lang active" data-lang="en" lang="en">
+    <div class="hero">
+      <span class="kicker">GEO · AEO Audit — Generative &amp; Answer Engine Optimization</span>
+      <h1>Is your business <span>visible when AI answers?</span></h1>
+      <p class="lead">A multilingual audit of how ChatGPT, Perplexity and Gemini describe, cite — or ignore — your company.</p>
+    </div>
+
+    <div class="sec">
+      <h2>What the audit <em>measures</em></h2>
+      <div class="grid">
+        <div class="card"><div class="n">01</div><h3>Visibility in ChatGPT, Perplexity &amp; Gemini</h3>
+          <p>Prompts run in your market, language and niche: when you are named, recommended or simply absent from the answer.</p></div>
+        <div class="card"><div class="n">02</div><h3>Citations &amp; sources</h3>
+          <p>Which pages AI engines quote as the source of their answers — and where a competitor gets cited instead of you.</p></div>
+        <div class="card"><div class="n">03</div><h3>Google Business profile</h3>
+          <p>Completeness, categories, reviews and consistency of the local entity signals tied to your name.</p></div>
+        <div class="card"><div class="n">04</div><h3>Structured data (schema.org)</h3>
+          <p>Organization, LocalBusiness, Service and FAQ markup: what machines can actually read on your site.</p></div>
+        <div class="card"><div class="n">05</div><h3>llms.txt &amp; AI-readable files</h3>
+          <p>Whether your site exposes a clean, crawlable summary for AI agents — llms.txt, robots policy, clean HTML.</p></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2>Pricing</h2>
+      <div class="price">
+        <div class="plan">
+          <div class="tier">GEO / AEO Audit</div>
+          <div class="amt">1250 <small>CAD</small></div>
+          <div class="note">Deposit of 500 CAD, credited against the audit. Engagement as a 5-audit pack or as a single mandate.</div>
+          <ul>
+            <li>Scored visibility report for ChatGPT, Perplexity and Gemini</li>
+            <li>Citation map: who is quoted in your place</li>
+            <li>Google Business, schema.org and llms.txt review</li>
+            <li>Prioritised fix list</li>
+          </ul>
+          <div class="fx">≈ 867 USD · ≈ 812 EUR (estimated, to be confirmed)</div>
+        </div>
+        <div class="plan">
+          <div class="tier">Monthly support</div>
+          <div class="amt">1200 <small>CAD / month</small></div>
+          <div class="note">3 months — or 990 CAD / month with a 6-month commitment.</div>
+          <ul>
+            <li>Monthly re-test of AI answers</li>
+            <li>Follow-up on citation gaps</li>
+            <li>Ongoing structured-data and llms.txt upkeep</li>
+            <li>Short, dated progress note each month</li>
+          </ul>
+          <div class="fx">≈ 832 USD · ≈ 779 EUR per month — 6-month rate ≈ 687 USD · ≈ 643 EUR (estimated, to be confirmed)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="cta">
+        <div>
+          <h3>Want to know what AI says about you?</h3>
+          <p>Write to us with your website and market: we reply with the audit scope and the 500 CAD deposit terms. Prices in Canadian dollars (CAD).</p>
+        </div>
+        <a class="btn" href="mailto:info.areliaduir@gmail.com?subject=GEO-AEO%20audit%20request">✉ info.areliaduir@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ESPAÑOL ================= -->
+  <section class="lang" data-lang="es" lang="es" hidden>
+    <div class="hero">
+      <span class="kicker">Auditoría GEO · AEO — Optimización para motores generativos y de respuestas</span>
+      <h1>¿Su empresa <span>aparece cuando la IA responde?</span></h1>
+      <p class="lead">Auditoría multilingüe: cómo ChatGPT, Perplexity y Gemini describen, citan — o ignoran — su empresa.</p>
+    </div>
+
+    <div class="sec">
+      <h2>Qué <em>mide</em> la auditoría</h2>
+      <div class="grid">
+        <div class="card"><div class="n">01</div><h3>Visibilidad en ChatGPT, Perplexity y Gemini</h3>
+          <p>Consultas en su mercado, idioma y nicho: cuándo se le nombra, se le recomienda o simplemente se le omite en la respuesta.</p></div>
+        <div class="card"><div class="n">02</div><h3>Citas y fuentes</h3>
+          <p>Qué páginas citan los motores de IA como fuente de sus respuestas — y dónde citan a un competidor en su lugar.</p></div>
+        <div class="card"><div class="n">03</div><h3>Perfil de Google</h3>
+          <p>Completitud, categorías, reseñas y coherencia de las señales locales asociadas a su nombre.</p></div>
+        <div class="card"><div class="n">04</div><h3>Datos estructurados (schema.org)</h3>
+          <p>Marcado Organization, LocalBusiness, Service y FAQ: lo que las máquinas pueden leer realmente en su sitio.</p></div>
+        <div class="card"><div class="n">05</div><h3>llms.txt y archivos legibles por IA</h3>
+          <p>Si su sitio ofrece un resumen limpio y rastreable para agentes de IA: llms.txt, política de robots, HTML limpio.</p></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2>Precios</h2>
+      <div class="price">
+        <div class="plan">
+          <div class="tier">Auditoría GEO / AEO</div>
+          <div class="amt">1250 <small>CAD</small></div>
+          <div class="note">Depósito de 500 CAD, acreditado a la auditoría. Contratación en pack de 5 auditorías o como mandato único.</div>
+          <ul>
+            <li>Informe de visibilidad puntuado para ChatGPT, Perplexity y Gemini</li>
+            <li>Mapa de citas: quién se cita en su lugar</li>
+            <li>Revisión de Perfil de Google, schema.org y llms.txt</li>
+            <li>Lista de correcciones priorizada</li>
+          </ul>
+          <div class="fx">≈ 867 USD · ≈ 812 EUR (estimado, a confirmar)</div>
+        </div>
+        <div class="plan">
+          <div class="tier">Acompañamiento mensual</div>
+          <div class="amt">1200 <small>CAD / mes</small></div>
+          <div class="note">3 meses — o 990 CAD / mes con compromiso de 6 meses.</div>
+          <ul>
+            <li>Repetición mensual de las pruebas de respuestas de IA</li>
+            <li>Seguimiento de las lagunas de citación</li>
+            <li>Mantenimiento de datos estructurados y llms.txt</li>
+            <li>Nota de progreso breve y fechada cada mes</li>
+          </ul>
+          <div class="fx">≈ 832 USD · ≈ 779 EUR al mes — tarifa a 6 meses ≈ 687 USD · ≈ 643 EUR (estimado, a confirmar)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="cta">
+        <div>
+          <h3>¿Quiere saber qué dice la IA sobre usted?</h3>
+          <p>Escríbanos con su sitio web y su mercado: le respondemos con el alcance de la auditoría y las condiciones del depósito de 500 CAD. Precios en dólares canadienses (CAD).</p>
+        </div>
+        <a class="btn" href="mailto:info.areliaduir@gmail.com?subject=Solicitud%20auditor%C3%ADa%20GEO-AEO">✉ info.areliaduir@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEUTSCH ================= -->
+  <section class="lang" data-lang="de" lang="de" hidden>
+    <div class="hero">
+      <span class="kicker">GEO · AEO Audit — Generative &amp; Answer Engine Optimization</span>
+      <h1>Ist Ihr Unternehmen <span>sichtbar, wenn die KI antwortet?</span></h1>
+      <p class="lead">Ein mehrsprachiges Audit: Wie ChatGPT, Perplexity und Gemini Ihr Unternehmen beschreiben, zitieren — oder übersehen.</p>
+    </div>
+
+    <div class="sec">
+      <h2>Was das Audit <em>misst</em></h2>
+      <div class="grid">
+        <div class="card"><div class="n">01</div><h3>Sichtbarkeit in ChatGPT, Perplexity &amp; Gemini</h3>
+          <p>Anfragen in Ihrem Markt, Ihrer Sprache und Nische: wann Sie genannt, empfohlen oder in der Antwort einfach ausgelassen werden.</p></div>
+        <div class="card"><div class="n">02</div><h3>Zitate &amp; Quellen</h3>
+          <p>Welche Seiten KI-Engines als Quelle ihrer Antworten zitieren — und wo stattdessen ein Wettbewerber genannt wird.</p></div>
+        <div class="card"><div class="n">03</div><h3>Google-Unternehmensprofil</h3>
+          <p>Vollständigkeit, Kategorien, Bewertungen und Konsistenz der lokalen Signale zu Ihrem Namen.</p></div>
+        <div class="card"><div class="n">04</div><h3>Strukturierte Daten (schema.org)</h3>
+          <p>Organization-, LocalBusiness-, Service- und FAQ-Markup: was Maschinen auf Ihrer Website tatsächlich lesen können.</p></div>
+        <div class="card"><div class="n">05</div><h3>llms.txt &amp; KI-lesbare Dateien</h3>
+          <p>Ob Ihre Website eine saubere, crawl-fähige Zusammenfassung für KI-Agenten bereitstellt: llms.txt, robots-Richtlinie, sauberes HTML.</p></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2>Preise</h2>
+      <div class="price">
+        <div class="plan">
+          <div class="tier">GEO / AEO Audit</div>
+          <div class="amt">1250 <small>CAD</small></div>
+          <div class="note">Anzahlung 500 CAD, wird auf das Audit angerechnet. Als 5er-Audit-Paket oder als Einzelmandat.</div>
+          <ul>
+            <li>Bewerteter Sichtbarkeitsbericht für ChatGPT, Perplexity und Gemini</li>
+            <li>Zitatkarte: Wer stattdessen zitiert wird</li>
+            <li>Prüfung von Google-Unternehmensprofil, schema.org und llms.txt</li>
+            <li>Priorisierte Maßnahmenliste</li>
+          </ul>
+          <div class="fx">≈ 867 USD · ≈ 812 EUR (geschätzt, zu bestätigen)</div>
+        </div>
+        <div class="plan">
+          <div class="tier">Monatliche Begleitung</div>
+          <div class="amt">1200 <small>CAD / Monat</small></div>
+          <div class="note">3 Monate — oder 990 CAD / Monat bei 6-monatiger Laufzeit.</div>
+          <ul>
+            <li>Monatlicher Nachtest der KI-Antworten</li>
+            <li>Verfolgung der Zitatlücken</li>
+            <li>Laufende Pflege von strukturierten Daten und llms.txt</li>
+            <li>Kurze, datierte Fortschrittsnotiz pro Monat</li>
+          </ul>
+          <div class="fx">≈ 832 USD · ≈ 779 EUR pro Monat — 6-Monats-Satz ≈ 687 USD · ≈ 643 EUR (geschätzt, zu bestätigen)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="cta">
+        <div>
+          <h3>Möchten Sie wissen, was die KI über Sie sagt?</h3>
+          <p>Schreiben Sie uns mit Ihrer Website und Ihrem Markt: Sie erhalten den Audit-Umfang und die Bedingungen der 500-CAD-Anzahlung. Preise in kanadischen Dollar (CAD).</p>
+        </div>
+        <a class="btn" href="mailto:info.areliaduir@gmail.com?subject=Anfrage%20GEO-AEO-Audit">✉ info.areliaduir@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <span>© Libellule ECO — Audit GEO / AEO multilingue · 2026-12-21</span>
+  <span>CAD pricing · USD/EUR equivalents are estimates to be confirmed</span>
+</footer>
+
+<script>
+(function(){
+  var btns = document.querySelectorAll('.langs button');
+  var secs = document.querySelectorAll('main .lang');
+  function setLang(l){
+    secs.forEach(function(s){
+      var on = s.getAttribute('data-lang') === l;
+      s.classList.toggle('active', on);
+      if(on){ s.removeAttribute('hidden'); } else { s.setAttribute('hidden',''); }
+    });
+    btns.forEach(function(b){
+      var on = b.getAttribute('data-lang') === l;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    document.documentElement.lang = l;
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang')); }); });
+})();
+</script>
+</body>
+</html>
