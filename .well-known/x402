@@ -1,0 +1,36 @@
+{
+  "x402Version": 2,
+  "name": "LIBELLULE ECO — Audit de présence IA (1 page, PME Québec)",
+  "description": "Audit de présence IA (GEO/AEO) livré en 1 page HTML : visibilité d'une PME québécoise quand un client interroge ChatGPT, Gemini et AI Overviews (10 requêtes réelles, score /100, plan de 5 actions). 25 $ CA ou 25 USDC l'audit, 1 domaine, livraison manuelle sous 24 h ouvrées. Site statique GitHub Pages : le manifeste déclare le prix, le réseau et le payTo ; paiement USDC (Base ou Solana) vers le wallet public ou virement Interac.",
+  "homepage": "https://kallok-code.github.io/libellule-eco/",
+  "contact": "info.areliaduir@gmail.com",
+  "resources": [
+    {
+      "resource": "https://kallok-code.github.io/libellule-eco/marque-blanche.html",
+      "method": "GET",
+      "description": "Audit de présence IA 1 page pour PME Québec — 25 CAD / 25 USDC l'audit (1 domaine, livré en HTML, 10 requêtes réelles, score /100, plan de 5 actions). Livraison manuelle sous 24 h ouvrées après paiement. Aussi : pack 5 audits 100 USDC, mensuel illimité 249 USDC.",
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "amount": "25000000",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        },
+        {
+          "scheme": "exact",
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "amount": "25000000",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "payTo": "7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS",
+          "maxTimeoutSeconds": 60
+        }
+      ]
+    }
+  ]
+}
