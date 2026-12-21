@@ -656,9 +656,24 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kallok-code.github.io/libellule-eco/audit-geo-aeo-multilingue.html</loc>
+    <loc>https://kallok-code.github.io/libellule-eco/commander.html</loc>
     <lastmod>2026-12-21</lastmod>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kallok-code.github.io/libellule-eco/contadores-ia-pt/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kallok-code.github.io/libellule-eco/dele-es/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kallok-code.github.io/libellule-eco/audio/academy/tcf-canada/intro.mp3</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kallok-code.github.io/libellule-eco/art-kalloks.en.html</loc>
