@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libellule Academy · Aurélia Duir · 6 cours pratiques</title>
+<meta name="description" content="Libellule Academy par Aurélia Duir : six cours pratiques (TCF Canada, IA pour enseignants, Loi 25 PME, AI for Bookkeepers, accessibilité numérique, Académie Lumière). Panier, paiement USDC ou Interac, preuve par courriel.">
+<meta name="author" content="Aurélia Duir">
+<meta name="theme-color" content="#0b0a10">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/academy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Libellule Academy">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:locale:alternate" content="en_CA">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:title" content="Libellule Academy · Aurélia Duir">
+<meta property="og:description" content="Six cours pratiques, un panier unique, paiement USDC (Base, Solana) ou Interac, preuve envoyée par courriel.">
+<meta property="og:url" content="https://kallok-code.github.io/libellule-eco/academy.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Libellule Academy · Aurélia Duir">
+<meta name="twitter:description" content="Six cours pratiques, un panier unique, paiement USDC ou Interac.">
+<link rel="icon" href="./academy-icon.svg" type="image/svg+xml">
+<link rel="manifest" href="./academy-manifest.webmanifest">
+<link rel="apple-touch-icon" href="./academy-icon.svg">
+<style>
+:root{
+  --bg:#0b0a10;
+  --bg2:#14111c;
+  --panel:rgba(255,255,255,.045);
+  --panel2:rgba(255,255,255,.07);
+  --line:rgba(255,255,255,.10);
+  --ink:#f5f2fb;
+  --muted:#a9a1c0;
+  --accent:#d9b8ff;
+  --gold:#ffd58a;
+  --ok:#8ee6b0;
+  --radius:18px;
+  --shadow:0 18px 50px rgba(0,0,0,.45);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);
+  font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(900px 520px at 12% -8%, rgba(217,184,255,.18), transparent 62%),
+    radial-gradient(760px 480px at 92% 4%, rgba(255,213,138,.14), transparent 60%),
+    radial-gradient(700px 520px at 50% 108%, rgba(217,184,255,.10), transparent 66%);
+  background-attachment:fixed;
+}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#1a1420;padding:10px 14px;border-radius:0 0 10px 0;z-index:60}
+.skip:focus{left:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:30;
+  background:rgba(11,10,16,.72);
+  -webkit-backdrop-filter:blur(16px) saturate(140%);
+  backdrop-filter:blur(16px) saturate(140%);
+  border-bottom:1px solid var(--line);
+}
+.head{display:flex;align-items:center;gap:18px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand-line{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.14em;color:var(--ink)}
+.brand-sep{color:var(--gold);font-weight:700}
+.brand-sub{font-size:16px;font-weight:600;color:var(--accent);letter-spacing:.02em}
+.brand-slogan{font-size:13px;color:var(--muted);max-width:640px}
+.head-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.count-pill{
+  display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;
+  border:1px solid rgba(255,213,138,.38);background:rgba(255,213,138,.07);
+  color:var(--gold);font-size:13px;font-weight:700;white-space:nowrap
+}
+.lang-switch{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:var(--panel);overflow:hidden}
+.lang-switch button{
+  appearance:none;border:0;background:transparent;color:var(--muted);
+  font:inherit;font-size:13px;font-weight:700;letter-spacing:.06em;padding:8px 12px;cursor:pointer
+}
+.lang-switch button[aria-pressed="true"]{background:linear-gradient(135deg,var(--accent),var(--gold));color:#1a1420}
+.cart-btn{
+  position:relative;display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  border:1px solid rgba(217,184,255,.4);background:rgba(217,184,255,.08);color:var(--ink);
+  font:inherit;font-size:14px;font-weight:700;padding:9px 14px;border-radius:999px
+}
+.cart-btn:hover{background:rgba(217,184,255,.16)}
+.cart-btn .cart-n{min-width:22px;text-align:center;padding:1px 6px;border-radius:999px;background:var(--gold);color:#1a1420;font-size:12px;font-weight:800}
+
+/* ---------- hero ---------- */
+.hero{padding-top:34px;padding-bottom:8px}
+.hero h1{margin:0 0 8px;font-size:clamp(26px,4vw,40px);line-height:1.1;font-weight:800;letter-spacing:-.01em}
+.hero h1 .grad{background:linear-gradient(120deg,var(--accent),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:0;color:var(--muted);max-width:760px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:13px;color:var(--muted)}
+.chip b{color:var(--ink)}
+
+/* ---------- toolbar ---------- */
+.toolbar{
+  margin:24px 0 18px;padding:14px;border-radius:var(--radius);
+  border:1px solid var(--line);background:var(--panel);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  display:grid;gap:12px;grid-template-columns:minmax(220px,2fr) minmax(170px,1fr) minmax(170px,1fr);
+  align-items:end
+}
+@media (max-width:820px){.toolbar{grid-template-columns:1fr}}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.field input,.field select,.field textarea{
+  width:100%;font:inherit;color:var(--ink);background:rgba(11,10,16,.6);
+  border:1px solid var(--line);border-radius:12px;padding:11px 12px
+}
+.field input::placeholder,.field textarea::placeholder{color:#7f7796}
+.field select option{background:#14111c;color:var(--ink)}
+.result-line{margin:0 0 14px;color:var(--muted);font-size:14px}
+
+/* ---------- layout ---------- */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start;padding-bottom:40px}
+@media (max-width:980px){.layout{grid-template-columns:1fr}}
+.cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+@media (max-width:420px){.cards{grid-template-columns:1fr}}
+
+/* ---------- card ---------- */
+.card{
+  display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:var(--radius);
+  border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .18s ease,border-color .18s ease
+}
+.card:hover{transform:translateY(-2px);border-color:rgba(217,184,255,.38)}
+.card::after{content:"";position:absolute;inset:0;border-radius:var(--radius);pointer-events:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.card.is-done{border-color:rgba(142,230,176,.45)}
+.card h3{margin:0;font-size:19px;line-height:1.25;font-weight:800}
+.card .sub{margin:0;color:var(--muted);font-size:14px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.02em}
+.tag-cat{color:var(--accent);border:1px solid rgba(217,184,255,.38);background:rgba(217,184,255,.09)}
+.tag-badge{color:var(--gold);border:1px solid rgba(255,213,138,.34);background:rgba(255,213,138,.07)}
+.tag-done{color:var(--ok);border:1px solid rgba(142,230,176,.4);background:rgba(142,230,176,.08)}
+.price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price-now{font-size:28px;font-weight:800;color:var(--ink);line-height:1}
+.price-old{font-size:15px;color:var(--muted);text-decoration:line-through}
+.price-cur{font-size:12px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.facts{display:flex;gap:8px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.facts li{font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:4px 9px;background:rgba(11,10,16,.35)}
+.facts li b{color:var(--ink)}
+.demand{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:14px;border:1px solid rgba(255,213,138,.26);background:rgba(255,213,138,.05)}
+.demand .score{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:56px;padding:6px 8px;border-radius:12px;background:linear-gradient(135deg,rgba(217,184,255,.22),rgba(255,213,138,.22));border:1px solid var(--line)}
+.demand .score b{font-size:20px;line-height:1;color:var(--gold)}
+.demand .score span{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.demand .score.na b{font-size:12px;color:var(--muted)}
+.demand p{margin:0;font-size:12.5px;line-height:1.45;color:#d9d3ea}
+.demand .src{display:block;margin-top:4px;font-size:11px;color:var(--muted)}
+.outcomes h4{margin:0 0 6px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.outcomes ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px}
+.outcomes li{font-size:13.5px;color:#dcd6ec;line-height:1.42}
+.card-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:2px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;
+  font:inherit;font-size:14px;font-weight:800;text-decoration:none;border-radius:12px;
+  padding:11px 15px;border:1px solid transparent;transition:transform .12s ease,filter .12s ease
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--gold));color:#1a1420}
+.btn-primary:hover{filter:brightness(1.06)}
+.btn-ghost{background:var(--panel2);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px;border-top:1px dashed rgba(255,255,255,.09)}
+.link-btn{background:none;border:0;color:var(--accent);font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;text-decoration:underline;padding:4px 0}
+.link-btn:hover{color:var(--gold)}
+.prog-note{font-size:12px;color:var(--muted)}
+
+/* ---------- cart ---------- */
+aside.panel{
+  position:sticky;top:86px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.03));
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:var(--shadow);padding:16px
+}
+aside.panel h2{margin:0 0 12px;font-size:17px;font-weight:800}
+.cart-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;max-height:46vh;overflow:auto}
+.cart-item{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:10px;border-radius:12px;border:1px solid var(--line);background:rgba(11,10,16,.42)}
+.cart-item .ci-t{font-size:13.5px;font-weight:700;line-height:1.3}
+.cart-item .ci-p{font-size:12.5px;color:var(--gold);font-weight:800}
+.cart-item button{background:none;border:0;color:var(--muted);font:inherit;font-size:12px;cursor:pointer;text-decoration:underline;padding:2px 0}
+.cart-item button:hover{color:var(--gold)}
+.cart-empty{font-size:13.5px;color:var(--muted);margin:6px 0 12px}
+.cart-total{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0;padding-top:12px;border-top:1px solid var(--line)}
+.cart-total span{font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.cart-total b{font-size:24px;font-weight:800;color:var(--gold)}
+.cart-actions{display:flex;flex-direction:column;gap:8px}
+.cart-note{margin:12px 0 0;font-size:11.5px;color:var(--muted);line-height:1.45}
+
+/* ---------- caisse overlay ---------- */
+.overlay{
+  position:fixed;inset:0;z-index:50;display:none;padding:20px;
+  background:rgba(6,5,10,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  overflow:auto
+}
+.overlay.open{display:block}
+.sheet{
+  max-width:880px;margin:24px auto;border-radius:22px;border:1px solid rgba(217,184,255,.28);
+  background:linear-gradient(180deg,#17131f,#0f0d16);box-shadow:0 30px 90px rgba(0,0,0,.6);padding:22px
+}
+.sheet-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:6px}
+.sheet-head h2{margin:0;font-size:22px;font-weight:800}
+.sheet-head p{margin:6px 0 0;font-size:13px;color:var(--muted);max-width:640px}
+.icon-btn{background:var(--panel2);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:13px;font-weight:700;border-radius:10px;padding:8px 12px;cursor:pointer}
+.icon-btn:hover{background:rgba(255,255,255,.13)}
+.pay-title{margin:0 0 10px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.pay-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:16px 0}
+.pay-card{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.04);padding:14px;display:flex;flex-direction:column;gap:8px}
+.pay-card h3{margin:0;font-size:14px;font-weight:800;letter-spacing:.02em;color:var(--accent)}
+.pay-card .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:12px;word-break:break-all;color:var(--ink);background:rgba(11,10,16,.6);border:1px solid var(--line);border-radius:10px;padding:8px}
+.pay-card .hint{font-size:12px;color:var(--muted)}
+.pay-card .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.mini-btn{font:inherit;font-size:12px;font-weight:700;cursor:pointer;border-radius:9px;padding:7px 10px;border:1px solid rgba(217,184,255,.38);background:rgba(217,184,255,.10);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+.mini-btn:hover{background:rgba(217,184,255,.2)}
+.proof{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
+.proof h3{margin:0 0 4px;font-size:16px;font-weight:800}
+.proof .hint{font-size:12.5px;color:var(--muted);margin:0 0 12px}
+.form-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media (max-width:680px){.form-grid{grid-template-columns:1fr}}
+.form-grid .wide{grid-column:1/-1}
+.order-sum{margin:0 0 14px;padding:12px 14px;border-radius:14px;border:1px dashed rgba(255,213,138,.34);background:rgba(255,213,138,.05);font-size:13.5px}
+.order-sum ul{margin:6px 0 8px;padding-left:18px}
+.order-sum li{margin:2px 0}
+.order-sum .sum-total{font-weight:800;color:var(--gold)}
+.proof-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.proof-actions .hint{margin:0}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:70;background:#1c1726;border:1px solid rgba(255,213,138,.4);color:var(--ink);font-size:13px;font-weight:700;padding:10px 16px;border-radius:999px;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- footer ---------- */
+footer.site{border-top:1px solid var(--line);background:rgba(11,10,16,.55);padding:22px 0 30px;margin-top:10px}
+.foot{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;font-size:12.5px;color:var(--muted)}
+.foot b{color:var(--ink);display:block;margin-bottom:4px;font-size:13px}
+.foot a{color:var(--accent);text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.hidden{display:none !important}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#catalogue">Aller au catalogue</a>
+
+<header class="site">
+  <div class="wrap head">
+    <a class="brand" href="./academy.html">
+      <span class="brand-line">
+        <span class="brand-name">LIBELLULE ACADEMY</span>
+        <span class="brand-sep" aria-hidden="true">·</span>
+        <span class="brand-sub">Aurélia Duir</span>
+      </span>
+      <span class="brand-slogan" data-i18n="slogan">Six parcours pratiques pour apprendre, appliquer et livrer. Un panier, un paiement simple, une preuve par courriel.</span>
+    </a>
+    <div class="head-tools">
+      <span class="count-pill" id="courseCount" aria-live="polite">6 cours</span>
+      <div class="lang-switch" role="group" aria-label="Langue de l'interface">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button type="button" class="cart-btn" id="cartOpenBtn" aria-controls="panier">
+        <span data-i18n="cartTitle">Panier</span>
+        <span class="cart-n" id="cartCount" aria-label="articles">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <h1><span class="grad" data-i18n="heroTitle">Le hub des formations Libellule</span></h1>
+    <p data-i18n="heroLead">Six cours autonomes, écrits pour être appliqués tout de suite : langues et immigration, IA pour enseignants, conformité Loi 25, comptabilité assistée par IA, accessibilité numérique et clarté intérieure. Prix en dollars canadiens, paiement manuel vérifié.</p>
+    <div class="hero-meta">
+      <span class="chip"><b data-i18n="metaCourses">6 cours</b></span>
+      <span class="chip"><b data-i18n="metaPrice">49 $ à 69 $ CA</b></span>
+      <span class="chip"><b data-i18n="metaPay">USDC Base, USDC Solana, Interac</b></span>
+      <span class="chip"><b data-i18n="metaProof">Preuve par courriel</b></span>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="toolbar" role="search">
+      <div class="field">
+        <label for="qSearch" data-i18n="searchLabel">Recherche</label>
+        <input id="qSearch" type="search" autocomplete="off" spellcheck="false" placeholder="Rechercher un cours, un mot-clé, une compétence" data-i18n-attr="placeholder:searchPlaceholder">
+      </div>
+      <div class="field">
+        <label for="qCat" data-i18n="filterLabel">Catégorie</label>
+        <select id="qCat"></select>
+      </div>
+      <div class="field">
+        <label for="qSort" data-i18n="sortLabel">Tri</label>
+        <select id="qSort"></select>
+      </div>
+    </div>
+    <p class="result-line" id="resultLine" aria-live="polite"></p>
+    <div class="layout">
+      <section id="catalogue" aria-label="Catalogue">
+        <div class="cards" id="cards"></div>
+        <p class="cart-empty hidden" id="noResults" data-i18n="noResults">Aucun cours ne correspond à cette recherche.</p>
+      </section>
+      <aside class="panel" id="panier" aria-label="Panier">
+        <h2 data-i18n="cartTitle">Panier</h2>
+        <p class="cart-empty" id="cartEmpty" data-i18n="cartEmpty">Ton panier est vide.</p>
+        <ul class="cart-list" id="cartList"></ul>
+        <div class="cart-total"><span data-i18n="total">Total</span><b id="cartTotal">0 $</b></div>
+        <div class="cart-actions">
+          <button type="button" class="btn btn-primary" id="checkoutBtn" disabled data-i18n="checkout">Passer à la caisse</button>
+        </div>
+        <p class="cart-note" data-i18n="cartNote">Le panier et la progression restent dans ce navigateur (localStorage). Aucun compte, aucun traceur.</p>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <b>Libellule Academy</b>
+      <span data-i18n="footerIdentity">Identité publique : Aurélia Duir. Contenu indépendant, aucune affiliation officielle avec un organisme d'examen.</span>
+    </div>
+    <div>
+      <b data-i18n="footerPay">Paiement</b>
+      <span data-i18n="footerPayText">USDC sur Base, USDC sur Solana, ou Interac avec le message ACADEMY. Preuve envoyée à echo.libellule@gmail.com.</span>
+    </div>
+    <div>
+      <b data-i18n="footerContact">Contact</b>
+      <a href="mailto:echo.libellule@gmail.com">echo.libellule@gmail.com</a><br>
+      <a href="https://kallok-code.github.io/libellule-eco/payer.html" rel="noopener">payer.html</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ PANNEAU CAISSE ============ -->
+<div class="overlay" id="caisse" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="caisseTitle">
+    <div class="sheet-head">
+      <div>
+        <h2 id="caisseTitle" data-i18n="caisseTitle">Caisse et preuve de paiement</h2>
+        <p data-i18n="caisseNote">Aucun paiement n'est traité automatiquement par cette page. Tu paies par le moyen choisi, puis tu envoies la preuve par courriel pour recevoir ton accès.</p>
+      </div>
+      <button type="button" class="icon-btn" id="caisseClose" data-i18n="close">Fermer</button>
+    </div>
+
+    <div class="order-sum" id="orderSum"></div>
+
+    <h3 class="pay-title" data-i18n="paymentTitle">Moyens de paiement</h3>
+    <div class="pay-grid">
+      <div class="pay-card">
+        <h3 data-i18n="payUsdcBase">USDC sur Base</h3>
+        <div class="mono" id="addrBase"></div>
+        <div class="row">
+          <button type="button" class="mini-btn" data-copy="addrBase" data-i18n="copy">Copier</button>
+          <span class="hint" data-i18n="payUsdcBaseHint">Réseau Base uniquement (USDC).</span>
+        </div>
+      </div>
+      <div class="pay-card">
+        <h3 data-i18n="payUsdcSolana">USDC sur Solana</h3>
+        <div class="mono" id="addrSol"></div>
+        <div class="row">
+          <button type="button" class="mini-btn" data-copy="addrSol" data-i18n="copy">Copier</button>
+          <span class="hint" data-i18n="payUsdcSolanaHint">Réseau Solana uniquement (USDC).</span>
+        </div>
+      </div>
+      <div class="pay-card">
+        <h3 data-i18n="payInterac">Interac (Canada)</h3>
+        <div class="mono" id="addrInterac"></div>
+        <div class="hint"><span data-i18n="interacMsg">Message Interac à indiquer</span> : <b id="interacMsgVal">ACADEMY</b></div>
+        <div class="row">
+          <button type="button" class="mini-btn" data-copy="addrInterac" data-i18n="copy">Copier</button>
+          <a class="mini-btn" href="https://kallok-code.github.io/libellule-eco/payer.html" rel="noopener" data-i18n="payerLink">Ouvrir la page de paiement</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proof">
+      <h3 data-i18n="proofTitle">Envoyer la preuve de paiement</h3>
+      <p class="hint" data-i18n="mailtoHint">Le bouton ouvre ton logiciel de courriel avec un message prérempli vers echo.libellule@gmail.com.</p>
+      <div class="form-grid">
+        <div class="field">
+          <label for="fName" data-i18n="fName">Ton nom</label>
+          <input id="fName" type="text" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="fEmail" data-i18n="fEmail">Ton courriel</label>
+          <input id="fEmail" type="email" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="fMethod" data-i18n="fMethod">Moyen de paiement utilisé</label>
+          <select id="fMethod">
+            <option value="USDC Base">USDC Base</option>
+            <option value="USDC Solana">USDC Solana</option>
+            <option value="Interac">Interac</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fRef" data-i18n="fRef">Référence (empreinte de transaction ou nom Interac)</label>
+          <input id="fRef" type="text" autocomplete="off">
+        </div>
+        <div class="field wide">
+          <label for="fNote" data-i18n="fNote">Note (optionnel)</label>
+          <textarea id="fNote" rows="2"></textarea>
+        </div>
+      </div>
+      <div class="proof-actions">
+        <button type="button" class="btn btn-primary" id="sendProof" data-i18n="sendProof">Préparer le courriel de preuve</button>
+        <a class="mini-btn" id="directMail" href="mailto:echo.libellule@gmail.com" data-i18n="directMail">Écrire directement à echo.libellule@gmail.com</a>
+      </div>
+      <p class="hint" id="proofState" aria-live="polite"></p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json" id="ld-courses">/*LD_START*/{"@context": "https://schema.org", "@type": "ItemList", "name": "Libellule Academy · catalogue de cours", "url": "https://kallok-code.github.io/libellule-eco/academy.html", "numberOfItems": 6, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Course", "name": "TCF Canada · Réussir les 4 épreuves", "description": "Compréhension orale et écrite, expression écrite et orale, examens blancs et plan de révision", "inLanguage": "fr", "url": "https://kallok-code.github.io/libellule-eco/tcf-canada/", "provider": {"@type": "Organization", "name": "Libellule Academy", "url": "https://kallok-code.github.io/libellule-eco/academy.html"}, "offers": {"@type": "Offer", "price": 49, "priceCurrency": "CAD", "availability": "https://schema.org/InStock", "url": "https://kallok-code.github.io/libellule-eco/tcf-canada/", "category": "Langues et immigration"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Course", "name": "IA pour enseignants · Bulletins, parents, différenciation", "description": "8 modules pratiques pour gagner du temps sans perdre ton jugement professionnel", "inLanguage": "fr", "url": "https://kallok-code.github.io/libellule-eco/ia-enseignants/", "provider": {"@type": "Organization", "name": "Libellule Academy", "url": "https://kallok-code.github.io/libellule-eco/academy.html"}, "offers": {"@type": "Offer", "price": 49, "priceCurrency": "CAD", "availability": "https://schema.org/InStock", "url": "https://kallok-code.github.io/libellule-eco/ia-enseignants/", "category": "Éducation"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Course", "name": "Loi 25 · Sensibilisation des employés et gabarits PME", "description": "Comprends tes obligations, sensibilise ton personnel et pose des gabarits simples, en 8 modules.", "inLanguage": "fr", "url": "https://kallok-code.github.io/libellule-eco/loi25-pme/", "provider": {"@type": "Organization", "name": "Libellule Academy", "url": "https://kallok-code.github.io/libellule-eco/academy.html"}, "offers": {"@type": "Offer", "price": 69, "priceCurrency": "CAD", "availability": "https://schema.org/InStock", "url": "https://kallok-code.github.io/libellule-eco/loi25-pme/", "category": "Conformité"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Course", "name": "AI for Bookkeepers · Monthly Close Workflows", "description": "Practical AI prompts and steps for a faster, cleaner month-end close", "inLanguage": "en", "url": "https://kallok-code.github.io/libellule-eco/bookkeeping-ai/", "provider": {"@type": "Organization", "name": "Libellule Academy", "url": "https://kallok-code.github.io/libellule-eco/academy.html"}, "offers": {"@type": "Offer", "price": 59, "priceCurrency": "CAD", "availability": "https://schema.org/InStock", "url": "https://kallok-code.github.io/libellule-eco/bookkeeping-ai/", "category": "Accounting AI"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Course", "name": "Accessibilité numérique · EAA et WCAG 2.2 pour agences web", "description": "Auditer, corriger et livrer des sites accessibles · sans promettre de certification", "inLanguage": "fr", "url": "https://kallok-code.github.io/libellule-eco/accessibilite-numerique/", "provider": {"@type": "Organization", "name": "Libellule Academy", "url": "https://kallok-code.github.io/libellule-eco/academy.html"}, "offers": {"@type": "Offer", "price": 69, "priceCurrency": "CAD", "availability": "https://schema.org/InStock", "url": "https://kallok-code.github.io/libellule-eco/accessibilite-numerique/", "category": "Web et design"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Course", "name": "Académie Lumière · Là où tout s'éclaircit", "description": "De la confusion à la conscience", "inLanguage": "fr", "url": "https://kallok-code.github.io/libellule-eco/academie/", "provider": {"@type": "Organization", "name": "Libellule Academy", "url": "https://kallok-code.github.io/libellule-eco/academy.html"}, "offers": {"@type": "Offer", "price": 62, "priceCurrency": "CAD", "availability": "https://schema.org/InStock", "url": "https://kallok-code.github.io/libellule-eco/academie/", "category": "Clarté intérieure"}}}]}/*LD_END*/</script>
+
+<script>
+(function(){
+'use strict';
+
+/* ======================= DONNEES (generees depuis les site_config.json + P1_NICHES_10.json) ======================= */
+var COURSES = /*DATA_START*/[{"id": "tcf-canada", "slug": "tcf-canada", "title": "TCF Canada · Réussir les 4 épreuves", "subtitle": "Compréhension orale et écrite, expression écrite et orale, examens blancs et plan de révision", "category": "Langues et immigration", "level": "Tous niveaux", "price": 49, "oldPrice": 197, "currency": "$ CA", "hours": 6, "modules": 8, "lessons": 24, "quiz": 16, "badge": "Parcours complet", "lang": "fr", "url": "https://kallok-code.github.io/libellule-eco/tcf-canada/", "outcomes": ["Comprendre le format des quatre épreuves du TCF Canada et le rôle du NCLC", "Écouter avec méthode : anticiper les questions, repérer les pièges et prendre des notes utiles", "Lire plus vite et plus juste : survol, repérage du passage clé et gestion du temps"], "keywords": ["préparation TCF Canada", "TEF Canada expression orale", "compréhension orale TCF Canada", "NCLC 7 français", "TCF Canada examens blancs", "TEF Canada sujets récents"], "demand": {"score": 88, "phrase": "124 650 candidats au TCF Canada en 2025 (FEI via LingoBright, déc. 2026).", "source": "P1_NICHES_10.json · score 88"}}, {"id": "ia-enseignants", "slug": "ia-enseignants", "title": "IA pour enseignants · Bulletins, parents, différenciation", "subtitle": "8 modules pratiques pour gagner du temps sans perdre ton jugement professionnel", "category": "Éducation", "level": "Tous niveaux", "price": 49, "oldPrice": 179, "currency": "$ CA", "hours": 4, "modules": 8, "lessons": 24, "quiz": 16, "badge": "Parcours complet", "lang": "fr", "url": "https://kallok-code.github.io/libellule-eco/ia-enseignants/", "outcomes": ["Écrire un commentaire de bulletin clair et respectueux à partir d'un profil anonyme, sans étiquette ni note chiffrée", "Composer des courriels et des rencontres de parents calmes, précis et prêts à envoyer", "Adapter une même leçon en 3 niveaux (soutien, attendu, enrichissement) sans changer la compétence visée"], "keywords": ["IA pour enseignants", "bulletin scolaire IA", "prompt enseignant primaire", "planification IA classe", "communication parents IA", "ChatGPT enseignant Québec"], "demand": {"score": 80, "phrase": "HMH 2026 Educator Confidence Report: 87 % des éducateurs jugent leur usage de l'IA « instructionnellement efficace », indice de confiance IA à 66.", "source": "P1_NICHES_10.json · score 80"}}, {"id": "loi25-pme", "slug": "loi25-pme", "title": "Loi 25 · Sensibilisation des employés et gabarits PME", "subtitle": "Comprends tes obligations, sensibilise ton personnel et pose des gabarits simples, en 8 modules.", "category": "Conformité", "level": "Tous niveaux", "price": 69, "oldPrice": 249, "currency": "$ CA", "hours": 4, "modules": 8, "lessons": 24, "quiz": 16, "badge": "Parcours complet", "lang": "fr", "url": "https://kallok-code.github.io/libellule-eco/loi25-pme/", "outcomes": ["Expliquer ce que la Loi 25 exige d'une PME", "Reconnaître un renseignement personnel et un renseignement sensible", "Sensibiliser ton personnel et garder une preuve de participation"], "keywords": ["formation Loi 25", "conformité Loi 25 PME", "politique de confidentialité Québec", "sensibilisation renseignements personnels", "checklist Loi 25", "registre des incidents Québec"], "demand": {"score": 78, "phrase": "La Loi 25 oblige explicitement à sensibiliser le personnel qui traite des renseignements personnels (loi25simple.ca, guide PME 2026).", "source": "P1_NICHES_10.json · score 78"}}, {"id": "bookkeeping-ai", "slug": "bookkeeping-ai", "title": "AI for Bookkeepers · Monthly Close Workflows", "subtitle": "Practical AI prompts and steps for a faster, cleaner month-end close", "category": "Accounting AI", "level": "All levels", "price": 59, "oldPrice": 197, "currency": "$ CA", "hours": 5, "modules": 8, "lessons": 24, "quiz": 16, "badge": "Complete course", "lang": "en", "url": "https://kallok-code.github.io/libellule-eco/bookkeeping-ai/", "outcomes": ["Map your month-end close and spot the steps where AI actually saves time", "Prepare clean bank, card and invoice data and run reconciliation prompts with reviewable reasons", "Extract fields from receipts and invoices and check every batch before posting"], "keywords": ["AI for bookkeepers", "ChatGPT for accountants", "month-end close checklist", "bookkeeping automation workflow", "AI prompts for bookkeepers", "QuickBooks AI workflow"], "demand": {"score": 84, "phrase": "Enquête Financial Cents 2026 (486 professionnels comptables d'Amérique du Nord): 95 % des firmes sont sur la courbe d'adoption IA, mais seulement 1 firme sur 5 mesure un ROI.", "source": "P1_NICHES_10.json · score 84"}}, {"id": "accessibilite-numerique", "slug": "accessibilite-numerique", "title": "Accessibilité numérique · EAA et WCAG 2.2 pour agences web", "subtitle": "Auditer, corriger et livrer des sites accessibles · sans promettre de certification", "category": "Web et design", "level": "Tous niveaux", "price": 69, "oldPrice": 249, "currency": "$ CA", "hours": 5, "modules": 8, "lessons": 24, "quiz": 16, "badge": "Parcours complet", "lang": "fr", "url": "https://kallok-code.github.io/libellule-eco/accessibilite-numerique/", "outcomes": ["Situer l’EAA et WCAG 2.2 niveau AA comme cadre de travail pour tes mandats web", "Tester une page au clavier, au lecteur d’écran et au zoom 400 % en notant PASS, FAIL ou NON TESTÉ", "Corriger les barrières perceptibles : alt, contrastes, sous-titres et lecteurs vidéo"], "keywords": ["European Accessibility Act training", "WCAG 2.2 audit checklist", "accessibilité numérique formation", "EAA compliance checklist", "audit accessibilité site web"], "demand": {"score": 67, "phrase": "La demande de formation en accessibilité numérique est décrite comme jamais aussi forte par la Funka Foundation (plateforme e-learning saturée), et l'European Accessibility Act est en vigueur depuis 2025.", "source": "P1_NICHES_10.json · score 67"}}, {"id": "academie-lumiere", "slug": "la-ou-tout-seclaireit", "title": "Académie Lumière · Là où tout s'éclaircit", "subtitle": "De la confusion à la conscience", "category": "Clarté intérieure", "level": "Tous niveaux", "price": 62, "oldPrice": 247, "currency": "$ CA", "hours": 4, "modules": 12, "lessons": 36, "quiz": 24, "badge": "Livre + parcours", "lang": "fr", "url": "https://kallok-code.github.io/libellule-eco/academie/", "outcomes": ["Reconnaître les signaux de la première vitesse et le point de bascule vers la deuxième vitesse", "Retrouver l'écoute intérieure et réancrer le corps dans le quotidien", "Clarifier tes vraies priorités et transformer ton espace de vie en allié"], "keywords": ["clarté intérieure", "académie lumière", "là où tout s'éclaircit", "deuxième vitesse", "retraite sacrée"], "demand": {"score": null, "phrase": "Aucune niche correspondante dans P1_NICHES_10.json : la demande de ce cours n'est pas mesurée dans l'étude.", "source": "P1_NICHES_10.json (hors classement)"}}]/*DATA_END*/;
+var PAY = /*PAY_START*/{"usdcBase": "0x536fd357c4603e508936693c1c06d1f91eb2f05b", "usdcSolana": "7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS", "interac": "investissement.kevin@gmail.com", "interacMessage": "ACADEMY", "payerUrl": "https://kallok-code.github.io/libellule-eco/payer.html", "contact": "echo.libellule@gmail.com"}/*PAY_END*/;
+
+var LS = { cart:'libellule_academy_cart_v1', lang:'libellule_academy_lang_v1', progress:'libellule_academy_progress_v1' };
+var CONTACT = 'echo.libellule@gmail.com';
+
+/* ======================= TRADUCTIONS DE L'INTERFACE ======================= */
+var I18N = {
+  fr: {
+    slogan:"Six parcours pratiques pour apprendre, appliquer et livrer. Un panier, un paiement simple, une preuve par courriel.",
+    heroTitle:"Le hub des formations Libellule",
+    heroLead:"Six cours autonomes, écrits pour être appliqués tout de suite : langues et immigration, IA pour enseignants, conformité Loi 25, comptabilité assistée par IA, accessibilité numérique et clarté intérieure. Prix en dollars canadiens, paiement manuel vérifié.",
+    metaCourses:"6 cours",
+    metaPrice:"49 $ à 69 $ CA",
+    metaPay:"USDC Base, USDC Solana, Interac",
+    metaProof:"Preuve par courriel",
+    searchLabel:"Recherche",
+    searchPlaceholder:"Rechercher un cours, un mot-clé, une compétence",
+    filterLabel:"Catégorie",
+    sortLabel:"Tri",
+    allCategories:"Toutes les catégories",
+    sortScore:"Demande (score)",
+    sortPriceAsc:"Prix croissant",
+    sortPriceDesc:"Prix décroissant",
+    counter:"{n} cours au catalogue",
+    results:"{n} cours affichés sur {t}",
+    noResults:"Aucun cours ne correspond à cette recherche.",
+    openCourse:"Ouvrir le cours",
+    addCart:"Ajouter au panier",
+    inCart:"Dans le panier",
+    remove:"Retirer",
+    hours:"heures",
+    modules:"modules",
+    lessons:"leçons",
+    quiz:"QCM",
+    outcomes:"Ce que tu sauras faire",
+    demand:"Demande",
+    notInStudy:"Hors étude",
+    cartTitle:"Panier",
+    cartEmpty:"Ton panier est vide.",
+    total:"Total",
+    checkout:"Passer à la caisse",
+    cartNote:"Le panier et la progression restent dans ce navigateur (localStorage). Aucun compte, aucun traceur.",
+    caisseTitle:"Caisse et preuve de paiement",
+    caisseNote:"Aucun paiement n'est traité automatiquement par cette page. Tu paies par le moyen choisi, puis tu envoies la preuve par courriel pour recevoir ton accès.",
+    close:"Fermer",
+    orderTitle:"Récapitulatif de la commande",
+    orderEmpty:"Panier vide : ajoute un cours avant d'envoyer une preuve.",
+    paymentTitle:"Moyens de paiement",
+    payUsdcBase:"USDC sur Base",
+    payUsdcBaseHint:"Réseau Base uniquement (USDC).",
+    payUsdcSolana:"USDC sur Solana",
+    payUsdcSolanaHint:"Réseau Solana uniquement (USDC).",
+    payInterac:"Interac (Canada)",
+    interacMsg:"Message Interac à indiquer",
+    copy:"Copier",
+    copied:"Copié dans le presse-papiers",
+    payerLink:"Ouvrir la page de paiement",
+    proofTitle:"Envoyer la preuve de paiement",
+    mailtoHint:"Le bouton ouvre ton logiciel de courriel avec un message prérempli vers echo.libellule@gmail.com.",
+    fName:"Ton nom",
+    fEmail:"Ton courriel",
+    fMethod:"Moyen de paiement utilisé",
+    fRef:"Référence (empreinte de transaction ou nom Interac)",
+    fNote:"Note (optionnel)",
+    sendProof:"Préparer le courriel de preuve",
+    directMail:"Écrire directement à echo.libellule@gmail.com",
+    proofNeedCart:"Ajoute au moins un cours au panier pour préparer une preuve.",
+    proofReady:"Message préparé dans ton logiciel de courriel.",
+    mailSubject:"Preuve de paiement Libellule Academy",
+    mailHello:"Bonjour Aurélia,",
+    mailIntro:"Je souhaite obtenir l'accès aux cours suivants :",
+    mailTotal:"Total :",
+    mailMethod:"Moyen de paiement :",
+    mailRef:"Référence :",
+    mailName:"Nom :",
+    mailEmail:"Courriel :",
+    mailNote:"Note :",
+    mailOutro:"Merci, je joins la capture ou l'empreinte de la transaction.",
+    footerIdentity:"Identité publique : Aurélia Duir. Contenu indépendant, aucune affiliation officielle avec un organisme d'examen.",
+    footerPay:"Paiement",
+    footerPayText:"USDC sur Base, USDC sur Solana, ou Interac avec le message ACADEMY. Preuve envoyée à echo.libellule@gmail.com.",
+    footerContact:"Contact",
+    progressLabel:"Progression",
+    markDone:"Marquer comme terminé",
+    markUndo:"Remettre à faire",
+    doneBadge:"Terminé",
+    startedBadge:"Ouvert",
+    progressCount:"{n} cours terminés sur {t}",
+    addedToast:"Ajouté au panier",
+    removedToast:"Retiré du panier"
+  },
+  en: {
+    slogan:"Six practical courses to learn, apply and deliver. One cart, one simple payment, one email receipt.",
+    heroTitle:"The Libellule course hub",
+    heroLead:"Six self-paced courses written to be applied right away: languages and immigration, AI for teachers, Quebec privacy compliance, AI-assisted bookkeeping, digital accessibility and inner clarity. Prices in Canadian dollars, manually verified payments.",
+    metaCourses:"6 courses",
+    metaPrice:"$49 to $69 CAD",
+    metaPay:"USDC Base, USDC Solana, Interac",
+    metaProof:"Proof by email",
+    searchLabel:"Search",
+    searchPlaceholder:"Search a course, a keyword, a skill",
+    filterLabel:"Category",
+    sortLabel:"Sort",
+    allCategories:"All categories",
+    sortScore:"Demand (score)",
+    sortPriceAsc:"Price low to high",
+    sortPriceDesc:"Price high to low",
+    counter:"{n} courses in the catalogue",
+    results:"{n} courses shown of {t}",
+    noResults:"No course matches this search.",
+    openCourse:"Open the course",
+    addCart:"Add to cart",
+    inCart:"In cart",
+    remove:"Remove",
+    hours:"hours",
+    modules:"modules",
+    lessons:"lessons",
+    quiz:"quizzes",
+    outcomes:"What you will be able to do",
+    demand:"Demand",
+    notInStudy:"Not in study",
+    cartTitle:"Cart",
+    cartEmpty:"Your cart is empty.",
+    total:"Total",
+    checkout:"Go to checkout",
+    cartNote:"Cart and progress stay in this browser (localStorage). No account, no tracker.",
+    caisseTitle:"Checkout and payment proof",
+    caisseNote:"This page does not process any payment automatically. You pay with the method you chose, then send the proof by email to receive access.",
+    close:"Close",
+    orderTitle:"Order summary",
+    orderEmpty:"Empty cart: add a course before sending a proof.",
+    paymentTitle:"Payment methods",
+    payUsdcBase:"USDC on Base",
+    payUsdcBaseHint:"Base network only (USDC).",
+    payUsdcSolana:"USDC on Solana",
+    payUsdcSolanaHint:"Solana network only (USDC).",
+    payInterac:"Interac (Canada)",
+    interacMsg:"Interac message to use",
+    copy:"Copy",
+    copied:"Copied to clipboard",
+    payerLink:"Open the payment page",
+    proofTitle:"Send the payment proof",
+    mailtoHint:"The button opens your mail client with a prefilled message to echo.libellule@gmail.com.",
+    fName:"Your name",
+    fEmail:"Your email",
+    fMethod:"Payment method used",
+    fRef:"Reference (transaction hash or Interac name)",
+    fNote:"Note (optional)",
+    sendProof:"Prepare the proof email",
+    directMail:"Write directly to echo.libellule@gmail.com",
+    proofNeedCart:"Add at least one course to the cart before preparing a proof.",
+    proofReady:"Message prepared in your mail client.",
+    mailSubject:"Libellule Academy payment proof",
+    mailHello:"Hello Aurélia,",
+    mailIntro:"I would like access to the following courses:",
+    mailTotal:"Total:",
+    mailMethod:"Payment method:",
+    mailRef:"Reference:",
+    mailName:"Name:",
+    mailEmail:"Email:",
+    mailNote:"Note:",
+    mailOutro:"Thank you, I attach the screenshot or the transaction hash.",
+    footerIdentity:"Public identity: Aurélia Duir. Independent content, no official affiliation with any examination body.",
+    footerPay:"Payment",
+    footerPayText:"USDC on Base, USDC on Solana, or Interac with the message ACADEMY. Proof sent to echo.libellule@gmail.com.",
+    footerContact:"Contact",
+    progressLabel:"Progress",
+    markDone:"Mark as done",
+    markUndo:"Mark as to do",
+    doneBadge:"Done",
+    startedBadge:"Opened",
+    progressCount:"{n} courses done out of {t}",
+    addedToast:"Added to cart",
+    removedToast:"Removed from cart"
+  },
+  es: {
+    slogan:"Seis cursos prácticos para aprender, aplicar y entregar. Un carrito, un pago sencillo, un recibo por correo.",
+    heroTitle:"El hub de cursos Libellule",
+    heroLead:"Seis cursos autónomos, escritos para aplicarse de inmediato: idiomas e inmigración, IA para docentes, cumplimiento de la Ley 25 de Quebec, contabilidad asistida por IA, accesibilidad digital y claridad interior. Precios en dólares canadienses, pago verificado manualmente.",
+    metaCourses:"6 cursos",
+    metaPrice:"49 $ a 69 $ CAD",
+    metaPay:"USDC Base, USDC Solana, Interac",
+    metaProof:"Prueba por correo",
+    searchLabel:"Búsqueda",
+    searchPlaceholder:"Buscar un curso, una palabra clave, una competencia",
+    filterLabel:"Categoría",
+    sortLabel:"Orden",
+    allCategories:"Todas las categorías",
+    sortScore:"Demanda (puntuación)",
+    sortPriceAsc:"Precio de menor a mayor",
+    sortPriceDesc:"Precio de mayor a menor",
+    counter:"{n} cursos en el catálogo",
+    results:"{n} cursos mostrados de {t}",
+    noResults:"Ningún curso coincide con esta búsqueda.",
+    openCourse:"Abrir el curso",
+    addCart:"Añadir al carrito",
+    inCart:"En el carrito",
+    remove:"Quitar",
+    hours:"horas",
+    modules:"módulos",
+    lessons:"lecciones",
+    quiz:"cuestionarios",
+    outcomes:"Lo que sabrás hacer",
+    demand:"Demanda",
+    notInStudy:"Fuera del estudio",
+    cartTitle:"Carrito",
+    cartEmpty:"Tu carrito está vacío.",
+    total:"Total",
+    checkout:"Pasar a la caja",
+    cartNote:"El carrito y el progreso quedan en este navegador (localStorage). Sin cuenta, sin rastreadores.",
+    caisseTitle:"Caja y prueba de pago",
+    caisseNote:"Esta página no procesa ningún pago automáticamente. Pagas con el método elegido y luego envías la prueba por correo para recibir el acceso.",
+    close:"Cerrar",
+    orderTitle:"Resumen del pedido",
+    orderEmpty:"Carrito vacío: añade un curso antes de enviar una prueba.",
+    paymentTitle:"Métodos de pago",
+    payUsdcBase:"USDC en Base",
+    payUsdcBaseHint:"Solo red Base (USDC).",
+    payUsdcSolana:"USDC en Solana",
+    payUsdcSolanaHint:"Solo red Solana (USDC).",
+    payInterac:"Interac (Canadá)",
+    interacMsg:"Mensaje Interac a indicar",
+    copy:"Copiar",
+    copied:"Copiado al portapapeles",
+    payerLink:"Abrir la página de pago",
+    proofTitle:"Enviar la prueba de pago",
+    mailtoHint:"El botón abre tu cliente de correo con un mensaje prerelleno a echo.libellule@gmail.com.",
+    fName:"Tu nombre",
+    fEmail:"Tu correo",
+    fMethod:"Método de pago utilizado",
+    fRef:"Referencia (hash de la transacción o nombre Interac)",
+    fNote:"Nota (opcional)",
+    sendProof:"Preparar el correo de prueba",
+    directMail:"Escribir directamente a echo.libellule@gmail.com",
+    proofNeedCart:"Añade al menos un curso al carrito antes de preparar una prueba.",
+    proofReady:"Mensaje preparado en tu cliente de correo.",
+    mailSubject:"Prueba de pago Libellule Academy",
+    mailHello:"Hola Aurélia:",
+    mailIntro:"Quiero obtener acceso a los cursos siguientes:",
+    mailTotal:"Total:",
+    mailMethod:"Método de pago:",
+    mailRef:"Referencia:",
+    mailName:"Nombre:",
+    mailEmail:"Correo:",
+    mailNote:"Nota:",
+    mailOutro:"Gracias, adjunto la captura o el hash de la transacción.",
+    footerIdentity:"Identidad pública: Aurélia Duir. Contenido independiente, sin afiliación oficial con ningún organismo de examen.",
+    footerPay:"Pago",
+    footerPayText:"USDC en Base, USDC en Solana o Interac con el mensaje ACADEMY. Prueba enviada a echo.libellule@gmail.com.",
+    footerContact:"Contacto",
+    progressLabel:"Progreso",
+    markDone:"Marcar como terminado",
+    markUndo:"Volver a pendiente",
+    doneBadge:"Terminado",
+    startedBadge:"Abierto",
+    progressCount:"{n} cursos terminados de {t}",
+    addedToast:"Añadido al carrito",
+    removedToast:"Quitado del carrito"
+  }
+};
+
+/* ======================= ETAT ======================= */
+var state = { lang:'fr', cart:[], done:{}, opened:{}, query:'', cat:'', sort:'score' };
+
+function safeGet(key, fallback){
+  try{
+    var raw = window.localStorage.getItem(key);
+    if(raw === null) return fallback;
+    return JSON.parse(raw);
+  }catch(e){ return fallback; }
+}
+function safeSet(key, value){
+  try{ window.localStorage.setItem(key, JSON.stringify(value)); }catch(e){ /* stockage indisponible */ }
+}
+function loadState(){
+  var lang = safeGet(LS.lang, 'fr');
+  if(!I18N[lang]) lang = 'fr';
+  state.lang = lang;
+  var cart = safeGet(LS.cart, []);
+  state.cart = Array.isArray(cart) ? cart.filter(function(id){ return byId(id); }) : [];
+  var prog = safeGet(LS.progress, { done:{}, opened:{} });
+  state.done = (prog && typeof prog.done === 'object' && prog.done) ? prog.done : {};
+  state.opened = (prog && typeof prog.opened === 'object' && prog.opened) ? prog.opened : {};
+}
+function saveCart(){ safeSet(LS.cart, state.cart); }
+function saveProgress(){ safeSet(LS.progress, { done:state.done, opened:state.opened }); }
+
+/* ======================= OUTILS ======================= */
+function t(key){
+  var dict = I18N[state.lang] || I18N.fr;
+  return (key in dict) ? dict[key] : (I18N.fr[key] !== undefined ? I18N.fr[key] : key);
+}
+function byId(id){
+  for(var i=0;i<COURSES.length;i++){ if(COURSES[i].id === id) return COURSES[i]; }
+  return null;
+}
+/* Toutes les chaines passees a innerHTML sont echappees par esc() ci-dessous.
+   Les donnees COURSES sont generees hors ligne depuis les site_config.json locaux. */
+function esc(s){
+  return String(s === null || s === undefined ? '' : s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+function norm(s){
+  var out = String(s || '').toLowerCase();
+  try{ out = out.normalize('NFD').replace(/[\u0300-\u036f]/g,''); }catch(e){ /* normalize absent */ }
+  return out;
+}
+function money(n){ return String(n) + ' $'; }
+function fmt(tpl, map){
+  var s = String(tpl);
+  Object.keys(map).forEach(function(k){ s = s.split('{' + k + '}').join(String(map[k])); });
+  return s;
+}
+var toastTimer = null;
+function toast(msg){
+  var el = document.getElementById('toast');
+  if(!el) return;
+  el.textContent = msg;
+  el.classList.add('show');
+  if(toastTimer) window.clearTimeout(toastTimer);
+  toastTimer = window.setTimeout(function(){ el.classList.remove('show'); }, 1900);
+}
+
+/* ======================= CATALOGUE ======================= */
+function matchesQuery(c, q){
+  if(!q) return true;
+  var hay = norm([c.title, c.subtitle, c.category, c.badge, c.outcomes.join(' '), (c.demand && c.demand.phrase) || '', c.keywords.join(' ')].join(' '));
+  var parts = norm(q).split(/\s+/).filter(function(x){ return x.length > 0; });
+  for(var i=0;i<parts.length;i++){
+    if(hay.indexOf(parts[i]) === -1) return false;
+  }
+  return true;
+}
+function filtered(){
+  var q = state.query.trim();
+  var list = COURSES.filter(function(c){
+    if(state.cat && c.category !== state.cat) return false;
+    return matchesQuery(c, q);
+  });
+  var byScore = function(a, b){
+    var sa = (a.demand && a.demand.score !== null) ? a.demand.score : -1;
+    var sb = (b.demand && b.demand.score !== null) ? b.demand.score : -1;
+    if(sb !== sa) return sb - sa;
+    return a.title.localeCompare(b.title);
+  };
+  if(state.sort === 'price-asc') list.sort(function(a,b){ return (a.price - b.price) || byScore(a,b); });
+  else if(state.sort === 'price-desc') list.sort(function(a,b){ return (b.price - a.price) || byScore(a,b); });
+  else list.sort(byScore);
+  return list;
+}
+function demandHtml(c){
+  if(c.demand && c.demand.score !== null && c.demand.score !== undefined){
+    return '<div class="demand">' +
+      '<div class="score" title="' + esc(t('demand')) + '"><b>' + esc(c.demand.score) + '</b><span>' + esc(t('demand')) + '</span></div>' +
+      '<p>' + esc(c.demand.phrase) + '<span class="src">' + esc(c.demand.source) + '</span></p>' +
+    '</div>';
+  }
+  return '<div class="demand">' +
+    '<div class="score na"><b>' + esc(t('notInStudy')) + '</b></div>' +
+    '<p>' + esc(c.demand && c.demand.phrase ? c.demand.phrase : t('notInStudy')) + '<span class="src">' + esc(c.demand && c.demand.source ? c.demand.source : '') + '</span></p>' +
+  '</div>';
+}
+function cardHtml(c){
+  var inCart = state.cart.indexOf(c.id) !== -1;
+  var isDone = !!state.done[c.id];
+  var isOpen = !!state.opened[c.id] && !isDone;
+  var out = c.outcomes.slice(0, 3).map(function(o){ return '<li>' + esc(o) + '</li>'; }).join('');
+  var tags = '<span class="tag tag-cat">' + esc(c.category) + '</span>' +
+             '<span class="tag tag-badge">' + esc(c.badge) + '</span>' +
+             (isDone ? '<span class="tag tag-done">' + esc(t('doneBadge')) + '</span>' : (isOpen ? '<span class="tag tag-done">' + esc(t('startedBadge')) + '</span>' : ''));
+  return '<article class="card' + (isDone ? ' is-done' : '') + '" data-id="' + esc(c.id) + '">' +
+    '<div class="tags">' + tags + '</div>' +
+    '<h3>' + esc(c.title) + '</h3>' +
+    '<p class="sub">' + esc(c.subtitle) + '</p>' +
+    '<div class="price-row"><span class="price-now">' + esc(money(c.price)) + '</span>' +
+      (c.oldPrice ? '<span class="price-old">' + esc(money(c.oldPrice)) + '</span>' : '') + '</div>' +
+    '<ul class="facts">' +
+      '<li><b>' + esc(c.hours) + '</b> ' + esc(t('hours')) + '</li>' +
+      '<li><b>' + esc(c.modules) + '</b> ' + esc(t('modules')) + '</li>' +
+      '<li><b>' + esc(c.lessons) + '</b> ' + esc(t('lessons')) + '</li>' +
+      '<li><b>' + esc(c.quiz) + '</b> ' + esc(t('quiz')) + '</li>' +
+    '</ul>' +
+    demandHtml(c) +
+    '<div class="outcomes"><h4>' + esc(t('outcomes')) + '</h4><ul>' + out + '</ul></div>' +
+    '<div class="card-actions">' +
+      '<a class="btn btn-primary" href="' + esc(c.url) + '" target="_blank" rel="noopener" data-open="' + esc(c.id) + '">' + esc(t('openCourse')) + '</a>' +
+      '<button type="button" class="btn btn-ghost" data-add="' + esc(c.id) + '"' + (inCart ? ' disabled' : '') + '>' + esc(inCart ? t('inCart') : t('addCart')) + '</button>' +
+    '</div>' +
+    '<div class="card-foot">' +
+      '<span class="prog-note">' + esc(isDone ? t('doneBadge') : (isOpen ? t('startedBadge') : '')) + '</span>' +
+      '<button type="button" class="link-btn" data-done="' + esc(c.id) + '">' + esc(isDone ? t('markUndo') : t('markDone')) + '</button>' +
+    '</div>' +
+  '</article>';
+}
+function renderCatalog(){
+  var host = document.getElementById('cards');
+  var list = filtered();
+  host.innerHTML = list.map(cardHtml).join('');
+  var total = COURSES.length;
+  document.getElementById('resultLine').textContent = fmt(t('results'), { n:list.length, t:total });
+  document.getElementById('noResults').classList.toggle('hidden', list.length !== 0);
+  document.getElementById('courseCount').textContent = fmt(t('counter'), { n:total });
+}
+function buildSelects(){
+  var cat = document.getElementById('qCat');
+  var cats = [];
+  COURSES.forEach(function(c){ if(cats.indexOf(c.category) === -1) cats.push(c.category); });
+  cats.sort(function(a,b){ return a.localeCompare(b); });
+  var opts = '<option value="">' + esc(t('allCategories')) + '</option>' +
+    cats.map(function(x){ return '<option value="' + esc(x) + '">' + esc(x) + '</option>'; }).join('');
+  cat.innerHTML = opts;
+  cat.value = state.cat || '';
+  var sort = document.getElementById('qSort');
+  sort.innerHTML =
+    '<option value="score">' + esc(t('sortScore')) + '</option>' +
+    '<option value="price-asc">' + esc(t('sortPriceAsc')) + '</option>' +
+    '<option value="price-desc">' + esc(t('sortPriceDesc')) + '</option>';
+  sort.value = state.sort;
+}
+
+/* ======================= PANIER ======================= */
+function cartCourses(){
+  return state.cart.map(byId).filter(function(c){ return !!c; });
+}
+function cartTotal(){
+  return cartCourses().reduce(function(sum, c){ return sum + c.price; }, 0);
+}
+function renderCart(){
+  var listEl = document.getElementById('cartList');
+  var items = cartCourses();
+  listEl.innerHTML = items.map(function(c){
+    return '<li class="cart-item"><div><div class="ci-t">' + esc(c.title) + '</div><div class="ci-p">' + esc(money(c.price)) + '</div></div>' +
+      '<button type="button" data-remove="' + esc(c.id) + '">' + esc(t('remove')) + '</button></li>';
+  }).join('');
+  document.getElementById('cartEmpty').classList.toggle('hidden', items.length !== 0);
+  document.getElementById('cartTotal').textContent = money(cartTotal());
+  document.getElementById('cartCount').textContent = String(items.length);
+  document.getElementById('checkoutBtn').disabled = items.length === 0;
+  renderOrder();
+}
+function addToCart(id){
+  if(!byId(id)) return;
+  if(state.cart.indexOf(id) === -1){ state.cart.push(id); saveCart(); renderCart(); renderCatalog(); toast(t('addedToast')); }
+}
+function removeFromCart(id){
+  var i = state.cart.indexOf(id);
+  if(i === -1) return;
+  state.cart.splice(i, 1); saveCart(); renderCart(); renderCatalog(); toast(t('removedToast'));
+}
+function renderOrder(){
+  var box = document.getElementById('orderSum');
+  var items = cartCourses();
+  if(!items.length){
+    box.innerHTML = '<b>' + esc(t('orderTitle')) + '</b><br>' + esc(t('orderEmpty'));
+    return;
+  }
+  box.innerHTML = '<b>' + esc(t('orderTitle')) + '</b>' +
+    '<ul>' + items.map(function(c){ return '<li>' + esc(c.title) + ' : ' + esc(money(c.price)) + '</li>'; }).join('') + '</ul>' +
+    '<span class="sum-total">' + esc(t('total')) + ' : ' + esc(money(cartTotal())) + '</span>';
+}
+
+/* ======================= PROGRESSION ======================= */
+function toggleDone(id){
+  if(state.done[id]) delete state.done[id];
+  else state.done[id] = 1;
+  saveProgress(); renderCatalog();
+}
+function markOpened(id){
+  state.opened[id] = 1;
+  saveProgress();
+}
+
+/* ======================= CAISSE ======================= */
+var lastFocus = null;
+function openCaisse(){
+  lastFocus = document.activeElement;
+  renderOrder();
+  var el = document.getElementById('caisse');
+  el.classList.add('open');
+  el.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  var first = document.getElementById('caisseClose');
+  if(first) first.focus();
+}
+function closeCaisse(){
+  var el = document.getElementById('caisse');
+  el.classList.remove('open');
+  el.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  if(lastFocus && lastFocus.focus) lastFocus.focus();
+}
+function buildMailto(){
+  var items = cartCourses();
+  if(!items.length) return null;
+  var name = (document.getElementById('fName').value || '').trim();
+  var email = (document.getElementById('fEmail').value || '').trim();
+  var method = document.getElementById('fMethod').value || 'USDC Base';
+  var ref = (document.getElementById('fRef').value || '').trim();
+  var note = (document.getElementById('fNote').value || '').trim();
+  var lines = [];
+  lines.push(t('mailHello'));
+  lines.push('');
+  lines.push(t('mailIntro'));
+  items.forEach(function(c){ lines.push('- ' + c.title + ' : ' + money(c.price) + ' (' + c.url + ')'); });
+  lines.push('');
+  lines.push(t('mailTotal') + ' ' + money(cartTotal()));
+  lines.push(t('mailMethod') + ' ' + method);
+  lines.push(t('mailRef') + ' ' + (ref || '-'));
+  lines.push(t('mailName') + ' ' + (name || '-'));
+  lines.push(t('mailEmail') + ' ' + (email || '-'));
+  if(note) lines.push(t('mailNote') + ' ' + note);
+  lines.push('');
+  lines.push(t('mailOutro'));
+  var subject = t('mailSubject') + ' ' + items.map(function(c){ return c.slug; }).join(' + ');
+  return 'mailto:' + CONTACT + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+}
+function sendProof(){
+  var url = buildMailto();
+  var note = document.getElementById('proofState');
+  if(!url){
+    note.textContent = t('proofNeedCart');
+    return;
+  }
+  note.textContent = t('proofReady');
+  window.location.href = url;
+}
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){ toast(t('copied')); }).catch(function(){ fallbackCopy(text); });
+  } else {
+    fallbackCopy(text);
+  }
+}
+function fallbackCopy(text){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly', 'readonly');
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); toast(t('copied')); }catch(e){ /* copie refusee */ }
+  document.body.removeChild(ta);
+}
+
+/* ======================= LANGUE ======================= */
+function applyI18n(){
+  document.documentElement.setAttribute('lang', state.lang === 'es' ? 'es' : (state.lang === 'en' ? 'en' : 'fr'));
+  var nodes = document.querySelectorAll('[data-i18n]');
+  for(var i=0;i<nodes.length;i++){
+    nodes[i].textContent = t(nodes[i].getAttribute('data-i18n'));
+  }
+  var attrs = document.querySelectorAll('[data-i18n-attr]');
+  for(var j=0;j<attrs.length;j++){
+    var spec = attrs[j].getAttribute('data-i18n-attr').split(':');
+    if(spec.length === 2) attrs[j].setAttribute(spec[0], t(spec[1]));
+  }
+  var btns = document.querySelectorAll('.lang-switch button');
+  for(var k=0;k<btns.length;k++){
+    btns[k].setAttribute('aria-pressed', btns[k].getAttribute('data-lang') === state.lang ? 'true' : 'false');
+  }
+}
+function setLang(lang){
+  if(!I18N[lang]) return;
+  state.lang = lang;
+  safeSet(LS.lang, lang);
+  applyI18n();
+  buildSelects();
+  renderCatalog();
+  renderCart();
+}
+
+/* ======================= INIT ======================= */
+function fillPayment(){
+  var p = PAY || {};
+  document.getElementById('addrBase').textContent = p.usdcBase || '';
+  document.getElementById('addrSol').textContent = p.usdcSolana || '';
+  document.getElementById('addrInterac').textContent = p.interac || '';
+  document.getElementById('interacMsgVal').textContent = p.interacMessage || 'ACADEMY';
+  var links = document.querySelectorAll('a[href*="payer.html"]');
+  for(var i=0;i<links.length;i++){
+    if(p.payerUrl) links[i].setAttribute('href', p.payerUrl);
+  }
+  if(p.contact) document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){ a.setAttribute('href', 'mailto:' + p.contact); });
+}
+function bindEvents(){
+  document.getElementById('qSearch').addEventListener('input', function(e){
+    state.query = e.target.value || '';
+    renderCatalog();
+  });
+  document.getElementById('qCat').addEventListener('change', function(e){
+    state.cat = e.target.value || '';
+    renderCatalog();
+  });
+  document.getElementById('qSort').addEventListener('change', function(e){
+    state.sort = e.target.value || 'score';
+    renderCatalog();
+  });
+  var langBtns = document.querySelectorAll('.lang-switch button');
+  for(var i=0;i<langBtns.length;i++){
+    langBtns[i].addEventListener('click', function(e){
+      setLang(e.currentTarget.getAttribute('data-lang'));
+    });
+  }
+  document.getElementById('cards').addEventListener('click', function(e){
+    var add = e.target.closest ? e.target.closest('[data-add]') : null;
+    if(add){ addToCart(add.getAttribute('data-add')); return; }
+    var done = e.target.closest ? e.target.closest('[data-done]') : null;
+    if(done){ toggleDone(done.getAttribute('data-done')); return; }
+    var open = e.target.closest ? e.target.closest('[data-open]') : null;
+    if(open){ markOpened(open.getAttribute('data-open')); return; }
+  });
+  document.getElementById('cartList').addEventListener('click', function(e){
+    var rm = e.target.closest ? e.target.closest('[data-remove]') : null;
+    if(rm) removeFromCart(rm.getAttribute('data-remove'));
+  });
+  document.getElementById('cartOpenBtn').addEventListener('click', function(){
+    var el = document.getElementById('panier');
+    if(el && el.scrollIntoView) el.scrollIntoView({ behavior:'smooth', block:'center' });
+  });
+  document.getElementById('checkoutBtn').addEventListener('click', openCaisse);
+  document.getElementById('caisseClose').addEventListener('click', closeCaisse);
+  document.getElementById('caisse').addEventListener('click', function(e){
+    if(e.target === e.currentTarget) closeCaisse();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && document.getElementById('caisse').classList.contains('open')) closeCaisse();
+  });
+  document.getElementById('sendProof').addEventListener('click', sendProof);
+  var copyBtns = document.querySelectorAll('[data-copy]');
+  for(var c=0;c<copyBtns.length;c++){
+    copyBtns[c].addEventListener('click', function(e){
+      var target = document.getElementById(e.currentTarget.getAttribute('data-copy'));
+      if(target) copyText(target.textContent || '');
+    });
+  }
+}
+
+function registerSW(){
+  if('serviceWorker' in navigator && window.location && window.location.protocol !== 'file:'){
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('./academy-sw.js').catch(function(){ /* hors portee ou mode prive */ });
+    });
+  }
+}
+
+function init(){
+  loadState();
+  applyI18n();
+  buildSelects();
+  fillPayment();
+  renderCatalog();
+  renderCart();
+  bindEvents();
+  registerSW();
+  document.getElementById('proofState').textContent = '';
+}
+
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+else init();
+})();
+</script>
+</body>
+</html>

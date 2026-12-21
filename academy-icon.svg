@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Libellule Academy">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="32%" r="78%">
+      <stop offset="0%" stop-color="#241c33"/>
+      <stop offset="100%" stop-color="#0b0a10"/>
+    </radialGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d9b8ff"/>
+      <stop offset="100%" stop-color="#ffd58a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#wing)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 150 C 196 118, 128 132, 112 184 C 148 218, 208 216, 248 186"/>
+    <path d="M256 150 C 316 118, 384 132, 400 184 C 364 218, 304 216, 264 186"/>
+    <path d="M244 196 C 184 196, 132 232, 130 286 C 176 310, 232 286, 252 240"/>
+    <path d="M268 196 C 328 196, 380 232, 382 286 C 336 310, 280 286, 260 240"/>
+  </g>
+  <ellipse cx="256" cy="316" rx="14" ry="96" fill="url(#wing)" opacity="0.92"/>
+  <circle cx="256" cy="150" r="10" fill="#ffd58a"/>
+</svg>

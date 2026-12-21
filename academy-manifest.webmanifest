@@ -1,0 +1,31 @@
+{
+ "name": "Libellule Academy · Aurélia Duir",
+ "short_name": "Academy",
+ "description": "Hub des 6 cours Libellule Academy : catalogue, panier, paiement USDC ou Interac, preuve par courriel.",
+ "lang": "fr-CA",
+ "dir": "ltr",
+ "start_url": "./academy.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0b0a10",
+ "theme_color": "#0b0a10",
+ "categories": [
+  "education",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "./academy-icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "./academy-icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "maskable"
+  }
+ ]
+}
