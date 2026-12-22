@@ -1312,7 +1312,7 @@ function viewCart(){
   '<section class="wrap page-head">' +
     '<p class="eyebrow"><span class="eyebrow-line"></span>Panier</p>' +
     '<h1 class="page-title">Ton panier</h1>' +
-    '<p class="lead-sm">' + count + ' formation' + (count > 1 ? 's' : '') + ' prête' + (count > 1 ? 's' : '') + ' à rejoindre ton espace. Paiement simulé pour la maquette : aucune carte demandée.</p>' +
+    '<p class="lead-sm">' + count + ' formation' + (count > 1 ? 's' : '') + ' prête' + (count > 1 ? 's' : '') + ' à rejoindre ton espace. Total in Canadian dollars. No payment or enrollment is confirmed on this page.</p>' +
   '</section>' +
   '<section class="wrap">' +
     '<div class="cart-layout">' +
@@ -1327,12 +1327,9 @@ function viewCart(){
         '<button type="button" class="btn btn-gold btn-block" id="checkoutBtn" data-action="reveal-order">Passer la commande</button>' +
         '<div class="order-box" id="orderBox" hidden>' +
           '<h3 class="order-title">Presque terminé</h3>' +
-          '<form id="orderForm" novalidate>' +
-            '<div class="field"><label for="ordName">Prénom</label><input id="ordName" name="ordName" type="text" autocomplete="given-name" value="' + esc(state.user ? state.user.name : '') + '" required></div>' +
-            '<div class="field"><label for="ordEmail">Courriel</label><input id="ordEmail" name="ordEmail" type="email" autocomplete="email" value="' + esc(state.user ? state.user.email : '') + '" required></div>' +
-            '<p class="form-msg" id="orderMsg" role="alert" aria-live="assertive"></p>' +
-            '<button type="submit" class="btn btn-gold btn-block">Confirmer et m\'inscrire</button>' +
-          '</form>' +
+          '<p>' + "Total in Canadian dollars. No payment or enrollment is confirmed on this page." + ' <strong>' + total + ' CAD</strong></p>' +
+          '<a class="btn btn-gold btn-block" href="mailto:info.areliaduir@gmail.com?subject=' + encodeURIComponent("Academy course order — " + total + ' CAD') + '&amp;body=' + encodeURIComponent("Hello Aurélia, I would like to order this course. Please confirm the exact payment amount, currency and delivery conditions before any transfer." + '\nCourse: ' + items.map(function(c){ return c.title; }).join(', ') + '\nTotal: ' + total + ' CAD') + '">' + "Request payment instructions" + '</a>' +
+          '<p class="small muted">' + "This link opens your email app. Nothing is sent automatically. Contact: info.areliaduir@gmail.com." + '</p>' +
           '<p class="small muted">Paiement : USDC Base 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554, USDC Solana 7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS, ou virement Interac investissement.kevin@gmail.com (message « ACADEMY »). <a href=\"https://kallok-code.github.io/libellule-eco/payer.html\" target=\"_blank\" rel=\"noopener\">payer.html</a>. Après le paiement, écris à info.areliaduir@gmail.com avec le hash de la transaction ; l\'accès est ouvert dès réception.</p>' +
         '</div>' +
       '</aside>' +
