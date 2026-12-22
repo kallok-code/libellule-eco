@@ -474,14 +474,14 @@ a{color:var(--gold-dark)}
         <svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><circle cx="15" cy="15" r="5.4" fill="#e2b45c"/><g stroke="#e2b45c" stroke-width="1.7" stroke-linecap="round"><path d="M15 3.2v3.2M15 23.6v3.2M3.2 15h3.2M23.6 15h3.2M6.7 6.7l2.2 2.2M21.1 21.1l2.2 2.2M23.3 6.7l-2.2 2.2M8.9 21.1l-2.2 2.2"/></g></svg>
         TCF Canada — Préparation
       </a>
-      <p>Des formations courtes et concrètes pour lire sa vie, retrouver sa direction et calmer le corps. Des leçons calmes, des exercices simples, un cahier — et un certificat à la fin.</p>
+      <p>Une préparation indépendante au TCF Canada : méthodes de compréhension, expression écrite et orale, exercices et quiz. Sans affiliation au FEI ni à la CCI.</p>
     </div>
     <div>
       <h4>Explorer</h4>
       <ul>
         <li><a href="#/formations">Toutes les formations</a></li>
-        <li><a href="#/formations?cat=Clart%C3%A9%20int%C3%A9rieure">Clarté intérieure</a></li>
-        <li><a href="#/formations?cat=Direction">Direction</a></li>
+        <li><a href="#/formations?cat=Langues%20et%20immigration">Langues et immigration</a></li>
+        <li><a href="#/formation/tcf-canada">Le parcours TCF</a></li>
         <li><a href="#/aide">Aide &amp; FAQ</a></li>
         <li><a href="#/compte">Mon compte</a></li>
       </ul>
@@ -657,7 +657,7 @@ function faqItem(f, open){
 
 /* ======================= VUE : ACCUEIL ======================= */
 function viewHome(){
-  setTitle('Formations claires pour lire sa vie');
+  setTitle('Préparation aux quatre épreuves du TCF Canada');
   var allLessons = DATA.courses.reduce(function(n, c){ return n + totalLessons(c); }, 0);
   var featured = DATA.courses.slice(0, 3);
   var catPills = DATA.categories.map(function(name){
@@ -673,11 +673,11 @@ function viewHome(){
   '<section class="hero" aria-labelledby="heroTitle">' +
     '<div class="hero-copy">' +
       '<p class="eyebrow"><span class="eyebrow-line"></span>TCF Canada — Préparation · boutique de formations</p>' +
-      '<h1 id="heroTitle">La clarté s\'apprend,<br><em>doucement mais sûrement.</em></h1>' +
-      '<p class="lead">Des parcours courts et concrets pour lire sa vie, retrouver sa direction et calmer le bruit. Des leçons calmes, des exercices simples, un cahier — et un certificat à la fin. L\'accès reste à toi, à vie.</p>' +
+      '<h1 id="heroTitle">Prépare le TCF Canada,<br><em>avec méthode.</em></h1>' +
+      '<p class="lead">Travaille la compréhension orale et écrite, puis les deux épreuves d’expression. Retrouve les méthodes, les exercices et le quiz de préparation dans un seul parcours indépendant.</p>' +
       '<div class="hero-cta">' +
         '<a class="btn btn-gold" href="#/formations">Découvrir les ' + DATA.courses.length + ' formations</a>' +
-        '<a class="btn btn-ghost" href="#/formation/la-ou-tout-seclaireit">Voir le parcours vedette</a>' +
+        '<a class="btn btn-ghost" href="#/formation/tcf-canada">Voir le parcours vedette</a>' +
       '</div>' +
       '<ul class="hero-trust"><li>Accès à vie</li><li>Garantie 30 jours</li><li>Certificat après le quiz (70 %)</li></ul>' +
     '</div>' +
@@ -702,8 +702,8 @@ function viewHome(){
         '<path d="M140 312c26-10 50-11 74-1M140 324c26-10 50-11 74-1M266 311c24-10 48-9 74 1M266 323c24-10 48-9 74 1" stroke="#e3d2b3" stroke-width="2" stroke-linecap="round" fill="none"/>' +
         '<g font-family="Georgia, serif">' +
           '<rect x="52" y="58" width="120" height="62" rx="12" fill="#fff" stroke="#ead9ba"/>' +
-          '<text x="68" y="84" font-size="15" fill="#b7791f" font-weight="700">7 clés</text>' +
-          '<text x="68" y="104" font-size="11.5" fill="#6e6558">pour lire sa vie</text>' +
+          '<text x="68" y="84" font-size="15" fill="#b7791f" font-weight="700">4 épreuves</text>' +
+          '<text x="68" y="104" font-size="11.5" fill="#6e6558">pour préparer le TCF</text>' +
           '<rect x="330" y="346" width="108" height="44" rx="12" fill="#fff" stroke="#ead9ba"/>' +
           '<text x="344" y="366" font-size="12.5" fill="#1c1a17" font-weight="700">Certificat</text>' +
           '<text x="344" y="381" font-size="10.5" fill="#6e6558">remis après le quiz</text>' +
@@ -752,7 +752,7 @@ function viewHome(){
 
   '<section class="wrap section" aria-labelledby="ctaTitle">' +
     '<div class="cta-band">' +
-      '<div><h2 id="ctaTitle">Prêt à poser la première question ?</h2><p>Commence par le parcours vedette « Là où tout s’éclaircit », ou par la retraite sacrée. Accès à vie, garantie 30 jours, certificat à la clé.</p></div>' +
+      '<div><h2 id="ctaTitle">Prêt à poser la première question ?</h2><p>Découvre les quatre épreuves du TCF Canada, les exercices de préparation et le programme du parcours. Aucun score officiel ni résultat d’immigration garanti.</p></div>' +
       '<a class="btn btn-gold" href="#/formations">Choisir ma formation</a>' +
     '</div>' +
   '</section>';
