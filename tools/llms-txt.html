@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Générateur llms.txt gratuit — Académie Libellule ECO</title>
+<meta name="description" content="Collez le HTML de votre page d'accueil et obtenez un fichier llms.txt prêt à publier : titre, description, H1 et liens internes. Gratuit, dans votre navigateur, rien n'est envoyé.">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/tools/llms-txt.html">
+<style>
+  :root{--bg:#0d0b14;--panel:#171326;--ink:#f2ecff;--muted:#b6a9d6;--acc:#d9b8ff;--acc2:#ffd58a;--line:#2c2542;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  header,main{max-width:900px;margin:auto;padding:32px 20px}
+  h1{font-size:1.9rem;margin:0 0 8px}
+  .lead{color:var(--muted);margin:0 0 24px}
+  label{display:block;font-size:.9rem;color:var(--muted);margin:18px 0 6px}
+  input,textarea{width:100%;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font:14px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace}
+  textarea{min-height:160px;resize:vertical}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+  button{background:var(--acc);color:#0d0b14;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer}
+  button.ghost{background:transparent;color:var(--acc);border:1px solid var(--line)}
+  .note{color:var(--muted);font-size:.88rem}
+  a{color:var(--acc)}
+  footer{max-width:900px;margin:auto;padding:10px 20px 48px;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<header>
+  <p style="margin:0 0 4px;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">Libellule ECO · outil gratuit</p>
+  <h1>Générateur llms.txt</h1>
+  <p class="lead">Collez le HTML de votre page d'accueil (Ctrl+U puis copier tout). Vous obtenez un <code>llms.txt</code> de départ : titre, description, H1 et liens internes. Tout se passe dans votre navigateur — rien n'est envoyé.</p>
+</header>
+<main>
+  <label for="site">URL de votre site (optionnel)</label>
+  <input id="site" type="url" placeholder="https://example.com">
+  <label for="html">HTML de la page d'accueil</label>
+  <textarea id="html" placeholder="&lt;!doctype html&gt;…"></textarea>
+  <div class="row">
+    <button id="go">Générer llms.txt</button>
+    <button id="copy" class="ghost">Copier</button>
+    <button id="demo" class="ghost">Voir un exemple</button>
+  </div>
+  <label for="out">Résultat</label>
+  <textarea id="out" readonly placeholder="Le fichier llms.txt apparaîtra ici"></textarea>
+  <p class="note">Ensuite : publiez ce texte à <code>https://votresite.com/llms.txt</code>. Pour automatiser audit + génération, l'API x402 Libellule fait le travail pour 0,05 USDC (Base) : <code>GET /llms-txt?domain=example.com</code>.</p>
+</main>
+<footer>
+  <p>Libellule ECO — outil indépendant. <a href="../guides/">Guides gratuits</a> · <a href="../academie/">Académie</a></p>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  function gen(){
+    var html = $('html').value || '';
+    var site = ($('site').value || '').trim();
+    if (!html.trim()) { $('out').value = 'Collez d\'abord le HTML de la page d\'accueil.'; return; }
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var title = (doc.querySelector('title') && doc.querySelector('title').textContent || '').replace(/\s+/g,' ').trim();
+    var md = doc.querySelector('meta[name="description"]'), og = doc.querySelector('meta[property="og:description"]');
+    var desc = ((md && md.content) || (og && og.content) || '').replace(/\s+/g,' ').trim();
+    var h1 = doc.querySelector('h1') ? doc.querySelector('h1').textContent.replace(/\s+/g,' ').trim() : '';
+    if (!site) { var l = doc.querySelector('link[rel="canonical"]'); site = (l && l.getAttribute('href')) || ''; }
+    if (site && !/^https?:\/\//.test(site)) site = 'https://' + site;
+    if (!site && doc.location) site = '';
+    var base = site ? site.replace(/\/+$/,'') : '';
+    if (!title) title = site || 'Mon site';
+    var seen = {}, lines = ['# ' + title, ''];
+    if (desc) { lines.push('> ' + desc); lines.push(''); }
+    if (h1 && h1.toLowerCase() !== title.toLowerCase()) { lines.push('## ' + h1); lines.push(''); }
+    lines.push('## Pages', '');
+    var links = doc.querySelectorAll('a[href]'), count = 0;
+    for (var i = 0; i < links.length && count < 15; i++) {
+      var href = links[i].getAttribute('href') || '';
+      var txt = (links[i].textContent || '').replace(/\s+/g,' ').trim();
+      if (!txt || txt.length < 3) continue;
+      if (href.charAt(0) === '#') continue;
+      if (href.charAt(0) === '/') href = (base || '') + href;
+      if (/^(mailto:|tel:|javascript:)/i.test(href)) continue;
+      if (base && href.indexOf(base) !== 0) continue;
+      if (href.replace(/\/+$/,'') === base) continue;
+      if (seen[href]) continue;
+      seen[href] = 1; count++;
+      lines.push('- [' + txt.slice(0,80) + '](' + href + ')');
+    }
+    if (!count) lines.push('- [Accueil](' + (base ? base + '/' : '/') + ')');
+    lines.push('', '## Optional', '', '- Contact : (ajoutez votre courriel)', '');
+    $('out').value = lines.join('\n');
+  }
+  $('go').addEventListener('click', gen);
+  $('copy').addEventListener('click', function(){
+    var o = $('out'); if (!o.value) return;
+    o.select(); try { document.execCommand('copy'); } catch(e) {}
+    if (navigator.clipboard) { navigator.clipboard.writeText(o.value).catch(function(){}); }
+  });
+  $('demo').addEventListener('click', function(){
+    $('site').value = 'https://example.com';
+    $('html').value = '<html><head><title>Example Domain</title><meta name="description" content="A short description of the site."></head><body><h1>Welcome</h1><a href="/about">About us</a><a href="/contact">Contact</a><a href="/pricing">Pricing</a></body></html>';
+    gen();
+  });
+})();
+</script>
+</body>
+</html>
