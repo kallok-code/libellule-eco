@@ -1268,15 +1268,20 @@ function viewCart(){
       '<section class="wrap narrow">' +
         '<div class="auth-card confirm">' +
           '<div class="confirm-icon" aria-hidden="true">' + ICON.check + '</div>' +
-          '<p class="eyebrow"><span class="eyebrow-line"></span>Commande confirmée</p>' +
-          '<h1 class="page-title">Merci ' + esc(lastOrder.name) + ' !</h1>' +
-          '<p class="lead-sm">Ta commande est confirmée : ' + lastOrder.slugs.length + ' formation' + (lastOrder.slugs.length > 1 ? 's ont été ajoutées' : ' a été ajoutée') + ' à ton espace, avec accès immédiat. Tu peux commencer dès maintenant.</p>' +
+          '<p class="eyebrow"><span class="eyebrow-line"></span>Étape 2 de 4 — commande enregistrée</p>' +
+          '<h1 class="page-title">Commande ' + esc(lastOrder.ref || '') + '</h1>' +
+          '<p class="lead-sm">Bonjour ' + esc(lastOrder.name) + ' — ta commande est enregistrée, <strong>en attente de paiement</strong>. Aucun accès n\'est ouvert avant l\'étape 3 (paiement) et l\'étape 4 (vérification).</p>' +
           '<ul class="order-list">' + list + '</ul>' +
-          '<div class="hero-cta" style="margin-bottom:14px">' +
-            '<a class="btn btn-gold" href="#/compte">Aller à mes formations</a>' +
-            '<a class="btn btn-ghost" href="#/formations">Continuer mes achats</a>' +
+          '<div class="auth-card confirm" style="text-align:left">' +
+            '<p class="small"><strong>Étape 3 — payer ' + (lastOrder.amount || 0) + ' $ CA</strong></p>' +
+            '<p class="small">USDC — Base (EVM) : <code>0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554</code><br>USDC — Solana : <code>7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS</code><br>Interac (CAD) : <code>info.areliaduir@gmail.com</code> — message : « ' + esc(lastOrder.ref || 'ACADEMY') + ' »</p>' +
+            '<p class="small"><strong>Étape 4 — livraison</strong> : écris à info.areliaduir@gmail.com la référence ' + esc(lastOrder.ref || '') + ' et le hash de la transaction. L\'accès est ouvert après vérification du paiement.</p>' +
+            '<p class="small muted">Commande conservée dans ce navigateur. Aucun accès gratuit n\'est accordé ici.</p>' +
           '</div>' +
-          '<p class="small muted">Un courriel de confirmation partirait vers ' + esc(lastOrder.email) + ' (non envoyé dans cette maquette) · aucun paiement réel n\'a été demandé.</p>' +
+          '<div class="hero-cta" style="margin-bottom:14px">' +
+            '<a class="btn btn-gold" href="#/formations">Continuer mes achats</a>' +
+            '<a class="btn btn-ghost" href="../payer.html">page payer.html</a>' +
+          '</div>' +
         '</div>' +
       '</section>';
     }
@@ -1314,7 +1319,7 @@ function viewCart(){
   '<section class="wrap page-head">' +
     '<p class="eyebrow"><span class="eyebrow-line"></span>Panier</p>' +
     '<h1 class="page-title">Ton panier</h1>' +
-    '<p class="lead-sm">' + count + ' formation' + (count > 1 ? 's' : '') + ' prête' + (count > 1 ? 's' : '') + ' à rejoindre ton espace. Paiement simulé pour la maquette : aucune carte demandée.</p>' +
+    '<p class="lead-sm">' + count + ' formation' + (count > 1 ? 's' : '') + ' prête' + (count > 1 ? 's' : '') + ' à rejoindre ton espace. Quatre étapes : demande, commande, paiement, livraison — rien n\'est débité avant l\'étape 3.</p>' +
   '</section>' +
   '<section class="wrap">' +
     '<div class="cart-layout">' +
@@ -1328,14 +1333,14 @@ function viewCart(){
         '<p class="small muted" style="margin:6px 0 14px">Paiement unique · accès à vie · garantie 30 jours</p>' +
         '<button type="button" class="btn btn-gold btn-block" id="checkoutBtn" data-action="reveal-order">Passer la commande</button>' +
         '<div class="order-box" id="orderBox" hidden>' +
-          '<h3 class="order-title">Presque terminé</h3>' +
+          '<h3 class="order-title">Étape 2 de 4 — créer ta commande</h3>' +
           '<form id="orderForm" novalidate>' +
             '<div class="field"><label for="ordName">Prénom</label><input id="ordName" name="ordName" type="text" autocomplete="given-name" value="' + esc(state.user ? state.user.name : '') + '" required></div>' +
             '<div class="field"><label for="ordEmail">Courriel</label><input id="ordEmail" name="ordEmail" type="email" autocomplete="email" value="' + esc(state.user ? state.user.email : '') + '" required></div>' +
             '<p class="form-msg" id="orderMsg" role="alert" aria-live="assertive"></p>' +
             '<button type="submit" class="btn btn-gold btn-block">Confirmer et m\'inscrire</button>' +
           '</form>' +
-          '<p class="small muted">Paiement : USDC Base 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554, USDC Solana 7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS, ou virement Interac info.areliaduir@gmail.com (message « ACADEMY »). <a href=\"https://kallok-code.github.io/libellule-eco/payer.html\" target=\"_blank\" rel=\"noopener\">payer.html</a>. Après le paiement, écris à info.areliaduir@gmail.com avec le hash de la transaction ; l\'accès est ouvert dès réception.</p>' +
+          '<p class="small muted"><strong>Étape 3 — payer.</strong> Montant du panier, en dollars canadiens. USDC Base : 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554 · USDC Solana : 7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS · Interac : info.areliaduir@gmail.com (message : « ACADEMY »). <strong>Étape 4 — livraison :</strong> écris à info.areliaduir@gmail.com la référence de commande et le hash de la transaction ; l\'accès est ouvert après vérification. <a href="../payer.html">../payer.html</a>.</p>' +
         '</div>' +
       '</aside>' +
     '</div>' +
@@ -1483,15 +1488,18 @@ function handleOrder(f){
   if (!state.cart.length){ render(false); return; }
   if (!state.user) state.user = { name: name, email: email };
   var bought = state.cart.slice();
-  bought.forEach(function(slug){ ensureEnrollment(slug); });
-  state.cart = [];
-  var order = { name: state.user.name, email: state.user.email, slugs: bought, date: new Date().toISOString() };
+  var amount = 0;
+  bought.forEach(function(slug){ var cc = bySlug(slug); if (cc) amount += cc.price; });
+  var d = new Date();
+  var ref = 'ACAD-' + d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2) + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+  var order = { ref: ref, name: state.user.name, email: state.user.email, slugs: bought, amount: amount, status: 'EN_ATTENTE_PAIEMENT', date: d.toISOString() };
   state.orders = state.orders || [];
   state.orders.push(order);
   if (state.orders.length > 20) state.orders = state.orders.slice(-20);
+  state.cart = [];
   lastOrder = order;
   persist();
-  toast('Commande confirmée — ' + bought.length + (bought.length > 1 ? ' formations ajoutées' : ' formation ajoutée') + ' à ton espace.');
+  toast('Commande ' + ref + ' créée — en attente de paiement (étape 3)');
   render(false);
 }
 function handleQuizSubmit(f){
