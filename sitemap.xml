@@ -701,4 +701,9 @@
     <priority>0.6</priority>
   </url>
   <url><loc>https://kallok-code.github.io/libellule-eco/audit-presence-ia.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://kallok-code.github.io/libellule-eco/audit-agencewebmtb.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://kallok-code.github.io/libellule-eco/audit-gdcpa.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://kallok-code.github.io/libellule-eco/audit-gestiontlb.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://kallok-code.github.io/libellule-eco/audit-lokiaweb.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://kallok-code.github.io/libellule-eco/audit-toiturefg.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
