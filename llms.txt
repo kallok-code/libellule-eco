@@ -36,3 +36,16 @@
 - Exemples d'audits réels publiés : https://kallok-code.github.io/libellule-eco/audit-garageguenette.html (57/100) · https://kallok-code.github.io/libellule-eco/audit-cliniquepraxa.html (69/100) · https://kallok-code.github.io/libellule-eco/audit-3skisproductions.html (48/100)
 - Index des 103 audits publiés (score /100, date du relevé) : https://kallok-code.github.io/libellule-eco/audits.html
 - Contact : info.areliaduir@gmail.com
+
+## Academy — formations en ligne (paiement USDC x402 ou Interac)
+Cinq cours complets (8 modules, 24 leçons, 16 QCM chacun), accès immédiat, aucun compte à créer.
+- TCF Canada — Réussir les 4 épreuves — 49 $ CA (36 USDC) — https://kallok-code.github.io/libellule-eco/tcf-canada/
+- AI for Bookkeepers — Monthly Close Workflows — 59 $ CA (43 USDC) — https://kallok-code.github.io/libellule-eco/bookkeeping-ai/
+- IA pour enseignants — bulletins, parents, différenciation — 49 $ CA (36 USDC) — https://kallok-code.github.io/libellule-eco/ia-enseignants/
+- Loi 25 — Sensibilisation des employés et gabarits PME — 69 $ CA (50 USDC) — https://kallok-code.github.io/libellule-eco/loi25-pme/
+- Accessibilité numérique — EAA et WCAG 2.2 pour agences web — 69 $ CA (50 USDC) — https://kallok-code.github.io/libellule-eco/accessibilite-numerique/
+- Catalogue : https://kallok-code.github.io/libellule-eco/academie/ · Tarifs et étapes de paiement : https://kallok-code.github.io/libellule-eco/payer.html
+Achat automatique par agent (x402, USDC sur Base eip155:8453, sans compte) :
+- Catalogue JSON : https://occasionally-finding-book-fresh.trycloudflare.com/academy
+- Cours : GET https://occasionally-finding-book-fresh.trycloudflare.com/academy/<slug> -> 402 -> payer -> 200 avec le contenu complet (modules, leçons, quiz) — slug : tcf-canada, bookkeeping-ai, ia-enseignants, loi25-pme, accessibilite-numerique
+- Manifeste : https://occasionally-finding-book-fresh.trycloudflare.com/.well-known/x402 — payTo 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554
