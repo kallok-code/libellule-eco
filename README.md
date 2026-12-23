@@ -8,7 +8,7 @@ Site statique : https://kallok-code.github.io/libellule-eco/
 - Catalogue complet → `catalogue.html` · Carte du système → `systeme.html`
 
 ## Paiement (page `payer.html`)
-- Interac e-Transfer (Canada, CAD) : `investissement.kevin@gmail.com` — mettre le nom de l'offre dans le message.
+- Interac e-Transfer (Canada, CAD) : `info.areliaduir@gmail.com` — mettre le nom de l'offre dans le message.
 - USDC (Solana / Base) : adresses publiques sur `payer.html`.
 - Aucun paiement n'est traité sur les pages ; aucun résultat n'est promis.
 

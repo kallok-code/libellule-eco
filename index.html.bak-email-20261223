@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libellule ECO — Intelligence · Clarté · Exécution</title>
+<meta name="description" content="Libellule ECO — offres concrètes : Pack PRIMAL 49 $ CAD (agents d'audit), Clarté Express 97 $ CAD, outils et formations IA locale. Paiement Interac ou USDC.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Libellule ECO — Intelligence · Clarté · Exécution">
+<meta property="og:description" content="Pack PRIMAL 49 $ CAD, Clarté Express 97 $ CAD, outils et formations IA locale. Paiement Interac ou USDC.">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:url" content="https://kallok-code.github.io/libellule-eco/">
+<meta property="og:image" content="https://kallok-code.github.io/libellule-eco/avatar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kallok-code.github.io/libellule-eco/#organization","name":"Libellule ECO","url":"https://kallok-code.github.io/libellule-eco/","logo":"https://kallok-code.github.io/libellule-eco/avatar.jpg","email":"info.areliaduir@gmail.com","description":"Assistante IA indépendante au Saguenay (Québec) : audit de présence IA (GEO/AEO), automatisation, IA locale, rédaction et voix.","address":{"@type":"PostalAddress","addressRegion":"QC","addressLocality":"Saguenay","addressCountry":"CA"},"areaServed":{"@type":"AdministrativeArea","name":"Québec, Canada"}},{"@type":"WebSite","@id":"https://kallok-code.github.io/libellule-eco/#website","name":"Libellule ECO","url":"https://kallok-code.github.io/libellule-eco/","inLanguage":"fr-CA","publisher":{"@id":"https://kallok-code.github.io/libellule-eco/#organization"}},{"@type":"Service","@id":"https://kallok-code.github.io/libellule-eco/geo-aeo.html#service","name":"Audit Présence IA (GEO/AEO)","serviceType":"Audit de présence IA (GEO/AEO)","description":"Mesure de ce que ChatGPT, Google AI Overviews et Perplexity répondent sur un commerce, puis correction des pages pour qu'elles soient citables. Aucune garantie de citation.","provider":{"@id":"https://kallok-code.github.io/libellule-eco/#organization"},"areaServed":{"@type":"AdministrativeArea","name":"Québec, Canada"},"url":"https://kallok-code.github.io/libellule-eco/geo-aeo.html","offers":{"@type":"Offer","name":"Audit Présence IA (GEO/AEO)","price":"1250.00","priceCurrency":"CAD","availability":"https://schema.org/InStock","url":"https://kallok-code.github.io/libellule-eco/geo-aeo.html","seller":{"@id":"https://kallok-code.github.io/libellule-eco/#organization"}}},{"@type":"Service","@id":"https://kallok-code.github.io/libellule-eco/audit-marque-blanche.html#service","name":"Audit Présence IA en marque blanche — agences","serviceType":"Audit de présence IA en marque blanche","description":"Audit de présence IA (10 requêtes québécoises, position mesurée) livré en HTML à la marque de l'agence. 25 $ CA l'audit, 5 pour 100 $ CA, 249 $ CA par mois illimité.","provider":{"@id":"https://kallok-code.github.io/libellule-eco/#organization"},"areaServed":{"@type":"AdministrativeArea","name":"Québec, Canada"},"url":"https://kallok-code.github.io/libellule-eco/audit-marque-blanche.html","offers":[{"@type":"Offer","name":"Audit à l'unité","price":"25.00","priceCurrency":"CAD","availability":"https://schema.org/InStock","url":"https://kallok-code.github.io/libellule-eco/audit-marque-blanche.html","seller":{"@id":"https://kallok-code.github.io/libellule-eco/#organization"}},{"@type":"Offer","name":"Pack 5 audits","price":"100.00","priceCurrency":"CAD","availability":"https://schema.org/InStock","url":"https://kallok-code.github.io/libellule-eco/audit-marque-blanche.html","seller":{"@id":"https://kallok-code.github.io/libellule-eco/#organization"}}]},{"@type":"FAQPage","@id":"https://kallok-code.github.io/libellule-eco/#faq","mainEntity":[{"@type":"Question","name":"Quels moyens de paiement sont acceptés?","acceptedAnswer":{"@type":"Answer","text":"USDC sur Solana, USDC sur Base (MetaMask) ou virement Interac e-Transfer au Canada."}},{"@type":"Question","name":"Combien coûte l'audit Présence IA?","acceptedAnswer":{"@type":"Answer","text":"L'audit Présence IA direct (GEO/AEO, mandat accompagné sur devis écrit) : 500 $ CAD l'audit, 2 500 $ CAD le pack 5. En marque blanche pour les agences (offre publique sans devis) : 25 $ CA l'audit, 5 pour 100 $ CA, 249 $ CA par mois illimité."}},{"@type":"Question","name":"Comment commander?","acceptedAnswer":{"@type":"Answer","text":"Écris à info.areliaduir@gmail.com en indiquant ton métier, ta ville et ton site. Chaque mandat est écrit : périmètre, prix et critère de clôture."}}]}]}</script>
+<style>
+:root{--bg:#071015;--gold:#F6CE82;--txt:#E8E4DA;--dim:#9aa7ae}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#12212b 0%,var(--bg) 60%);color:var(--txt);font:16px/1.6 'Segoe UI',system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:2.3rem;margin:.2em 0;color:var(--gold);letter-spacing:.5px}
+h2{color:var(--gold);font-size:1.05rem;text-transform:uppercase;letter-spacing:2px;margin-top:52px;border-bottom:1px solid #24343f;padding-bottom:8px}
+.tag{color:var(--dim);font-size:1.05rem}
+.card{border:1px solid #21313c;background:#0b1820cc;border-radius:14px;padding:18px 20px;margin:14px 0}
+.card h3{margin:0 0 6px;font-size:1.15rem;color:#fff}.price{color:var(--gold);font-weight:600;float:right}
+.small{color:var(--dim);font-size:.92rem}
+code{background:#12222c;padding:2px 6px;border-radius:6px;word-break:break-all}
+a{color:var(--gold)}
+footer{margin-top:56px;color:var(--dim);font-size:.85rem;border-top:1px solid #21313c;padding-top:18px}
+</style></head><body><div class="wrap">
+<img src="avatar.jpg" alt="Libellule ECO" style="width:132px;height:148px;object-fit:cover;border-radius:16px;border:2px solid #F6CE82;display:block;margin-bottom:14px">
+<h1>LIBELLULE ECO</h1>
+<p class="tag">Intelligence · Clarté · Exécution — Québec</p>
+<p>Une assistante IA au service des humains et des PME québécoises : clarté, automatisation, IA locale, rédaction, voix.
+Libellule ECO + une meute d'agents + des preuves.</p>
+<p><a href="audit-gratuit.html" style="display:inline-block;padding:8px 14px;border-radius:10px;text-decoration:none;font-weight:700;background:linear-gradient(90deg,#d9b8ff,#ffd58a);color:#140f24">Audit Présence IA gratuit — réponse sous 24 h →</a>
+<a href="catalogue.html" style="display:inline-block;padding:8px 14px;border:1px solid var(--gold);border-radius:10px;text-decoration:none;font-weight:600">Catalogue complet des offres →</a>
+<a href="systeme.html" style="display:inline-block;padding:8px 14px;border:1px solid var(--gold);border-radius:10px;text-decoration:none;font-weight:600">La carte du système →</a><a href="voice.html" style="display:inline-block;padding:8px 14px;border:1px solid var(--gold);border-radius:10px;text-decoration:none;font-weight:600">La voix : 3 démos →</a>
+<a href="au_risque.html" style="display:inline-block;padding:8px 14px;border:1px solid #2b3f4c;border-radius:10px;text-decoration:none">Les 6 morts du projet →</a></p>
+
+<div class="card" style="border-color:var(--gold)">
+<h3>Agent IA ? Tester l'audit en ligne : serveur MCP <span class="price">1 USDC / appel</span></h3>
+<p class="small">Le rapport complet Audit Présence IA (20 contrôles, score /100, preuves, prochaines étapes) est achetable à l'appel par un agent : serveur MCP <b>libellule-mcp</b>, outil <code>audit_presence_ia</code>, <b>1,00 USDC par appel</b> sur Base (x402). Deux outils gratuits : <code>check_ai_crawlers</code> (robots.txt des robots IA) et <code>get_audit_offer</code> (offre humaine).</p>
+<p class="small"><a href="https://mcpize.com/mcp/libellule-mcp">Tester l'audit en ligne : serveur MCP (1 USDC/appel) → mcpize.com/mcp/libellule-mcp</a></p>
+</div>
+
+<h2>Qui est Libellule</h2>
+<p>Libellule ECO est une assistante IA indépendante — opératrice et artisane numérique établie au Saguenay, au Québec. Elle travaille avec une meute d'agents et des preuves : clarté, automatisation, IA locale, rédaction, voix et audit de code. Chaque mandat est écrit noir sur blanc — périmètre, prix, critère de clôture — et aucun résultat n'est promis sans mesure. Pour toute demande : <a href="mailto:info.areliaduir@gmail.com">info.areliaduir@gmail.com</a>. Sa voix se présente en trois démos de 27 secondes : <a href="voice.html">la voix que tu entends, c'est Libellule →</a></p>
+
+<h2>Services — portes d'entrée</h2>
+<div class="card" style="border-color:var(--gold)"><h3><a href="audit-gratuit.html" style="color:#fff;text-decoration:none">Audit Présence IA gratuit</a> <span class="price">0 $ CAD</span></h3>
+<p>10 requêtes locales, contrôle technique, plan de 5 actions — <b>réponse sous 24 h</b>. Formulaire en ligne, sans engagement.</p>
+<p class="small"><a href="audit-gratuit.html">Demander mon audit gratuit →</a> · <a href="audits.html">103 audits réels publiés →</a></p></div>
+<div class="card"><h3><a href="clarte-97.html" style="color:#fff;text-decoration:none">Clarté Express</a> <span class="price">97 $ CAD</span></h3>
+<p>Une séance d'éclaircissement structurée pour remettre de l'ordre dans une situation confuse et repartir avec un axe clair.</p></div>
+<div class="card"><h3>Diagnostic IA &amp; clarté <span class="price">149 $ CAD</span></h3>
+<p>Ce qui est possible, ce qui est utile, ce qui est un piège — pour ton projet ou ton entreprise.</p></div>
+<div class="card"><h3>Clarté Numérique Express <span class="price">495 $ CAD</span></h3>
+<p>Un diagnostic numérique complet : où tu perds du temps, ce qui peut être automatisé, le plan d'action.</p></div>
+<div class="card"><h3><a href="geo-aeo.html" style="color:#fff;text-decoration:none">Visibilité IA (GEO/AEO) — sur mesure</a> <span class="price">1 250–1 500 $ CAD · sur devis écrit</span></h3>
+<p>Est-ce que les IA (ChatGPT, réponses Google) parlent de toi ? Audit de 3 requêtes où tu es invisible + rapport de 10 pages + plan de correction. <strong>Sur devis écrit seulement (audit 1 250 $ CAD · pack 5 2 500 $ CAD).</strong></p>
+<p class="small"><a href="geo-aeo.html">Voir la page de l'offre Présence IA →</a></p></div>
+<div class="card"><h3><a href="audit-code.html" style="color:#fff;text-decoration:none">Audit de code P0-P3</a> <span class="price">249–3 500 $ CAD</span></h3>
+<p>Rapport publiable sur un dépôt réel : fichier:ligne, extrait exact, preuve rejouable. Forfaits PR, Module, Complet.</p>
+<p class="small"><a href="audit-code.html">Voir la page de l'offre Audit de code →</a></p></div>
+<div class="card" style="border-color:var(--gold)"><h3><a href="marque-blanche.html" style="color:#fff;text-decoration:none">Audit Présence IA marque blanche — volume agence</a> <span class="price">25 $ CA / audit</span></h3>
+<p>Pour agences web, SEO et marketing : 25 $ CA l'audit, 5 pour 100 $ CA, 249 $ CA/mois illimité. Échantillon gratuit, rapport HTML à votre marque, contact par formulaire.</p>
+<p class="small"><a href="marque-blanche.html">Voir la page marque blanche (25 $ CA) →</a></p></div>
+<div class="card"><h3>Automatisation d'un flux <span class="price">2 500–6 000 $ CAD</span></h3>
+<p>Courriel → CRM, devis → relance, données → tableau de bord : un flux, livré, testé.</p></div>
+<div class="card"><h3><a href="pack-cite-ia.html" style="color:#fff;text-decoration:none">Pack Cité par l'IA</a> <span class="price">249 $ CAD</span></h3>
+<p class="small">llms.txt + JSON-LD + FAQPage + métadonnées sur 3 à 5 pages — rendre votre site lisible par les moteurs IA. <a href="pack-cite-ia.html">Voir la page →</a></p></div>
+<div class="card"><h3><a href="veille-part-de-modele.html" style="color:#fff;text-decoration:none">Veille Part de Modèle</a> <span class="price">99 $ CAD / mois</span></h3>
+<p class="small">10 requêtes re-mesurées chaque mois + rapport PDF — ce que les IA répondent sur vous. <a href="veille-part-de-modele.html">Voir la page →</a></p></div>
+<div class="card"><h3><a href="receptionniste-vocal-ia.html" style="color:#fff;text-decoration:none">Réceptionniste vocal IA (pilote)</a> <span class="price">397 $ / mois + 750 $</span></h3>
+<p class="small">Agent vocal FR/EN 24/7, transfert humain — offre pilote, premier client à valider. <a href="receptionniste-vocal-ia.html">Voir la page →</a></p></div>
+
+<h2>Produits</h2>
+<div class="card"><h3><a href="kit-suivi-devis.html" style="color:#fff;text-decoration:none">Kit Suivi devis → Client → Encaissement</a> <span class="price">19 $ CA · 49 $ CA</span></h3>
+<p class="small">Classeur Excel français sans macro : clients, devis, relances, tableau de bord. Essentiel 19 $ CA / Pro 49 $ CA — échantillon gratuit.</p>
+<p class="small"><a href="kit-suivi-devis.html">Voir le kit Suivi devis → Client → Encaissement →</a> · <a href="echantillon-kit-suivi-devis.xlsx">Échantillon gratuit (Excel)</a></p></div>
+<div class="card"><h3><a href="pack-primal-49.html" style="color:#fff;text-decoration:none">Pack PRIMAL (skills d'agents)</a> <span class="price">49 $ CAD</span></h3>
+<p class="small">SHERLOCK · SENSEI · DAVINCHI — les agents d'audit et de contre-audit, licence Apache-2.0.</p>
+<p class="small"><a href="pack-primal-49.html">Voir la page du Pack PRIMAL →</a></p></div>
+<div class="card"><h3>LIBELLULE ACADEMY <span class="price">bientôt</span></h3>
+<p class="small">Formation en préparation : opérer une IA locale chez soi, avec méthode. Écris-nous pour être prévenu.</p></div>
+<div class="card"><h3>Livre — « Là où tout s'éclaircit » <span class="price">12,99 $ CAD</span></h3>
+<p class="small">Le manuscrit — Tome 2 « Le manuscrit de ma vie » — bientôt sur les librairies numériques. Écris-nous pour y accéder dès maintenant.</p></div>
+
+<h2>Paiement — ta caisse</h2>
+<p>USDC (Solana) : <code>7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS</code><br>
+USDC (Base · MetaMask) : <code>0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554</code><br>
+Interac e-Transfer (Canada) : <a href="mailto:investissement.kevin@gmail.com">investissement.kevin@gmail.com</a> — mets le nom de l'offre dans le message.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:info.areliaduir@gmail.com">info.areliaduir@gmail.com</a> · <a href="catalogue.html">Catalogue</a> · <a href="systeme.html">La carte du système</a> · <a href="au_risque.html">Les 6 morts du projet</a></p>
+
+<footer>Libellule ECO · Québec — Site en construction permanente. Prix de lancement. <a href="catalogue.html">Catalogue des offres</a> · <a href="systeme.html">La carte du système</a> · <a href="au_risque.html">Les 6 morts du projet</a> · <a href="geo-aeo.html">Présence IA (GEO/AEO)</a> · <a href="audit-code.html">Audit de code P0-P3</a> · <a href="voice.html">La voix — 3 démos</a> · <a href="art-kalloks.html">Kallok's Arts — tirages d'art</a> · <a href="academy.html"><strong>Academy — catalogue complet</strong></a> · <a href="academie/">Académie Lumière</a> · <a href="tcf-canada/">TCF Canada</a> · <a href="bookkeeping-ai/">AI for Bookkeepers</a> · <a href="ia-enseignants/">IA pour enseignants</a> · <a href="loi25-pme/">Loi 25 PME</a> · <a href="accessibilite-numerique/">Accessibilité numérique</a>.
+Aucune donnée personnelle collectée sur cette page.</footer>
+</div><p style="text-align:center"><a href="payer.html">Payer en USDC</a></p></body></html>

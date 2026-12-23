@@ -15,7 +15,7 @@
 
 - Kit « Suivi devis → Client → Encaissement » (classeur Excel FR sans macro, pour travailleurs autonomes) : Essentiel 19 $ CA, Pro 49 $ CA, échantillon gratuit (xlsx) — https://kallok-code.github.io/libellule-eco/kit-suivi-devis.html
 ## Paiement
-- Page unique, Interac (investissement.kevin@gmail.com) ou USDC (Base/Solana) : https://kallok-code.github.io/libellule-eco/payer.html — méthode et montant : https://kallok-code.github.io/libellule-eco/payer.html
+- Page unique, Interac (info.areliaduir@gmail.com) ou USDC (Base/Solana) : https://kallok-code.github.io/libellule-eco/payer.html — méthode et montant : https://kallok-code.github.io/libellule-eco/payer.html
 
 ## Études et baromètres
 - Visibilité IA des PME du Saguenay–Lac-Saint-Jean 2026 : https://kallok-code.github.io/libellule-eco/barometre-ia-pme-saguenay-20261219.html
