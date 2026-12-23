@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>llms.txt : le fichier Markdown qui dit aux agents IA ce que contient ton site — Libellule ECO</title>
+<meta name="description" content="Format llms.txt expliqué simplement : un H1, un bloc de citation, des listes de liens. Exemple à copier, générateur gratuit dans le navigateur, API x402 pour une liste de domaines.">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/guides/llms-txt.html">
+<style>
+  :root{--bg:#0d0b14;--panel:#171326;--ink:#f2ecff;--muted:#b6a9d6;--acc:#d9b8ff;--acc2:#ffd58a;--line:#2c2542;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  header,main{max-width:820px;margin:auto;padding:32px 20px}
+  h1{font-size:1.85rem;line-height:1.25;margin:0 0 10px}
+  .lead{color:var(--muted);margin:0 0 26px}
+  h2{font-size:1.2rem;color:var(--acc2);margin:32px 0 10px}
+  pre{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;font-size:.86rem}
+  code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+  a{color:var(--acc)}
+  .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0}
+  ul{padding-left:20px}
+  footer{max-width:820px;margin:auto;padding:10px 20px 48px;color:var(--muted);font-size:.88rem}
+  footer a{margin-right:12px}
+</style>
+</head>
+<body>
+<header>
+  <p style="margin:0 0 4px;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">Libellule ECO · Guide gratuit</p>
+  <h1>llms.txt : le fichier Markdown qui dit aux agents IA ce que contient ton site</h1>
+  <p class="lead">Un fichier à la racine de ton site, lisible en dix secondes par un humain comme par un modèle. Voici le format, un exemple à copier, et un générateur gratuit.</p>
+</header>
+<main>
+  <h2>À quoi ça ressemble</h2>
+  <p>Le fichier se publie à <code>https://tonsite.com/llms.txt</code>. C'est du Markdown simple :</p>
+<pre><code># Acme Docs
+
+&gt; Guides pratiques pour l'API Acme : authentification, webhooks, limites, exemples SDK.
+
+## Docs
+
+- [Authentification](https://acme.com/docs/auth) : clés API et OAuth2, avec exemples
+- [Webhooks](https://acme.com/docs/webhooks) : événements, relances, signatures
+- [Limites](https://acme.com/docs/limits) : quotas par forfait et conseils de retrait
+
+## Optionnel
+
+- Contact : support@acme.com</code></pre>
+
+  <h2>Les trois règles</h2>
+  <ul>
+    <li><strong>Un seul H1</strong> avec le nom du site ou du projet.</li>
+    <li><strong>Un bloc de citation</strong> juste après : une ou deux phrases qui disent ce qu'est le site et pour qui.</li>
+    <li><strong>Des sections en listes de liens</strong> : <code>[nom](url)</code> suivi d'une courte description.</li>
+  </ul>
+  <p>C'est tout. Pas de JSON, pas de schéma, pas de compte.</p>
+
+  <h2>Pourquoi ça aide — et ce que ça ne fait pas</h2>
+  <ul>
+    <li>Ça donne à un assistant une <strong>carte choisie</strong> au lieu d'une montagne de HTML : moins de jetons, moins de bruit, de meilleures réponses sur ton produit.</li>
+    <li>Ça <strong>n'empêche pas</strong> les robots de lire ton site (ça, c'est le travail de <code>robots.txt</code>) et ça ne remplace pas un plan de site.</li>
+    <li>Ça ne garantit rien sur le classement ni sur le trafic. C'est de l'hygiène de documentation, pas un truc magique.</li>
+  </ul>
+
+  <h2>Le départ en 10 lignes</h2>
+  <ol>
+    <li>Ouvre le code source de ta page d'accueil (Ctrl+U) et copie le HTML.</li>
+    <li>Extrais quatre choses : le <code>&lt;title&gt;</code>, la méta description, le <code>&lt;h1&gt;</code> et tes liens internes principaux.</li>
+    <li>Écris le H1, le bloc de citation, puis une section par groupe de pages.</li>
+    <li>Publie le fichier à la racine et garde-le à jour.</li>
+  </ol>
+  <div class="box">
+    <p style="margin:0">Il existe un <a href="../tools/llms-txt.html">générateur gratuit dans le navigateur</a> : colle le HTML de ta page d'accueil, obtiens le Markdown. Rien n'est envoyé à un serveur.</p>
+  </div>
+
+  <h2>Pour une liste de domaines</h2>
+  <p>Si tu gères plusieurs sites (ou si tu es un agent qui le fait à la demande), la même extraction est offerte en API payante par x402 — 0,05 USDC par domaine sur Base, sans compte ni clé API :</p>
+<pre><code>GET /llms-txt?domain=example.com
+→ 402 Payment Required (x402, USDC sur Base)
+→ 200 JSON { "llms_txt": "..." }</code></pre>
+  <p>Le manifeste est publié sur <code>/.well-known/x402.json</code>, et l'audit de présence IA a un aperçu gratuit sur <code>/audit-free/&lt;domaine&gt;</code>.</p>
+
+  <h2>Les détails que l'on rate</h2>
+  <ul>
+    <li><strong>Des descriptions, pas seulement des titres</strong> : <code>- [Tarifs](https://acme.com/tarifs) : forfaits, limites, dépassements, FAQ</code>.</li>
+    <li><strong>Vise les pages Markdown quand elles existent</strong> : du texte propre bat du HTML.</li>
+    <li><strong>Reste court</strong> : llms.txt est un index. La version complète s'appelle <code>llms-full.txt</code> et se place à côté.</li>
+  </ul>
+
+  <h2>Vérification</h2>
+  <p>Donne à une conversation neuve uniquement ton fichier et demande : « de quoi parle ce site ? ». Si la réponse est juste, le fichier fonctionne.</p>
+</main>
+<footer>
+  <a href="./">← Tous les guides</a> · <a href="../tools/llms-txt.html">Générateur llms.txt</a> · <a href="../academie/">Académie</a>
+</footer>
+</body>
+</html>
