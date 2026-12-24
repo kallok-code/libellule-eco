@@ -1298,6 +1298,15 @@ function viewCart(){
             '<p class="small"><strong>Étape 3 — payer ' + (lastOrder.amount || 0) + ' $ CA</strong></p>' +
             '<p class="small">USDC — Base (EVM) : <code>0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554</code><br>USDC — Solana : <code>7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS</code><br>Interac (CAD) : <code>info.areliaduir@gmail.com</code> — message : « ' + esc(lastOrder.ref || 'ACADEMY') + ' »</p>' +
             '<p class="small"><strong>Étape 4 — livraison</strong> : écris à info.areliaduir@gmail.com la référence ' + esc(lastOrder.ref || '') + ' et le hash de la transaction. L\'accès est ouvert après vérification du paiement.</p>' +
+            '<form id="envoiForm" style="margin-top:12px;border-top:1px solid rgba(255,255,255,.12);padding-top:12px">' +
+              '<p class="small"><strong>Envoie ta preuve ici</strong> (ou écris à info.areliaduir@gmail.com)</p>' +
+              '<label class="small">Référence de commande<br><input id="evRef" type="text" value="' + esc(lastOrder.ref || '') + '" style="width:100%"></label>' +
+              '<label class="small">Ton courriel<br><input id="evMail" type="email" value="' + esc((lastOrder.email || state.user && state.user.email) || '') + '" style="width:100%"></label>' +
+              '<label class="small">Hash de la transaction (ou « Interac envoyé »)<br><input id="evHash" type="text" placeholder="0x… ou Interac" style="width:100%"></label>' +
+              '<label class="small">Message (optionnel)<br><input id="evNote" type="text" style="width:100%"></label>' +
+              '<button class="btn btn-gold" id="envoiBtn" type="submit" style="margin-top:8px">Envoyer ma preuve</button>' +
+              '<p id="envoiMsg" class="small"></p>' +
+            '</form>' +
             '<p class="small muted">Commande conservée dans ce navigateur. Aucun accès gratuit n\'est accordé ici.</p>' +
           '</div>' +
           '<div class="hero-cta" style="margin-bottom:14px">' +
@@ -1659,11 +1668,40 @@ document.addEventListener('click', function(e){
   }
 });
 
+function handleEnvoi(f){
+  var msg = f.querySelector('#envoiMsg');
+  var ref = (f.querySelector('#evRef').value || '').trim();
+  var mail = (f.querySelector('#evMail').value || '').trim();
+  var hash = (f.querySelector('#evHash').value || '').trim();
+  var note = (f.querySelector('#evNote').value || '').trim();
+  if (mail.indexOf('@') < 1){ msg.textContent = 'Indique ton courriel pour recevoir ta clé.'; msg.className = 'small err'; return; }
+  if (!hash && !note){ msg.textContent = 'Colle le hash de la transaction, ou écris Interac dans le champ.'; msg.className = 'small err'; return; }
+  msg.textContent = 'Envoi…'; msg.className = 'small';
+  var btn = f.querySelector('#envoiBtn'); if (btn) btn.disabled = true;
+  fetch('https://formsubmit.co/ajax/info.areliaduir@gmail.com', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify({
+      _subject: 'ACADEMY — preuve de paiement ' + ref,
+      _template: 'table',
+      reference: ref, courriel: mail, hash: hash, message: note,
+      page: (typeof location !== 'undefined' ? location.href : '')
+    })
+  }).then(function(r){ return r.json(); }).then(function(j){
+    var ok = j && (j.success === 'true' || j.success === true);
+    if (ok){ msg.textContent = 'Envoyé. Nous vérifions le paiement et tu recevras ta clé d\'accès par courriel.'; msg.className = 'small ok'; }
+    else { msg.textContent = 'Envoi impossible pour le moment. Écris à info.areliaduir@gmail.com.'; msg.className = 'small err'; if (btn) btn.disabled = false; }
+  }).catch(function(){
+    msg.textContent = 'Envoi impossible (réseau). Écris à info.areliaduir@gmail.com.'; msg.className = 'small err'; if (btn) btn.disabled = false;
+  });
+}
+
 document.addEventListener('submit', function(e){
   var f = e.target;
   if (!f || !f.id) return;
   if (f.id === 'loginForm'){ e.preventDefault(); handleLogin(f); }
   else if (f.id === 'keyForm'){ e.preventDefault(); handleKeySubmit(f); }
+  else if (f.id === 'envoiForm'){ e.preventDefault(); handleEnvoi(f); }
   else if (f.id === 'orderForm'){ e.preventDefault(); handleOrder(f); }
   else if (f.id === 'quizForm'){ e.preventDefault(); handleQuizSubmit(f); }
 });
