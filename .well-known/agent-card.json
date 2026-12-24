@@ -1,6 +1,6 @@
 {
   "name": "LIBELLULE ECO — Audit Présence IA (GEO/AEO)",
-  "description": "Audit de présence IA pour PME et agences au Québec et en francophonie : on mesure la visibilité d'une entreprise quand un client interroge une IA (ChatGPT, Gemini, AI Overviews) — 10 requêtes réelles, score /100, rapport daté, plan de 5 actions. Offres : audit 500 $ CA, pack « Cité par l'IA » 249 $ CA, veille mensuelle 99 $ CA/mois, réceptionniste vocal IA, marque blanche agence (25 $/audit). Paiement Interac ou USDC (Base/Solana).",
+  "description": "Audit de présence IA pour PME et agences au Québec et en francophonie : on mesure la visibilité d'une entreprise quand un client interroge une IA (ChatGPT, Gemini, AI Overviews) — 10 requêtes réelles, score /100, rapport daté, plan de 5 actions. Offres : audit accompagné 500 $ CA (sur devis écrit), audit en ligne 25 $ CA l'audit (5 pour 100 $ CA, 249 $ CA/mois illimité), pack « Cité par l'IA » 249 $ CA, veille mensuelle 99 $ CA/mois, réceptionniste vocal IA, marque blanche agence (25 $/audit). Paiement Interac ou USDC (Base/Solana).",
   "url": "https://kallok-code.github.io/libellule-eco/",
   "version": "1.0.0",
   "protocolVersion": "0.2.5",
@@ -24,7 +24,7 @@
     {
       "id": "audit-presence-ia",
       "name": "Audit Présence IA & AEO",
-      "description": "Audit complet de la visibilité IA (GEO/AEO) : 10 requêtes réelles, score /100, rapport daté, plan de 5 actions. 500 $ CA.",
+      "description": "Audit complet de la visibilité IA (GEO/AEO) : 10 requêtes réelles, score /100, rapport daté, plan de 5 actions. 500 $ CA (mandat accompagné, sur devis écrit ; offre en ligne : 25 $ CA l'audit).",
       "tags": [
         "geo",
         "aeo",
