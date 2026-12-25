@@ -1008,4 +1008,14 @@
   <url><loc>https://kallok-code.github.io/libellule-eco/audit-accomplicecontent.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://kallok-code.github.io/libellule-eco/audit-accountantkitchener.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://kallok-code.github.io/libellule-eco/demo-pack-primal.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://kallok-code.github.io/libellule-eco/data-marche-11-pays.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kallok-code.github.io/libellule-eco/data-palmares-emploi-quebec.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
