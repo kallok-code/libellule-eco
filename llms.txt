@@ -46,9 +46,13 @@ Cinq cours complets (8 modules, 24 leçons, 16 QCM chacun), accès immédiat, au
 - Accessibilité numérique — EAA et WCAG 2.2 pour agences web — 69 $ CA (50 USDC) — https://kallok-code.github.io/libellule-eco/accessibilite-numerique/
 - Catalogue : https://kallok-code.github.io/libellule-eco/academie/ · Tarifs et étapes de paiement : https://kallok-code.github.io/libellule-eco/payer.html
 Achat automatique par agent (x402, USDC sur Base eip155:8453, sans compte) :
-- Catalogue JSON : https://gif-removable-week-ratio.trycloudflare.com/academy
-- Cours : GET https://gif-removable-week-ratio.trycloudflare.com/academy/<slug> -> 402 -> payer -> 200 avec le contenu complet (modules, leçons, quiz) — slug : tcf-canada, bookkeeping-ai, ia-enseignants, loi25-pme, accessibilite-numerique
-- Manifeste : https://gif-removable-week-ratio.trycloudflare.com/.well-known/x402 — payTo 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554
+- Catalogue JSON : https://splinter-lukewarm-hurler.ngrok-free.dev/academy
+- Cours : GET https://splinter-lukewarm-hurler.ngrok-free.dev/academy/<slug> -> 402 -> payer -> 200 avec le contenu complet (modules, leçons, quiz) — slug : tcf-canada, bookkeeping-ai, ia-enseignants, loi25-pme, accessibilite-numerique
+- Manifeste : https://splinter-lukewarm-hurler.ngrok-free.dev/.well-known/x402 — payTo 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554
+- Audit Présence IA (1 domaine, JSON, score /100, 10 contrôles mesurés) : GET https://splinter-lukewarm-hurler.ngrok-free.dev/audit/<domaine> -> 402 -> 0,05 USDC Base -> 200 ; aperçu gratuit : /audit-free/<domaine>
+- llms.txt starter (1 domaine, Markdown prêt à publier) : GET https://splinter-lukewarm-hurler.ngrok-free.dev/llms-txt?domain=<domaine> -> 402 -> 0,05 USDC Base -> 200
+- Packs de données (ZIP + JSON + tableau de bord) : GET https://splinter-lukewarm-hurler.ngrok-free.dev/datapack/marche-11-pays et /datapack/palmares-emploi-quebec -> 402 -> 17,41 USDC Base -> 200
+- OpenAPI : https://splinter-lukewarm-hurler.ngrok-free.dev/openapi.json
 
 ## Packs de données publiques (2026-12-25)
 - Marché numérique — 11 pays (World Bank, CC BY 4.0) : 11 marchés, 9 indicateurs 2024, CSV 11x22 + tableau de bord HTML + JSON bruts — 25 $ CAD — https://kallok-code.github.io/libellule-eco/data-marche-11-pays.html
