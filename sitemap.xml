@@ -1019,4 +1019,5 @@
     <priority>0.8</priority>
   </url>
   <url><loc>https://kallok-code.github.io/libellule-eco/demo-awen-skills.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://kallok-code.github.io/libellule-eco/confidentialite.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 </urlset>
