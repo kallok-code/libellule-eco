@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-25T00:27:45",
+ "rapport": [
+  {
+   "cible": "1stonthelist.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16772,
+   "apres": 17421,
+   "sha16_apres": "09752c3755a0b520"
+  },
+  {
+   "cible": "2fiftydesigns.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16282,
+   "apres": 16932,
+   "sha16_apres": "901e2d96ce55931c"
+  },
+  {
+   "cible": "360webfirm.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 15960,
+   "apres": 16607,
+   "sha16_apres": "65baae177371a94b"
+  },
+  {
+   "cible": "519digital.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16487,
+   "apres": 17134,
+   "sha16_apres": "895ef0612e1b3d12"
+  },
+  {
+   "cible": "604clicks.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16393,
+   "apres": 17039,
+   "sha16_apres": "bde2602c360c0b32"
+  },
+  {
+   "cible": "613dental.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16938,
+   "apres": 17584,
+   "sha16_apres": "ae6cf0dd5b50fafc"
+  },
+  {
+   "cible": "6digital.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16486,
+   "apres": 17131,
+   "sha16_apres": "e32f8ab591fd4c0b"
+  },
+  {
+   "cible": "88create.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16397,
+   "apres": 17042,
+   "sha16_apres": "1c5fd923035f2224"
+  },
+  {
+   "cible": "9dotdigital.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16795,
+   "apres": 17443,
+   "sha16_apres": "cbff79e7459d11dc"
+  },
+  {
+   "cible": "a-design.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16388,
+   "apres": 17032,
+   "sha16_apres": "769a8f00bc1a82ef"
+  },
+  {
+   "cible": "a-square.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16539,
+   "apres": 17183,
+   "sha16_apres": "0f8be3c3b4e6a34f"
+  },
+  {
+   "cible": "aaassociates.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 17311,
+   "apres": 17960,
+   "sha16_apres": "0b33fdbebda51bf7"
+  },
+  {
+   "cible": "aasman.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16817,
+   "apres": 17460,
+   "sha16_apres": "06227be6a4fa55c2"
+  },
+  {
+   "cible": "abacusca.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16804,
+   "apres": 17449,
+   "sha16_apres": "123f40d08618b074"
+  },
+  {
+   "cible": "abcstructure.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 17045,
+   "apres": 17694,
+   "sha16_apres": "5dafd2dcf31d00e4"
+  },
+  {
+   "cible": "absolutecreative.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 17350,
+   "apres": 18003,
+   "sha16_apres": "e9cbb6c63793cb9f"
+  },
+  {
+   "cible": "abstractmarketing.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16918,
+   "apres": 17572,
+   "sha16_apres": "78e53a805a4dd1c3"
+  },
+  {
+   "cible": "academyaccounting.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16860,
+   "apres": 17514,
+   "sha16_apres": "69b5001285e79cdf"
+  },
+  {
+   "cible": "accomplicecontent.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 17063,
+   "apres": 17717,
+   "sha16_apres": "1a07af60ab4ab91f"
+  },
+  {
+   "cible": "accountantkitchener.ca",
+   "statut": "MODIFIE",
+   "mods": [
+    "CTA25",
+    "compteur"
+   ],
+   "avant": 16794,
+   "apres": 17450,
+   "sha16_apres": "986d6b2dec14f7dd"
+  }
+ ]
+}
