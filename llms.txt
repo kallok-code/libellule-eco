@@ -46,6 +46,7 @@ Cinq cours complets (8 modules, 24 leçons, 16 QCM chacun), accès immédiat, au
 - Accessibilité numérique — EAA et WCAG 2.2 pour agences web — 69 $ CA (50 USDC) — https://kallok-code.github.io/libellule-eco/accessibilite-numerique/
 - Catalogue : https://kallok-code.github.io/libellule-eco/academie/ · Tarifs et étapes de paiement : https://kallok-code.github.io/libellule-eco/payer.html
 Achat automatique par agent (x402, USDC sur Base eip155:8453, sans compte) :
+- **Voie stable recommandée (FiatDock, URL permanente, 0 % commission)** : https://fiatdock.com/s/svc_4141f5c6-77e8-4b39-a4b2-232f7fde07bd — Audit Présence IA, 0,003 USDC / appel, argument {"url":"https://exemple.com/"} — ou la fiche catalogue : https://fiatdock.com/v1/marketplace/services/svc_4141f5c6-77e8-4b39-a4b2-232f7fde07bd
 - Catalogue JSON : https://splinter-lukewarm-hurler.ngrok-free.dev/academy
 - Cours : GET https://splinter-lukewarm-hurler.ngrok-free.dev/academy/<slug> -> 402 -> payer -> 200 avec le contenu complet (modules, leçons, quiz) — slug : tcf-canada, bookkeeping-ai, ia-enseignants, loi25-pme, accessibilite-numerique
 - Manifeste : https://splinter-lukewarm-hurler.ngrok-free.dev/.well-known/x402 — payTo 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554
