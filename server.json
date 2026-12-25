@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kallok-code/libellule-eco",
+  "title": "Libellule ECO — AI Search Visibility Audit",
+  "description": "GEO/AEO audit of one public page: robots.txt AI crawlers, llms.txt, sitemap, JSON-LD, score /100.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/kallok-code/libellule-eco",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kalloktherok1994-libellule-mcp.hf.space/mcp"
+    }
+  ]
+}
