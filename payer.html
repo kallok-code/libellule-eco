@@ -58,4 +58,64 @@ Academy, packs de données et ECHO STUDIO : le rail x402 automatique est tempora
 Manifeste : <code>https://kallok-code.github.io/libellule-eco/.well-known/x402</code></p>
 </div>
 <p style="opacity:.6">Aucune promesse de resultat. Verifiez l'adresse avant d'envoyer.</p>
-<script>/*compteur libellule*/(function(){try{var k="payer";fetch("https://abacus.jasoncameron.dev/hit/libellule-eco/"+k,{mode:"cors"}).catch(function(){});}catch(e){}})();</script><p style="text-align:center;font-size:14px"><a href="confidentialite.html" style="color:#b9a9cf">Politique de confidentialité</a></p></body></html>
+<script>/*compteur libellule*/(function(){try{var k="payer";fetch("https://abacus.jasoncameron.dev/hit/libellule-eco/"+k,{mode:"cors"}).catch(function(){});}catch(e){}})();</script><!-- bloc-commande-20261225 -->
+<section class="box" id="commander" style="border:1px solid #6fd6ff;border-radius:14px;padding:18px;margin:22px 0">
+<h2>Commander — envoi en 1 clic</h2>
+<p style="font-size:14px;opacity:.85">Choisissez l'offre et votre moyen de paiement : le bouton ouvre votre courriel avec la commande déjà rédigée (aucune donnée n'est envoyée à ce site).</p>
+<label for="cmd-offre" style="display:block;margin-top:10px">Offre</label>
+<select id="cmd-offre" style="width:100%;padding:8px;border-radius:8px;background:#1a1530;color:#eee;border:1px solid #555">
+<option>Audit Présence IA — 25 $ CA</option>
+<option>Pack Cité par l'IA — 249 $ CA</option>
+<option>Academy (cours au choix) — 62 $ CA</option>
+<option>AWEN Skills Pack — 49 $ CA</option>
+<option>PACK PRIMAL — 49 $ CAD</option>
+<option>ECHO STUDIO — 39 $ CAD</option>
+<option>Clarté Express — 97 $ CAD</option>
+<option>Veille Part de Modèle — 99 $ CAD / mois</option>
+<option>Réceptionniste vocal IA (pilote) — 397 $ CAD / mois + 750 $ CAD</option>
+<option>Kit Suivi devis → Client → Encaissement — 19 $ CA (Essentiel) ou 49 $ CA (Pro)</option>
+<option>Autre — à préciser dans le message</option>
+</select>
+<label for="cmd-moyen" style="display:block;margin-top:10px">Moyen de paiement</label>
+<select id="cmd-moyen" style="width:100%;padding:8px;border-radius:8px;background:#1a1530;color:#eee;border:1px solid #555">
+<option>USDC Base — 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554</option>
+<option>Virement Interac (CAD) — info.areliaduir@gmail.com</option>
+<option>USDC Solana (secours) — 7RVU9fR6w5uCrChTecuRJNUMsss5QZEaKT8uhpn84kPS</option>
+</select>
+<label for="cmd-nom" style="display:block;margin-top:10px">Nom ou courriel de réponse (optionnel)</label>
+<input id="cmd-nom" type="text" style="width:100%;padding:8px;border-radius:8px;background:#1a1530;color:#eee;border:1px solid #555" placeholder="ex. marie@entreprise.ca">
+<label for="cmd-note" style="display:block;margin-top:10px">Note (optionnel)</label>
+<textarea id="cmd-note" rows="3" style="width:100%;padding:8px;border-radius:8px;background:#1a1530;color:#eee;border:1px solid #555" placeholder="Domaine à auditer, question, échéance…"></textarea>
+<p style="margin-top:12px">
+<a id="cmd-lien" href="mailto:info.areliaduir@gmail.com" style="display:inline-block;padding:12px 18px;border-radius:10px;background:#6fd6ff;color:#101020;font-weight:700;text-decoration:none">Ouvrir mon courriel de commande</a>
+<button id="cmd-copier" type="button" style="margin-left:8px;padding:12px 16px;border-radius:10px;background:#2a2350;color:#eee;border:1px solid #6fd6ff;cursor:pointer">Copier la commande</button>
+</p>
+<p id="cmd-etat" style="font-size:13px;opacity:.8"></p>
+</section>
+<script>
+(function(){
+  var offre=document.getElementById('cmd-offre'), moyen=document.getElementById('cmd-moyen'), nom=document.getElementById('cmd-nom'), note=document.getElementById('cmd-note');
+  var lien=document.getElementById('cmd-lien'), copier=document.getElementById('cmd-copier'), etat=document.getElementById('cmd-etat');
+  function texte(){
+    var t='Offre: '+offre.value+'\nMoyen de paiement: '+moyen.value+'\n';
+    if(nom.value.trim()){t+='Contact: '+nom.value.trim()+'\n';}
+    if(note.value.trim()){t+='Note: '+note.value.trim()+'\n';}
+    t+='\n(Commande envoyée depuis la page payer.html — merci d\'envoyer l\'empreinte de la transaction ou le numéro de référence.)';
+    return t;
+  }
+  function maj(){
+    var corps=texte();
+    lien.href='mailto:info.areliaduir@gmail.com?subject='+encodeURIComponent('Commande Libellule ECO — '+offre.value)+'&body='+encodeURIComponent(corps);
+    etat.textContent='Commande prête : '+offre.value;
+  }
+  [offre,moyen,nom,note].forEach(function(el){el.addEventListener('input',maj);el.addEventListener('change',maj);});
+  copier.addEventListener('click',function(){
+    var t=texte();
+    if(navigator.clipboard && navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){etat.textContent='Commande copiée. Collez-la dans un courriel à info.areliaduir@gmail.com.';});}
+    else{etat.textContent='Sélectionnez le texte du lien pour le copier.';}
+  });
+  maj();
+})();
+</script>
+<!-- /bloc-commande-20261225 -->
+<p style="text-align:center;font-size:14px"><a href="confidentialite.html" style="color:#b9a9cf">Politique de confidentialité</a></p></body></html>
