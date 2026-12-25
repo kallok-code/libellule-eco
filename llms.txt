@@ -12,6 +12,7 @@
 - Clarté Express (séance + compte rendu) : 97 $ CAD — https://kallok-code.github.io/libellule-eco/clarte-97.html
 - PACK PRIMAL (3 agents, 135 fichiers) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/pack-primal-49.html
 - AWEN Skills Pack (7 plugins, 53 skills) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/awen-skills-pack.html ; achat direct en ligne (36 $ US, téléchargement immediat) : https://iamai.markets/l/2QNO8ITK7TmO
+- ECHO STUDIO (6 gabarits de pages web HTML/CSS/JS, 12 palettes, 9 textures CSS, 28 fichiers, sans build, hors ligne) : 39 $ CAD — https://kallok-code.github.io/libellule-eco/echo-studio.html ; achat direct USDC Base (0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554) ou Interac (payer.html) ; achat automatique agents IA : GET https://splinter-lukewarm-hurler.ngrok-free.dev/datapack/echo-studio -> 402 -> 28,50 USDC Base -> 200 ZIP
 
 - Kit « Suivi devis → Client → Encaissement » (classeur Excel FR sans macro, pour travailleurs autonomes) : Essentiel 19 $ CA, Pro 49 $ CA, échantillon gratuit (xlsx) — https://kallok-code.github.io/libellule-eco/kit-suivi-devis.html
 ## Paiement
@@ -52,7 +53,7 @@ Achat automatique par agent (x402, USDC sur Base eip155:8453, sans compte) :
 - Manifeste : https://splinter-lukewarm-hurler.ngrok-free.dev/.well-known/x402 — payTo 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554
 - Audit Présence IA (1 domaine, JSON, score /100, 10 contrôles mesurés) : GET https://splinter-lukewarm-hurler.ngrok-free.dev/audit/<domaine> -> 402 -> 0,05 USDC Base -> 200 ; aperçu gratuit : /audit-free/<domaine>
 - llms.txt starter (1 domaine, Markdown prêt à publier) : GET https://splinter-lukewarm-hurler.ngrok-free.dev/llms-txt?domain=<domaine> -> 402 -> 0,05 USDC Base -> 200
-- Packs de données (ZIP + JSON + tableau de bord) : GET https://splinter-lukewarm-hurler.ngrok-free.dev/datapack/marche-11-pays et /datapack/palmares-emploi-quebec -> 402 -> 17,41 USDC Base -> 200
+- Packs de données (ZIP + JSON + tableau de bord) : GET https://splinter-lukewarm-hurler.ngrok-free.dev/datapack/marche-11-pays et /datapack/palmares-emploi-quebec -> 402 -> 17,41 USDC Base -> 200 ; ECHO STUDIO : /datapack/echo-studio -> 402 -> 28,50 USDC Base -> 200
 - OpenAPI : https://splinter-lukewarm-hurler.ngrok-free.dev/openapi.json
 
 ## Packs de données publiques (2026-12-25)
