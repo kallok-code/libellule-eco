@@ -1,7 +1,16 @@
 name: Publish to MCP Registry
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      set_status:
+        description: "Optional: active|deprecated|deleted for io.github.kallok-code/libellule-eco 1.0.0"
+        required: false
+        default: ""
+      status_message:
+        description: "Optional message for the status change"
+        required: false
+        default: ""
   push:
     paths:
       - server.json
@@ -42,4 +51,12 @@ jobs:
         run: ./mcp-publisher login github-oidc
 
       - name: Publish server to MCP Registry
+        if: ${{ inputs.set_status == '' }}
         run: ./mcp-publisher publish
+
+      - name: Update server version status
+        if: ${{ inputs.set_status != '' }}
+        env:
+          SET_STATUS: ${{ inputs.set_status }}
+          STATUS_MESSAGE: ${{ inputs.status_message }}
+        run: ./mcp-publisher status --status "$SET_STATUS" --message "$STATUS_MESSAGE" io.github.kallok-code/libellule-eco 1.0.0
