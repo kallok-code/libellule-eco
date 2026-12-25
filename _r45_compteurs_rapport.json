@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-25T00:05:49",
+ "rapport": [
+  {
+   "page": "pack-primal-49.html",
+   "statut": "AJOUTE",
+   "cle": "pack-primal-49",
+   "avant_octets": 5837,
+   "apres_octets": 6027,
+   "avant_sha": "40a331aa8744a456",
+   "apres_sha": "74962b0900cbb028",
+   "presence_compteur": true
+  },
+  {
+   "page": "whisper-kit.html",
+   "statut": "AJOUTE",
+   "cle": "whisper-kit",
+   "avant_octets": 182545,
+   "apres_octets": 182732,
+   "avant_sha": "d7a6ca80ed1ba453",
+   "apres_sha": "0b75bb55c994ca5d",
+   "presence_compteur": true
+  },
+  {
+   "page": "awen-skills-pack.html",
+   "statut": "AJOUTE",
+   "cle": "awen-skills-pack",
+   "avant_octets": 8580,
+   "apres_octets": 8772,
+   "avant_sha": "9f26658b762d68fb",
+   "apres_sha": "048abd67de849fe8",
+   "presence_compteur": true
+  },
+  {
+   "page": "kit-suivi-devis.html",
+   "statut": "AJOUTE",
+   "cle": "kit-suivi-devis",
+   "avant_octets": 7587,
+   "apres_octets": 7778,
+   "avant_sha": "1a4af6fd77674a8b",
+   "apres_sha": "76efe6850641c0c8",
+   "presence_compteur": true
+  },
+  {
+   "page": "audit-presence-ia.html",
+   "statut": "DEJA"
+  }
+ ]
+}
