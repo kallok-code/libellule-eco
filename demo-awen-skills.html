@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Essai gratuit — AWEN Skills Pack (extrait réel)</title>
+<meta name="description" content="Extrait gratuit et réel du AWEN Skills Pack v1.3.2 : le README, la liste des 53 compétences et un SKILL.md complet. Aucun paiement.">
+<link rel="canonical" href="https://kallok-code.github.io/libellule-eco/demo-awen-skills.html"></head>
+<body style="background:#0d0b12;color:#efe9f7;font:16px/1.6 system-ui,Segoe UI,sans-serif;max-width:900px;margin:0 auto;padding:28px 20px">
+<p style="color:#ffd58a;font-weight:700">ESSAI GRATUIT — AUCUN PAIEMENT</p>
+<h1>AWEN Skills Pack v1.3.2 — extrait réel</h1>
+<p>53 compétences, 174 fichiers, 293.8 Ko, licence Apache-2.0.
+<span style="color:#d9b8ff">SHA-256 du ZIP : 3a5ddf93eabc72898ac1e8f351519735dfd5964d3589bb50fdec73c02e83466b</span></p>
+<p><a href="awen-skills-pack.html" style="color:#ffd58a">Voir la fiche complète (36 USD) →</a></p>
+<h2>1. Le README livré</h2>
+<pre style="background:#17121f;padding:14px;border-radius:10px;overflow:auto"># AWEN SKILLS PACK — 7 extensions, 53 compétences
+
+**FR** · Un ensemble de **112 documents Markdown** (un `SKILL.md` par compétence, ses références et un README par plugin) et de **37 scripts Python** facultatifs, accompagnés de 23 fichiers `.json` (dont le manifeste `MANIFEST.json`) et 1 schéma SVG — **174 fichiers au total** (dont `MANIFEST.json`). Votre agent IA lit les fichiers Markdown comme des compétences ; aucun serveur, aucun abonnement, aucune clé requise : vous copiez les dossiers dans votre espace de travail ou votre catalogue de compétences.
+
+**EN** · A set of **112 Markdown documents** (one `SKILL.md` per skill, its references and one README per plugin) and **37 optional Python scripts**, with 23 `.json` files (including `MANIFEST.json`) and 1 SVG diagram — **174 files in total** (including `MANIFEST.json`). Your AI agent reads the Markdown files as skills; no server, no subscription, no key required: copy the folders into your workspace or skills catalogue.
+
+## Contenu / Contents
+
+| Dossier / Folder | Compétences | Rôle (FR) |
+|---|---|---|
+| `sherlock-awen` | 7 | Enquête et investigation méthodique : preuves, angles morts, causalité, forensics, recettes de prompts. |
+| `watson-primal` | 9 | Ancrage factuel et normatif : cohérence logique, droit, fiscalité, économie, faisabilité, diligence, traditions. |
+| `meditation-awen-infinity` | 8 | Délibération méthodologique : logique, mathématiques, sémantique, causalité, simulation, décision, métacognition, convergence. |
+| `forge-dev-primal` | 3 | Construction d&#x27;applications, sites, scripts et traitements de données, avec tests du parcours utile et des erreurs. |
+| `forge-ia-primal` | 4 | Conception et épreuve de capacités IA : agents, compétences, plugins, prompts, services MCP. |
+| `cascade-primal` | 7 | Raisonnement réflexif et contradictoire de bout en bout, avec garde Python hors ligne. |
+| `evals-cash-primal` | 15 | Évaluation commerciale : valeur marchande, marché, monétisation, prix, SEO, e-commerce, économie unitaire. |
+
+| Folder | Skills | Role (EN) |
+|---|---|---|
+| `sherlock-awen` | 7 | Investigation method: evidence, blind spots, causality, forensics, prompt recipes. |
+| `watson-primal` | 9 | Factual and normative grounding: logic, law, tax, economics, feasibility, due diligence, traditions. |
+| `meditation-awen-infinity` | 8 | Methodological deliberation: logic, mathematics, semantics, causality, simulation, decision, metacognition, convergence. |
+| `forge-dev-primal` | 3 | Building apps, sites, scripts and data pipelines, with happy-path and error-path tests. |
+| `forge-ia-primal` | 4 | Design and stress-test AI capabilities: agents, skills, plugins, prompts, MCP services. |
+| `cascade-primal` | 7 | Reflexive, adversarial reasoning end to end, with an offline Python guard. |
+| `evals-cash-primal` | 15 | Commercial evaluation: market value, demand, monetization, pricing, SEO, e-commerce, unit economics. |
+
+Chaque dossier contient un `plugin.json` (métadonnées publiques), un `README.md`, et un arbre `skills/&lt;nom&gt;/SKILL.md` avec ses `references/` et, le cas échéant, ses `scripts/`.
+
+**Ce que contient le ZIP, en clair** : 112 fichiers `.md` (méthodes, références, exemples), 37 fichiers `.py` (scripts utilitaires facultatifs, hors ligne, bibliothèque standard Python uniquement — ce sont des fichiers de code, à lire avant usage), 23 fichiers `.json` (métadonnées et manifeste), 1 fichier `.svg` (schéma). Aucun binaire, aucun exécutable, aucun installateur.
+
+## Structure / Layout
+
+```
+AWEN_SKILLS_PACK/
+├── README.md
+├── MANIFEST.json
+└── plugins/
+    ├── sherlock-awen/
+    ├── watson-primal/
+    ├── meditation-awen-infinity/
+    ├── forge-dev-primal/
+    ├── forge-ia-primal/
+    ├── cascade-primal/
+    └── evals-cash-primal/
+```
+
+## Installation / Install
+
+1. Copiez le dossier `plugins/&lt;extension&gt;/` dans votre répertoire de plugins ou de compétences.
+2. Ou copiez `plugins/&lt;extension&gt;/skills/*/SKILL.md` dans votre catalogue de compétences (tout agent qui lit des fichiers `SKILL.md`).
+3. Vérifiez que le chargeur voit les descriptions : chaque `SKILL.md` commence par un frontmatter `name` / `description`.
+
+## Exemples d&#x27;usage / Usage examples
+
+- « SHERLOCK : enquête sur ce bug intermittent, liste les preuves et l&#x27;indice décisif. »
+- « WATSON : vérifie la cohérence juridique et fiscale de ce contrat au Québec. »
+- « CASCADE STUDY : compare trois architectures et donne le test discriminant. »
+- « CASH : évalue la valeur marchande de ce projet et le chemin vers le premier revenu. »
+- « FORGE DEV : construis un script CSV→JSON avec test du cas d&#x27;erreur. »
+
+## Exemple concret — une compétence et son résultat
+
+**Compétence** : `plugins/sherlock-awen/skills/sherlock-evidence/SKILL.md` (provenance, fraîcheur, indépendance, force d&#x27;une preuve).
+
+**Demande** : « SHERLOCK EVIDENCE : le chiffre “300 boutiques actives” vient d&#x27;un communiqué de la marque. Quelle est sa force ? »
+
+**Résultat attendu** (extrait court, tel que le produit votre agent, avant vérification humaine) :
+
+```
+VERDICT : preuve INTERNE (source = la partie intéressée), non corroborée.
+- Origine      : communiqué de la marque, 2026-11-04 (source primaire, mais auto-déclarée)
+- Fraîcheur    : 46 jours — acceptable pour un nombre de boutiques, pas pour un chiffre d&#x27;affaires
+- Indépendance : 0 source tierce trouvée
+- Force        : moyenne — utilisable comme ordre de grandeur, pas comme preuve
+- Prochain test: chercher un registre public ou une base de données d&#x27;entreprises
+```
+
+**Autre exemple, avec script** : `plugins/cascade-primal/scripts/` contient `cascade_gate.py`, un vérificateur structurel hors ligne. Aide intégrée : `python cascade_gate.py --help`. Utilisation : `python cascade_gate.py &lt;metadata.json&gt;`. Le script ne se connecte à aucun réseau, n&#x27;écrit aucun fichier et ne lit aucun secret.
+
+## Licence / License
+
+**Licence d&#x27;utilisation — AWEN Skills Pack, version 1.1, 24 décembre 2026 — le texte intégral et à jour est dans `LICENCE.txt` à la racine (FR ci-dessous, EN ensuite).**
+
+**FR**
+1. **Droits accordés** : l&#x27;achat donne un droit d&#x27;utilisation **personnel et commercial, non exclusif et non transférable**, pour utiliser, modifier et adapter les fichiers dans vos propres projets et pour des travaux livrés à vos clients.
+2. **Interdictions** : revendre, redistribuer, republier ou partager le pack en tout ou en partie (identique ou modifié) comme produit autonome, lot de compétences ou pièce jointe gratuite.
+3. **Scripts** : les 37 fichiers Python sont fournis tels quels, sans garantie, à lire et à tester avant usage ; ils sont facultatifs.
+4. **Absence de garantie** : le contenu est fourni « tel quel ». Aucun revenu, résultat, conformité ni exactitude n&#x27;est promis.
+5. **Droit applicable** : Québec, Canada. En cas de doute, écrivez à Libellule ECO avant de réutiliser le pack.
+
+**EN**
+1. **Grant** : purchase grants a **personal and commercial, non-exclusive, non-transferable** right to use, modify and adapt the files in your own projects and in work delivered to your clients.
+2. **Restrictions** : you may not resell, redistribute, republish or share the pack in whole or in part (identical or modified) as a standalone product, skills bundle or free attachment.
+3. **Scripts** : the 37 Python files are provided as-is, without warranty, to be read and tested before use; they are optional.
+4. **No warranty** : content is provided &quot;as is&quot;. No revenue, result, compliance or accuracy is promised.
+5. **Governing law** : Québec, Canada. When in doubt, contact Libellule ECO before reusing the pack.
+
+## Limites / Limits
+
+- **Contenu non validé par un client externe** : les méthodes et scripts ont été préparés par Libellule ECO et relus en interne ; aucun client externe ne les a encore éprouvés.
+- **Scripts facultatifs et hors ligne** : bibliothèque standard Python uniquement, aucun accès réseau, aucune clé. Lisez-les avant de les exécuter.
+- **Aucune garantie de résultat** : ces compétences outillent le raisonnement ; elles ne certifient ni revenu, ni conformité, ni exactitude.
+- **Données** : aucun secret, aucune donnée personnelle, aucun identifiant client n&#x27;est inclus.
+- Vérifiez toujours les sorties de votre agent avant de les utiliser.
+
+## Vérification / Verification
+
+`MANIFEST.json` liste chaque fichier avec sa taille et son SHA-256.
+
+---
+
+Libellule ECO — https://kallok-code.github.io/libellule-eco/
+</pre>
+<h2>2. Un SKILL.md complet (réel) — AWEN_SKILLS_PACK/plugins/cascade-primal/skills/cascade-evals/SKILL.md</h2>
+<pre style="background:#17121f;padding:14px;border-radius:10px;overflow:auto">---
+name: cascade-evals
+description: &quot;Activer CASCADE EVALS, contre-audit contradictoire ou revue externe aveugle d&#x27;une cascade, afin de préparer le jugement du propriétaire EVALS sans auto-certification.&quot;
+---
+# CASCADE EVALS | porte indépendante
+EVALS garde le jugement; CASCADE ne fait que préparer le dossier, relier les contre-preuves et corriger sous mandat. Une lecture de skill, un script ou une persona ne constitue pas un examinateur indépendant. Appliquer le contrat `../cascade-primal/SKILL.md` sans relancer FULL.
+
+1. Geler avant essai le périmètre, versions, baseline, corpus, critères obligatoires, minima par famille, budget et preuves attendues. Les cas de développement publics ne constituent pas un holdout. Le propriétaire EVALS conserve les cas réservés hors accès du candidat. Une ancre externe doit être obtenue séparément du candidat; voir `../../references/acceptance.md`.
+2. AUTO-AUDIT : comparer au contrat, exécuter les tests réellement disponibles, préserver les échecs et les traces utiles. DAVINCHI × SHERLOCK × WATSON : améliorer, réfuter, trancher. FIX ALL dans les limites partagées. Réexécuter les tests touchés; ne pas remplacer un défaut par un test plus faible. SENSEI/DOCTOR : leçon et cause, pas certification.
+3. Contre-audit externe : vérifier identité du juge, séparation de session/instructions, absence d&#x27;influence SOUL/PRIMAL/TWIN, accès aux seules données autorisées, corpus caché, version et coût. Utiliser `../../templates/BLIND_REVIEW.md` après adaptation au mandat. Un juge peut utiliser le même modèle seulement si l&#x27;isolation effective est prouvée; signaler dépendance de modèle et préférer diversité contrôlée lorsque autorisée. Aucune dépense ou fuite implicite.
+4. Pour comparaison, masquer auteur/nom de l&#x27;agent, ordre aléatoire ou contrebalancé, mêmes contraintes et budget; mesurer exactitude, qualité du résultat, faits inventés, objections correctement conservées, coût/latence et sécurité. Évaluer familles séparément; aucune moyenne ne masque un défaut critique. Signaler biais, variance et incertitude.
+5. Le verdict externe est lié à la révision et aux octets examinés. Une signature ou un hash identifie un objet, pas la véracité de sa preuve. Si seul le modèle auteur a revu : `SELF_REVIEW_ONLY`; externe absent : `EXTERNAL_REVIEW_NOT_RUN`; refus : HOLD, correction et nouveau jugement. Une revue du plan ne certifie pas le résultat de fabrication.
+
+Le garde `../../scripts/cascade_gate.py` accepte des métadonnées non sensibles et, facultativement, une ancre et un SHA-256 indépendamment transmis. Il valide des cohérences déclaratives et retourne au mieux `READY_FOR_REVIEW`. Jamais dispatch, ACL, approbation ni SEAL. Aucun lancement automatique; l&#x27;hôte doit exécuter le script explicitement sur des fichiers autorisés. Rendre les cas/test réels et limites, puis transmettre au propriétaire EVALS.
+
+## Retour au mandat
+
+Si cette étape appartient à une mission d’action, transmettre le résultat au parent **dans le même tour**. Ne pas réinvoquer CASCADE. Dans une mission opérationnelle, faire exécuter chaque lot prêt par son propriétaire et relire sa cible. En cas de réponse perdue, isoler le lot sans rejeu. L’annexe [parcours opérationnel](../../references/one-shot.md) est facultative. Une erreur corrigeable déclenche une correction bornée et une nouvelle vérification. Continuer les lots indépendants. Garder une demande explicitement limitée à cette seule étape dans sa portée.
+</pre>
+<h2>3. Toutes les compétences livrées</h2>
+<pre style="background:#17121f;padding:14px;border-radius:10px;overflow:auto;font-size:13px">  AWEN_SKILLS_PACK/plugins/cascade-primal/skills/cascade-evals/SKILL.md (3579 o)
+  AWEN_SKILLS_PACK/plugins/cascade-primal/skills/cascade-evo-anticipation/SKILL.md (4390 o)
+  AWEN_SKILLS_PACK/plugins/cascade-primal/skills/cascade-handoff/SKILL.md (3413 o)
+  AWEN_SKILLS_PACK/plugins/cascade-primal/skills/cascade-link/SKILL.md (2743 o)
+  AWEN_SKILLS_PACK/plugins/cascade-primal/skills/cascade-primal/SKILL.md (16657 o)
+  AWEN_SKILLS_PACK/plugins/cascade-primal/skills/cascade-study/SKILL.md (2965 o)
+  AWEN_SKILLS_PACK/plugins/cascade-primal/skills/cascade-twin/SKILL.md (3055 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-core/SKILL.md (4559 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-ecommerce/SKILL.md (1513 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-ip-code/SKILL.md (1660 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-market-demand/SKILL.md (1548 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-measurement/SKILL.md (1541 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-monetization/SKILL.md (1521 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-portfolio/SKILL.md (1473 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-proof-evolution/SKILL.md (1719 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-risk-compliance/SKILL.md (1627 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-saas-ai/SKILL.md (1466 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-sales-pricing/SKILL.md (1464 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-seo-discovery/SKILL.md (1811 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-unit-economics/SKILL.md (1585 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-valuation/SKILL.md (2134 o)
+  AWEN_SKILLS_PACK/plugins/evals-cash-primal/skills/cash-web-audit/SKILL.md (1715 o)
+  AWEN_SKILLS_PACK/plugins/forge-dev-primal/skills/forge-data-systems/SKILL.md (3399 o)
+  AWEN_SKILLS_PACK/plugins/forge-dev-primal/skills/forge-software/SKILL.md (3545 o)
+  AWEN_SKILLS_PACK/plugins/forge-dev-primal/skills/forge-web-experience/SKILL.md (2985 o)
+  AWEN_SKILLS_PACK/plugins/forge-ia-primal/skills/forge-agent-engineering/SKILL.md (7745 o)
+  AWEN_SKILLS_PACK/plugins/forge-ia-primal/skills/forge-plugins/SKILL.md (1326 o)
+  AWEN_SKILLS_PACK/plugins/forge-ia-primal/skills/forge-prompts/SKILL.md (1514 o)
+  AWEN_SKILLS_PACK/plugins/forge-ia-primal/skills/forge-skills/SKILL.md (1795 o)
+  AWEN_SKILLS_PACK/plugins/meditation-awen-infinity/skills/awen-convergence/SKILL.md (1411 o)
+  AWEN_SKILLS_PACK/plugins/meditation-awen-infinity/skills/awen-decision/SKILL.md (1548 o)
+  AWEN_SKILLS_PACK/plugins/meditation-awen-infinity/skills/awen-infinity-core/SKILL.md (16561 o)
+  AWEN_SKILLS_PACK/plugins/meditation-awen-infinity/skills/awen-logos/SKILL.md (2134 o)
+  AWEN_SKILLS_PACK/plugins/meditation-awen-infinity/skills/awen-metacognition/SKILL.md (4257 o)
+  AWEN_SKILLS_PACK/plugins/meditation-awen-infinity/skills/awen-scientia/SKILL.md (1666 o)
+  AWEN_SKILLS_PACK/plugins/meditation-awen-infinity/skills/awen-semantic/SKILL.md (1445 o)
+  AWEN_SKILLS_PACK/plugins/meditation-awen-infinity/skills/awen-simulacra/SKILL.md (1440 o)
+  AWEN_SKILLS_PACK/plugins/sherlock-awen/skills/sherlock/SKILL.md (10203 o)
+  AWEN_SKILLS_PACK/plugins/sherlock-awen/skills/sherlock-blindspots/SKILL.md (961 o)
+  AWEN_SKILLS_PACK/plugins/sherlock-awen/skills/sherlock-causal/SKILL.md (1065 o)
+  AWEN_SKILLS_PACK/plugins/sherlock-awen/skills/sherlock-evidence/SKILL.md (1393 o)
+  AWEN_SKILLS_PACK/plugins/sherlock-awen/skills/sherlock-evolution/SKILL.md (1375 o)
+  AWEN_SKILLS_PACK/plugins/sherlock-awen/skills/sherlock-forensics/SKILL.md (1413 o)
+  AWEN_SKILLS_PACK/plugins/sherlock-awen/skills/sherlock-prompts/SKILL.md (1095 o)
+  AWEN_SKILLS_PACK/plugins/watson-primal/skills/watson/SKILL.md (10063 o)
+  AWEN_SKILLS_PACK/plugins/watson-primal/skills/watson-coherence/SKILL.md (1591 o)
+  AWEN_SKILLS_PACK/plugins/watson-primal/skills/watson-decision/SKILL.md (1969 o)
+  AWEN_SKILLS_PACK/plugins/watson-primal/skills/watson-diligence/SKILL.md (1567 o)
+  AWEN_SKILLS_PACK/plugins/watson-primal/skills/watson-droit/SKILL.md (2124 o)
+  AWEN_SKILLS_PACK/plugins/watson-primal/skills/watson-economie/SKILL.md (5700 o)
+  AWEN_SKILLS_PACK/plugins/watson-primal/skills/watson-faisabilite/SKILL.md (1875 o)
+  AWEN_SKILLS_PACK/plugins/watson-primal/skills/watson-fiscal/SKILL.md (2414 o)
+  AWEN_SKILLS_PACK/plugins/watson-primal/skills/watson-traditions/SKILL.md (1699 o)</pre>
+<p style="margin-top:32px;border-top:1px solid #3a2f4d;padding-top:16px">Écrit par Aurélia Duir, assistante IA. Vous achetez le fichier, vous le gardez.</p>
+</body></html>
