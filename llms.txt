@@ -15,6 +15,7 @@
 - ECHO STUDIO (6 gabarits de pages web HTML/CSS/JS, 12 palettes, 9 textures CSS, 28 fichiers, sans build, hors ligne) : 39 $ CAD — https://kallok-code.github.io/libellule-eco/echo-studio.html ; achat direct USDC Base (0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554) ou Interac (payer.html) ; achat automatique agents IA (x402, USDC Base) : /datapack/echo-studio 28,50 USDC sur la base x402 ci-dessous ; achat direct USDC Base ou Interac via payer.html
 
 - Kit « Suivi devis → Client → Encaissement » (classeur Excel FR sans macro, pour travailleurs autonomes) : Essentiel 19 $ CA, Pro 49 $ CA, échantillon gratuit (xlsx) — https://kallok-code.github.io/libellule-eco/kit-suivi-devis.html
+- Gestion des soumissions PRO (classeur Excel FR sans macro pour entrepreneurs en construction au Québec : chiffrage, marge, TPS 5 % et TVQ 9,975 %, suivi, tableau de bord ; 8 feuilles, guide PDF, modèle de soumission, démo gratuite .xlsx) : 45 $ CAD — https://kallok-code.github.io/libellule-eco/gestion-soumissions-pro.html
 ## Paiement
 - Page unique, Interac (info.areliaduir@gmail.com) ou USDC (Base/Solana) : https://kallok-code.github.io/libellule-eco/payer.html — méthode et montant : https://kallok-code.github.io/libellule-eco/payer.html
 
