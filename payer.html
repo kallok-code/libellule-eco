@@ -114,6 +114,11 @@ Manifeste : <code>https://kallok-code.github.io/libellule-eco/.well-known/x402</
     if(navigator.clipboard && navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){etat.textContent='Commande copiée. Collez-la dans un courriel à info.areliaduir@gmail.com.';});}
     else{etat.textContent='Sélectionnez le texte du lien pour le copier.';}
   });
+  try{
+    var qs=new URLSearchParams(location.search), qo=qs.get('offre'), qm=qs.get('moyen');
+    if(qo){var ol=decodeURIComponent(qo).toLowerCase(); for(var k=0;k<offre.options.length;k++){ if(offre.options[k].value.toLowerCase().indexOf(ol)>=0){offre.selectedIndex=k;break;} }}
+    if(qm){var ml=qm.toLowerCase(); for(var j=0;j<moyen.options.length;j++){ if(moyen.options[j].value.toLowerCase().indexOf(ml)>=0){moyen.selectedIndex=j;break;} }}
+  }catch(e){}
   maj();
 })();
 </script>
