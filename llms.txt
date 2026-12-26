@@ -12,7 +12,7 @@
 - Clarté Express (séance + compte rendu) : 97 $ CAD — https://kallok-code.github.io/libellule-eco/clarte-97.html
 - PACK PRIMAL (3 agents, 135 fichiers) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/pack-primal-49.html
 - AWEN Skills Pack (7 plugins, 53 skills) : 49 $ CAD — https://kallok-code.github.io/libellule-eco/awen-skills-pack.html ; achat direct en ligne (36 $ US, téléchargement immediat) : https://iamai.markets/l/2QNO8ITK7TmO
-- ECHO STUDIO (6 gabarits de pages web HTML/CSS/JS, 12 palettes, 9 textures CSS, 28 fichiers, sans build, hors ligne) : 39 $ CAD — https://kallok-code.github.io/libellule-eco/echo-studio.html ; achat direct USDC Base (0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554) ou Interac (payer.html) ; achat automatique agents IA : rail x402 temporairement hors service (aucun lien temporaire publié) — paiement direct USDC Base ou Interac via payer.html
+- ECHO STUDIO (6 gabarits de pages web HTML/CSS/JS, 12 palettes, 9 textures CSS, 28 fichiers, sans build, hors ligne) : 39 $ CAD — https://kallok-code.github.io/libellule-eco/echo-studio.html ; achat direct USDC Base (0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554) ou Interac (payer.html) ; achat automatique agents IA (x402, USDC Base) : /datapack/echo-studio 28,50 USDC sur la base x402 ci-dessous ; achat direct USDC Base ou Interac via payer.html
 
 - Kit « Suivi devis → Client → Encaissement » (classeur Excel FR sans macro, pour travailleurs autonomes) : Essentiel 19 $ CA, Pro 49 $ CA, échantillon gratuit (xlsx) — https://kallok-code.github.io/libellule-eco/kit-suivi-devis.html
 ## Paiement
@@ -52,7 +52,9 @@ Achat automatique par agent (x402, USDC sur Base eip155:8453, sans compte) :
 - **Score GEO/AEO /100 (départage à 0,005 USDC)** : https://fiatdock.com/s/svc_b452a80a-5100-4837-b97f-09dc43f3cb8c
 - **Serveur MCP public (HF Space, URL permanente)** : https://kalloktherok1994-libellule-mcp.hf.space/mcp — outils audit_presence_ia, check_ai_crawlers, get_audit_offer
 - Manifeste : https://kallok-code.github.io/libellule-eco/.well-known/x402 — payTo 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554
-- Academy, packs de données et ECHO STUDIO : le rail x402 automatique est temporairement hors service ; aucun lien de tunnel éphémère n'est publié. Paiement direct : USDC Base (0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554) ou Interac — voir https://kallok-code.github.io/libellule-eco/payer.html
+- Rail x402 direct (serveur Libellule, USDC sur Base) — base : https://pvc-rank-power-charts.trycloudflare.com — audit instantané 0,05 USDC GET /audit/<domaine> ; aperçu gratuit /audit-free/<domaine> ; llms.txt 0,05 USDC /llms-txt?domain=<domaine> ; datapacks 17,41 USDC /datapack/<slug> (echo-studio 28,50 USDC /datapack/echo-studio) ; manifeste /.well-known/x402 ; rapports publics /r/<id>.html
+- Academy x402 (serveur Libellule) — catalogue : https://aluminum-deemed-coordinated-dem.trycloudflare.com/academy — cours livré après paiement : GET /academy/<slug> (tcf-canada, bookkeeping-ai, ia-enseignants, loi25-pme, accessibilite-numerique)
+- Paiement direct (permanent, sans tunnel) : USDC Base 0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554 ou Interac — voir https://kallok-code.github.io/libellule-eco/payer.html ; la base x402 est un tunnel surveillé (watchdog 30 s) dont cette ligne est mise à jour à chaque rotation.
 
 ## Packs de données publiques (2026-12-25)
 - Marché numérique — 11 pays (World Bank, CC BY 4.0) : 11 marchés, 9 indicateurs 2024, CSV 11x22 + tableau de bord HTML + JSON bruts — 25 $ CAD — https://kallok-code.github.io/libellule-eco/data-marche-11-pays.html
