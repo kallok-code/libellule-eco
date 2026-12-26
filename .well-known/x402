@@ -31,6 +31,25 @@
           "maxTimeoutSeconds": 60
         }
       ]
+    },
+    {
+      "resource": "https://resolution-ensemble-socket-drew.trycloudflare.com/datapack/gestion-soumissions-pro",
+      "method": "GET",
+      "description": "GESTION DES SOUMISSIONS PRO v1.0 — classeur Excel FR sans macro (8 feuilles) + guide PDF + modele de soumission + licence + demo ; entrepreneurs construction Quebec ; 32.85 USDC (~45 CAD), USDC Base, ZIP livre apres paiement.",
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "eip155:8453",
+          "amount": "32850000",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x27Ac5f9C0bCE791973e3BAE602c8830B553c8554",
+          "maxTimeoutSeconds": 120,
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          }
+        }
+      ]
     }
   ]
 }
